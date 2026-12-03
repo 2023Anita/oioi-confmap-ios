@@ -77,8 +77,37 @@ final class AppModel {
         let local = await DataService.shared.loadLocal()
         if dataStatus == .unknown { restoreCheck() }
         apply(local)
+        #if DEBUG
+        applyScreenshotLaunchArguments()
+        #endif
         await refresh(force: false)
     }
+
+    #if DEBUG
+    /// Debug builds only (App Store screenshots in .github/workflows/appstore-shots.yml):
+    /// -confmap.qa.onboarded YES · -confmap.qa.favorites id1,id2 · -confmap.qa.tab globe|deadlines|mine|settings
+    /// · -confmap.qa.open <conference id> · -confmap.qa.picker YES. Never set by normal use; not in Release builds.
+    private func applyScreenshotLaunchArguments() {
+        let d = UserDefaults.standard
+        if d.bool(forKey: "confmap.qa.onboarded") {
+            var s = settings; s.onboarded = true; settings = s
+            showPicker = false
+        }
+        if let favs = d.string(forKey: "confmap.qa.favorites") {
+            for id in favs.split(separator: ",") { favorites.set(String(id), added: true) }
+            favoriteIds = favorites.ids
+            sideEffects()
+        }
+        switch d.string(forKey: "confmap.qa.tab") {
+        case "deadlines": tab = .deadlines
+        case "mine": tab = .mine
+        case "settings": tab = .settings
+        default: break
+        }
+        if let id = d.string(forKey: "confmap.qa.open") { open(conferenceId: id) }
+        if d.bool(forKey: "confmap.qa.picker") { showPicker = true }
+    }
+    #endif
 
     func refresh(force: Bool) async {
         if !force, let lastRefresh, Date().timeIntervalSince(lastRefresh) < 6 * 3600 { sideEffects(); return }
