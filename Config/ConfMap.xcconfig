@@ -1,0 +1,4 @@
+// OiOi ConfMap — build configuration shared by the app and widget targets.
+// API base URL for data refreshes (the same open API as the web app). Change it here only.
+// NOTE: "//" starts a comment in .xcconfig files, so the scheme separator is written as "/$()/".
+CONFMAP_API_BASE = https:/$()/oioi-academy.com/conferences/api/v1/

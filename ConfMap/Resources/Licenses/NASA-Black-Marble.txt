@@ -1,0 +1,7 @@
+NASA Black Marble — Earth at Night
+https://earthobservatory.nasa.gov/features/NightLights
+The globe's night texture (EarthNight) is derived from NASA's Black Marble imagery (NASA Earth
+Observatory / Suomi NPP VIIRS). NASA imagery is not copyrighted and may be used freely; NASA asks
+for credit: "Imagery: NASA Earth Observatory / Black Marble". Use does not imply NASA endorsement.
+The 4096×2048 equirectangular copy used here comes from the three-globe example assets
+(https://github.com/vasturiano/three-globe, MIT), as in the OiOi ConfMap web build's design work.

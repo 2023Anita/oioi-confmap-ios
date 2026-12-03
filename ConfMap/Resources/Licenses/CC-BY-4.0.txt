@@ -1,0 +1,11 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+Summary: https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Applies to: the curated conference data in data/disciplines/*.yml and the generated API files in
+public/api/v1/ (except the computer-science records derived from ccfddl/ccf-deadlines, which are MIT —
+see ccf-deadlines-MIT.txt). Parts of that data (life, physics, math, earth, engineering, social,
+medicine-specialties) are converted from xzx34/conference-map (CC BY 4.0).
+
+Suggested attribution: "Conference data: OiOi ConfMap (https://github.com/2023anita/oioi-confmap),
+partly from Conference Map by xzx34 (https://github.com/xzx34/conference-map), CC BY 4.0."

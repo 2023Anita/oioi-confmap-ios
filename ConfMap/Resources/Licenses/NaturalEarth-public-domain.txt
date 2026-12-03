@@ -1,0 +1,5 @@
+Natural Earth — https://www.naturalearthdata.com/
+All versions of Natural Earth raster + vector map data are in the public domain
+(https://www.naturalearthdata.com/about/terms-of-use/). OiOi ConfMap draws country borders from
+Natural Earth via the `world-atlas` package (TopoJSON, ISC licence, see world-atlas-ISC.txt).
+"Made with Natural Earth."

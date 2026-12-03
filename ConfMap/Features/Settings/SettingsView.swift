@@ -1,0 +1,166 @@
+// OiOi ConfMap · 设置: disciplines, reminders, Live Activity, language, theme, simple mode,
+// data source & licences, report an error, privacy, credits.
+
+import SwiftUI
+import UIKit
+
+struct SettingsView: View {
+    @Environment(AppModel.self) private var model
+    @Environment(\.openURL) private var openURL
+    @State private var notificationsDenied = false
+
+    var body: some View {
+        @Bindable var model = model
+        NavigationStack {
+            Form {
+                Section {
+                    Button { model.showPicker = true } label: {
+                        HStack {
+                            Text("关注的学科").foregroundStyle(DesignTokens.Colors.ink)
+                            Spacer()
+                            Text(verbatim: disciplineSummary).foregroundStyle(DesignTokens.Colors.muted).lineLimit(1)
+                            Image(systemName: "chevron.right").font(.footnote).foregroundStyle(DesignTokens.Colors.muted)
+                        }
+                    }
+                } footer: { Text("默认显示全部学科。只影响默认筛选和小组件，随时可改。") }
+
+                Section {
+                    Toggle("收藏会议截稿提醒", isOn: $model.settings.remindersEnabled)
+                    if model.settings.remindersEnabled {
+                        ForEach(ReminderOffset.allCases.sorted(by: >), id: \.self) { o in
+                            Toggle(LocalizedStringKey(o.titleKey), isOn: Binding(
+                                get: { model.settings.reminderOffsets.contains(o) },
+                                set: { on in
+                                    if on { model.settings.reminderOffsets.insert(o) } else { model.settings.reminderOffsets.remove(o) }
+                                }))
+                            .padding(.leading, 8)
+                        }
+                    }
+                    Toggle("截稿前 24 小时显示实时活动（灵动岛）", isOn: $model.settings.liveActivityEnabled)
+                    if notificationsDenied {
+                        Button("通知已关闭，前往系统设置开启") {
+                            if let u = URL(string: UIApplication.openSettingsURLString) { openURL(u) }
+                        }
+                    }
+                } header: { Text("提醒") } footer: { Text("提醒全部在本机计算和发送，不经过任何服务器。") }
+
+                Section("显示") {
+                    Picker("语言", selection: Binding(get: { model.languageChoice }, set: { model.setLanguage($0) })) {
+                        Text("跟随系统").tag(AppLanguageChoice.system)
+                        Text(verbatim: "简体中文").tag(AppLanguageChoice.zhHans)
+                        Text(verbatim: "English").tag(AppLanguageChoice.en)
+                        Text(verbatim: "日本語").tag(AppLanguageChoice.ja)
+                    }
+                    Picker("主题", selection: $model.settings.theme) {
+                        ForEach(AppTheme.allCases, id: \.self) { Text(LocalizedStringKey($0.titleKey)).tag($0) }
+                    }
+                    Toggle(isOn: $model.settings.simpleMode) {
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("简洁模式")
+                            Text("平面地图、无全息动效，更省电。系统“减弱动态效果”开启时自动生效。")
+                                .font(.caption).foregroundStyle(DesignTokens.Colors.muted)
+                        }
+                    }
+                }
+
+                Section {
+                    LabeledContent("数据版本") { Text(verbatim: model.dataGenerated ?? "—").font(DesignTokens.Typography.mono(12)) }
+                    LabeledContent("来源") { Text(LocalizedStringKey(sourceKey)) }
+                    LabeledContent("会议数") { Text(verbatim: "\(model.index.conferences.count)") }
+                    Button {
+                        Task { await model.refresh(force: true) }
+                    } label: {
+                        HStack { Text("立即更新数据"); Spacer(); if model.refreshing { ProgressView() } }
+                    }
+                    .disabled(model.refreshing)
+                    if let e = model.refreshError {
+                        Text("上次更新失败：\(e)").font(.caption).foregroundStyle(DesignTokens.Colors.warn)
+                    }
+                    Button("恢复为内置数据") { Task { await model.resetToBundled() } }
+                    NavigationLink("订阅学科日历（.ics）") { CalendarFeedsView() }
+                    NavigationLink("数据来源与许可") { AcknowledgementsView() }
+                } header: { Text("数据") } footer: {
+                    Text(verbatim: DataService.shared.base.absoluteString).font(DesignTokens.Typography.mono(11))
+                }
+
+                Section {
+                    Button("报告数据错误") { openURL(reportURL()) }
+                    NavigationLink("隐私") { PrivacyView() }
+                } footer: {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(verbatim: "Made by Lixin Yin · OiOi MedAI Academy")
+                        Text(verbatim: "OiOi ConfMap \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "")")
+                    }
+                    .font(.footnote).padding(.top, 8)
+                }
+            }
+            .scrollContentBackground(.hidden)
+            .background(DesignTokens.screenBackground)
+            .navigationTitle(Text("设置"))
+            .task { notificationsDenied = await NotificationService.authorizationDenied() }
+        }
+    }
+
+    private var disciplineSummary: String {
+        let s = model.settings.disciplines
+        if s.isEmpty { return LS("全部学科") }
+        return model.catalog.tabs.filter { s.contains($0.slug) }.map { $0.names.pick(model.language) }.joined(separator: "、")
+    }
+
+    private var sourceKey: String {
+        switch model.dataSource {
+        case .bundled: return "内置快照"
+        case .cache: return "本机缓存"
+        case .network: return "已在线更新"
+        }
+    }
+
+    private func reportURL() -> URL {
+        var c = URLComponents()
+        c.scheme = "mailto"
+        c.path = "ylx3020129@gmail.com"
+        let v = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
+        c.queryItems = [
+            URLQueryItem(name: "subject", value: "OiOi ConfMap – \(LS("数据纠错"))"),
+            URLQueryItem(name: "body", value: "\(LS("会议名称/链接："))\n\(LS("哪里不对："))\n\(LS("正确信息与来源："))\n\n— iOS app \(v), data \(model.dataGenerated ?? "")"),
+        ]
+        return c.url ?? URL(string: "mailto:ylx3020129@gmail.com")!
+    }
+}
+
+struct CalendarFeedsView: View {
+    @Environment(AppModel.self) private var model
+    @Environment(\.openURL) private var openURL
+    var body: some View {
+        List {
+            Section {
+                ForEach([("all", LS("全部学科"))] + model.catalog.tabs.map { ($0.slug, $0.names.pick(model.language)) }, id: \.0) { slug, name in
+                    Button {
+                        if let u = APIConfig.icsSubscription(DataService.shared.base, slug: slug) { openURL(u) }
+                    } label: { Label { Text(verbatim: name) } icon: { Image(systemName: "calendar.badge.plus") } }
+                }
+            } footer: { Text("订阅后，系统日历会定期从网站更新截稿日期；与本 App 的收藏提醒相互独立。") }
+        }
+        .scrollContentBackground(.hidden)
+        .background(DesignTokens.screenBackground)
+        .navigationTitle(Text("订阅学科日历（.ics）"))
+    }
+}
+
+struct PrivacyView: View {
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 14) {
+                Text("不收集任何数据").font(DesignTokens.Typography.title)
+                Text("OiOi ConfMap 没有账号、没有统计、没有广告、没有第三方 SDK。收藏、设置和提醒只保存在本机；如果你登录了 iCloud，收藏会通过你自己的 iCloud 键值存储在你的设备之间同步，开发者无法看到。")
+                Text("App 只会从会议数据网站下载公开的会议列表（与网页版相同的开放 API）。加入日历只请求“仅添加”权限，不会读取你的日程。")
+            }
+            .font(.system(size: 15))
+            .foregroundStyle(DesignTokens.Colors.ink)
+            .padding(DesignTokens.Spacing.page)
+            .readableColumn()
+        }
+        .background(DesignTokens.screenBackground)
+        .navigationTitle(Text("隐私"))
+    }
+}

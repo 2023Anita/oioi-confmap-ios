@@ -1,0 +1,212 @@
+# OiOi ConfMap — UI string table (source zh-Hans → en, ja). build_strings.py turns it into
+# ConfMap/Resources/Localizable.xcstrings + InfoPlist.xcstrings. Placeholders (%lld / %@) must match.
+# Conference names, cities and discipline names come from the data (meta.json carries zh/en/ja);
+# country names use the system's localized region names.
+
+T = {
+    # tabs & titles
+    "地球": ("Globe", "地球"),
+    "截稿": ("Deadlines", "締切"),
+    "我的": ("Mine", "マイ"),
+    "设置": ("Settings", "設定"),
+    "会议地图": ("Conference Deadlines Map", "学会マップ"),
+    "会议": ("Conference", "学会"),
+
+    # home
+    "3D 地球": ("3D globe", "3D 地球儀"),
+    "拖动旋转，双指缩放": ("Drag to rotate, pinch to zoom", "ドラッグで回転、ピンチでズーム"),
+    "国家排行": ("Country ranking", "国・地域ランキング"),
+    "切换到平面地图": ("Switch to flat map", "平面地図に切り替え"),
+    "切换到 3D 地球": ("Switch to 3D globe", "3D 地球儀に切り替え"),
+    "全部": ("All", "すべて"),
+    "%lld 场会议 · %lld 个国家和地区": ("%lld conferences · %lld countries & regions", "学会 %lld 件 · %lld の国・地域"),
+    "下一个截稿": ("Next deadline", "次の締切"),
+    "剩余": ("left", "残り"),
+    "打开全息卡片": ("Opens the hologram card", "ホログラムカードを開く"),
+    "%lld 个会议": ("%lld conferences", "学会 %lld 件"),
+    "附近的会议": ("Conferences nearby", "近くの学会"),
+    "完成": ("Done", "完了"),
+    "%lld 天": ("%lld d", "%lld 日"),
+    "天": ("days", "日"),
+
+    # hologram card
+    "地点待定": ("Venue TBA", "会場未定"),
+    "关闭": ("Close", "閉じる"),
+    "截稿时间 · %@ (%@)": ("Deadlines · %@ (%@)", "締切 · %@ (%@)"),
+    "本地时间": ("local time", "現地時刻"),
+    "主办方尚未公布截稿日期": ("The organisers have not announced deadlines yet", "主催者はまだ締切を発表していません"),
+    "截稿待公布": ("TBA", "未発表"),
+    "已截止": ("Closed", "締切済み"),
+    "距%@截稿": ("until %@ deadline", "%@締切まで"),
+    "原始 %@ %@ %@": ("Original %@ %@ %@", "元の表記 %@ %@ %@"),
+    "时区待核实": ("Time zone unverified", "タイムゾーン未確認"),
+    "时区待核实 · 按最早可能时刻倒计时": ("Time zone unverified · counting down to the earliest possible moment", "タイムゾーン未確認 · 最も早い時刻で計算"),
+    "收藏": ("Save", "保存"),
+    "已收藏": ("Saved", "保存済み"),
+    "加入日历": ("Add to Calendar", "カレンダーに追加"),
+    "分享": ("Share", "共有"),
+    "官网": ("Website", "公式サイト"),
+    "已取消收藏": ("Removed from saved", "保存を解除しました"),
+    "已收藏，截稿前会提醒你": ("Saved — you'll be reminded before the deadline", "保存しました。締切前に通知します"),
+    "下一个截稿（%@）": ("Next deadline (%@)", "次の締切（%@）"),
+    "会议日程": ("Conference dates", "会期"),
+    "订阅本学科日历（.ics）": ("Subscribe to this field's calendar (.ics)", "この分野のカレンダーを購読（.ics）"),
+    "取消": ("Cancel", "キャンセル"),
+    "已加入日历": ("Added to Calendar", "カレンダーに追加しました"),
+    "请在“设置”中允许写入日历": ("Allow calendar access in Settings", "「設定」でカレンダーへの追加を許可してください"),
+    "无法加入日历": ("Couldn't add to Calendar", "カレンダーに追加できませんでした"),
+
+    # deadline kinds / formats / scopes (Core titleKey)
+    "摘要": ("Abstract", "抄録"),
+    "论文": ("Paper", "論文"),
+    "最新突破": ("Late-breaking", "レイトブレイキング"),
+    "早鸟注册": ("Early-bird registration", "早期登録"),
+    "注册": ("Registration", "登録"),
+    "截止": ("Deadline", "締切"),
+    "线下": ("In person", "対面"),
+    "线上线下": ("Hybrid", "ハイブリッド"),
+    "线上": ("Online", "オンライン"),
+    "本周": ("This week", "今週"),
+
+    # deadlines tab
+    "筛选": ("Filter", "絞り込み"),
+    "搜索会议、城市、国家…": ("Search conferences, cities, countries…", "学会・都市・国を検索…"),
+    "取消收藏": ("Remove from saved", "保存を解除"),
+    "搜索结果": ("Search results", "検索結果"),
+    "今天": ("Today", "今日"),
+    "明天": ("Tomorrow", "明日"),
+    "%lld 个截稿": ("%lld deadlines", "締切 %lld 件"),
+    "没有符合条件的截稿": ("No deadlines match", "条件に合う締切はありません"),
+    "还没有收藏。在地球或列表里点“收藏”，截稿前会提醒你。": ("Nothing saved yet. Tap “Save” on the globe or in the list and you'll be reminded before deadlines.", "まだ保存がありません。地球儀やリストで「保存」すると、締切前に通知します。"),
+    "暂时没有即将到来的截稿": ("No upcoming deadlines right now", "今のところ近い締切はありません"),
+    "学科": ("Fields", "分野"),
+    "截稿类型": ("Deadline type", "締切の種類"),
+    "形式": ("Format", "形式"),
+    "评级体系": ("Ranking system", "ランキング"),
+    "计算机评级": ("Computer science rank", "情報科学のランク"),
+    "只作用于有评级的计算机会议": ("Only applies to ranked computer-science conferences", "ランクのある情報科学の学会にのみ適用"),
+    "国家和地区": ("Countries & regions", "国・地域"),
+    "重置": ("Reset", "リセット"),
+
+    # mine
+    "还没有收藏": ("Nothing saved yet", "まだ保存がありません"),
+    "在全息卡片上点“收藏”。截稿前 7 天、1 天、3 小时会在本机提醒你，最后 24 小时还会出现在灵动岛。": ("Tap “Save” on a hologram card. You'll get on-device reminders 7 days, 1 day and 3 hours before each deadline, and a Live Activity in the last 24 hours.", "ホログラムカードで「保存」をタップ。締切の 7 日前・1 日前・3 時間前に端末内で通知し、最後の 24 時間はダイナミックアイランドにも表示します。"),
+    "年度时间轴": ("Year timeline", "年間タイムライン"),
+    "上一年": ("Previous year", "前の年"),
+    "下一年": ("Next year", "次の年"),
+    "收藏会议后，这里只显示你的会议；现在显示你关注学科的前 40 场。": ("Once you save conferences only yours appear here; for now it shows the first 40 in your fields.", "保存すると自分の学会だけを表示します。今は関心分野の最初の 40 件を表示しています。"),
+    "收藏通过你自己的 iCloud 在设备间同步": ("Saved conferences sync between your devices through your own iCloud", "保存した学会はあなた自身の iCloud でデバイス間に同期されます"),
+    "未登录 iCloud：收藏只保存在本机": ("Not signed in to iCloud: saved items stay on this device", "iCloud 未サインイン：保存はこの端末のみ"),
+    "这一年没有会议或截稿": ("No conferences or deadlines this year", "この年の学会・締切はありません"),
+    "会期": ("Meeting", "会期"),
+
+    # onboarding
+    "欢迎": ("Welcome", "ようこそ"),
+    "你关注哪些学科？": ("Which fields do you follow?", "どの分野をフォローしますか？"),
+    "默认显示全部学科的会议与截稿。也可以只选几个，之后随时在「设置」中更改。": ("By default you see conferences and deadlines in every field. You can pick just a few — change it any time in Settings.", "既定ではすべての分野の学会と締切を表示します。いくつかだけ選ぶこともでき、「設定」でいつでも変更できます。"),
+    "全部学科": ("All fields", "すべての分野"),
+    "默认": ("Default", "既定"),
+    "%lld 场会议 · %lld 个学科": ("%lld conferences · %lld fields", "学会 %lld 件 · %lld 分野"),
+    "或只看这些（可多选）": ("Or only these (pick several)", "または次の分野だけ（複数選択可）"),
+    "%lld 场": ("%lld", "%lld 件"),
+    "开始探索": ("Start exploring", "はじめる"),
+    "跳过，显示全部学科": ("Skip — show all fields", "スキップしてすべて表示"),
+
+    # settings
+    "关注的学科": ("Followed fields", "フォロー中の分野"),
+    "默认显示全部学科。只影响默认筛选和小组件，随时可改。": ("All fields by default. Only affects the default filter and widgets; change any time.", "既定はすべての分野。既定の絞り込みとウィジェットにだけ影響し、いつでも変更できます。"),
+    "收藏会议截稿提醒": ("Reminders for saved conferences", "保存した学会の締切通知"),
+    "提前 7 天": ("7 days before", "7 日前"),
+    "提前 1 天": ("1 day before", "1 日前"),
+    "提前 3 小时": ("3 hours before", "3 時間前"),
+    "截稿前 24 小时显示实时活动（灵动岛）": ("Live Activity in the last 24 hours (Dynamic Island)", "締切前 24 時間はライブアクティビティ（ダイナミックアイランド）"),
+    "通知已关闭，前往系统设置开启": ("Notifications are off — open Settings to turn them on", "通知がオフです。設定でオンにしてください"),
+    "提醒": ("Reminders", "通知"),
+    "提醒全部在本机计算和发送，不经过任何服务器。": ("Reminders are computed and delivered on this device only — no server involved.", "通知はすべて端末内で計算・配信され、サーバーを経由しません。"),
+    "显示": ("Display", "表示"),
+    "语言": ("Language", "言語"),
+    "跟随系统": ("System", "システムに合わせる"),
+    "主题": ("Theme", "テーマ"),
+    "夜空": ("Night sky", "夜空"),
+    "纯黑（OLED 省电）": ("Pure black (OLED)", "純黒（OLED 省電力）"),
+    "简洁模式": ("Simple mode", "シンプルモード"),
+    "平面地图、无全息动效，更省电。系统“减弱动态效果”开启时自动生效。": ("Flat map, no hologram effects, saves battery. On automatically when Reduce Motion is on.", "平面地図・ホログラム効果なしで省電力。「視差効果を減らす」がオンなら自動で有効。"),
+    "数据版本": ("Data version", "データの版"),
+    "来源": ("Source", "取得元"),
+    "会议数": ("Conferences", "学会数"),
+    "立即更新数据": ("Update data now", "今すぐデータを更新"),
+    "上次更新失败：%@": ("Last update failed: %@", "前回の更新に失敗しました：%@"),
+    "恢复为内置数据": ("Restore built-in data", "内蔵データに戻す"),
+    "订阅学科日历（.ics）": ("Subscribe to field calendars (.ics)", "分野カレンダーを購読（.ics）"),
+    "数据来源与许可": ("Data sources & licences", "データの出典とライセンス"),
+    "数据": ("Data", "データ"),
+    "报告数据错误": ("Report a data error", "データの誤りを報告"),
+    "隐私": ("Privacy", "プライバシー"),
+    "内置快照": ("Built-in snapshot", "内蔵スナップショット"),
+    "本机缓存": ("Cached on device", "端末キャッシュ"),
+    "已在线更新": ("Updated online", "オンラインで更新済み"),
+    "数据纠错": ("Data correction", "データ修正"),
+    "会议名称/链接：": ("Conference name / link:", "学会名 / リンク："),
+    "哪里不对：": ("What's wrong:", "誤っている点："),
+    "正确信息与来源：": ("Correct information and source:", "正しい情報と出典："),
+    "订阅后，系统日历会定期从网站更新截稿日期；与本 App 的收藏提醒相互独立。": ("Once subscribed, the Calendar app refreshes deadlines from the website by itself; independent of the reminders for saved conferences.", "購読するとカレンダーが Web サイトから締切を定期更新します。アプリの保存通知とは独立しています。"),
+    "不收集任何数据": ("Data Not Collected", "データの収集なし"),
+    "OiOi ConfMap 没有账号、没有统计、没有广告、没有第三方 SDK。收藏、设置和提醒只保存在本机；如果你登录了 iCloud，收藏会通过你自己的 iCloud 键值存储在你的设备之间同步，开发者无法看到。": ("OiOi ConfMap has no account, no analytics, no ads and no third-party SDKs. Saved conferences, settings and reminders stay on your device; if you're signed in to iCloud, saved conferences sync between your devices through your own iCloud key-value storage, which the developer cannot see.", "OiOi ConfMap にはアカウント・解析・広告・サードパーティ SDK がありません。保存・設定・通知は端末内にのみ保存されます。iCloud にサインインしている場合、保存した学会はあなた自身の iCloud キー値ストアでデバイス間に同期され、開発者は見ることができません。"),
+    "App 只会从会议数据网站下载公开的会议列表（与网页版相同的开放 API）。加入日历只请求“仅添加”权限，不会读取你的日程。": ("The app only downloads the public conference list from the data website (the same open API as the web version). Add to Calendar asks for add-only access and never reads your events.", "アプリはデータ用 Web サイトから公開の学会リスト（Web 版と同じオープン API）をダウンロードするだけです。カレンダーへの追加は「追加のみ」の権限で、予定を読み取ることはありません。"),
+
+    # acknowledgements
+    "会议数据（CC BY 4.0）": ("Conference data (CC BY 4.0)", "学会データ（CC BY 4.0）"),
+    "部分学科数据（CC BY 4.0）与代码（MIT）": ("Some fields' data (CC BY 4.0) and code (MIT)", "一部分野のデータ（CC BY 4.0）とコード（MIT）"),
+    "计算机会议数据（MIT）": ("Computer-science conference data (MIT)", "情報科学の学会データ（MIT）"),
+    "城市坐标（CC BY 4.0）": ("City coordinates (CC BY 4.0)", "都市の座標（CC BY 4.0）"),
+    "国家边界（公有领域，网页版）": ("Country borders (public domain, web version)", "国境（パブリックドメイン、Web 版）"),
+    "地球夜景贴图（NASA，免版权）": ("Night-earth texture (NASA, no copyright)", "夜の地球テクスチャ（NASA、著作権なし）"),
+    "国旗图标（MIT）": ("Flag icons (MIT)", "国旗アイコン（MIT）"),
+    "许可证全文": ("Full licence text", "ライセンス全文"),
+    "截稿日期以会议官网为准。发现错误请在“设置 → 报告数据错误”告诉我们。": ("Always confirm dates on the official conference website. Spotted an error? Tell us via Settings → Report a data error.", "日付は必ず公式サイトでご確認ください。誤りは「設定 → データの誤りを報告」からお知らせください。"),
+
+    # notifications & intents
+    "%@截稿还有 7 天": ("%@ deadline in 7 days", "%@締切まであと 7 日"),
+    "%@截稿还有 1 天": ("%@ deadline in 1 day", "%@締切まであと 1 日"),
+    "%@截稿还有 3 小时": ("%@ deadline in 3 hours", "%@締切まであと 3 時間"),
+    "告诉你收藏（或关注学科）里最近的一个截稿还剩多久。": ("Tells you how long until the next deadline among your saved conferences (or followed fields).", "保存した学会（またはフォロー中の分野）で一番近い締切までの時間を教えます。"),
+    "在 OiOi ConfMap 中打开会议的全息卡片。": ("Opens the conference's hologram card in OiOi ConfMap.", "OiOi ConfMap で学会のホログラムカードを開きます。"),
+    "打开会议": ("Open conference", "学会を開く"),
+    "%@ %@截稿还有 %lld 天（%@）": ("%@ %@ deadline in %lld days (%@)", "%@ の%@締切まであと %lld 日（%@）"),
+    "%@ %@截稿还有 %lld 小时 %lld 分（%@）": ("%@ %@ deadline in %lld h %lld min (%@)", "%@ の%@締切まであと %lld 時間 %lld 分（%@）"),
+
+    # widgets & live activity
+    "收藏会议（没有收藏时为关注学科）里最近的截稿倒计时。": ("Countdown to the next deadline among saved conferences (or followed fields).", "保存した学会（なければフォロー中の分野）の次の締切までのカウントダウン。"),
+    "打开 App 收藏会议": ("Open the app to save conferences", "アプリで学会を保存してください"),
+    "即将截稿": ("Upcoming deadlines", "まもなく締切"),
+    "接下来的 3 个截稿。": ("The next 3 deadlines.", "次の 3 件の締切。"),
+    "关注学科": ("Followed fields", "フォロー中の分野"),
+    "截稿天数": ("Days to deadline", "締切までの日数"),
+    "锁屏上显示下一个截稿还剩几天。": ("Days left until the next deadline, on the Lock Screen.", "ロック画面に次の締切までの日数を表示します。"),
+    "%@截稿": ("%@ deadline", "%@締切"),
+    "提交入口": ("Submit", "投稿ページ"),
+
+    # discipline fallbacks used by the widget preview
+    "计算机": ("Computer Science", "情報科学"),
+    "医学": ("Medicine", "医学"),
+    "地球与环境": ("Earth & Environment", "地球・環境"),
+}
+
+# Literal strings that are not UI keys (App Shortcut phrases, plain composed strings).
+IGNORE = {
+    "%@ で %@ を開く", "%@ 下一个截稿", "%@ 次の締切", "用 %@ 打开 %@",
+    "%@ · %@%@", "%@\n%@\n%@\n\n— iOS app %@, data %@", "OiOi ConfMap – %@",
+}
+
+# Only reached through LS()/L() with a non-literal argument, so the scanner can't see them.
+EXTRA = {"欢迎", "数据纠错", "会议名称/链接：", "哪里不对：", "正确信息与来源：", "本地时间",
+         "全部学科", "附近的会议", "夜空", "纯黑（OLED 省电）"}
+
+INFO_PLIST = {
+    "CFBundleDisplayName": ("OiOi 会议地图", "OiOi ConfMap", "OiOi 学会マップ"),
+    "CFBundleName": ("OiOi 会议地图", "OiOi ConfMap", "OiOi 学会マップ"),
+    "NSCalendarsWriteOnlyAccessUsageDescription": (
+        "把会议截稿或会期添加到你的日历。App 不会读取你的日程。",
+        "Adds conference deadlines or dates to your calendar. The app never reads your events.",
+        "学会の締切や会期をカレンダーに追加します。予定を読み取ることはありません。"),
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- shared with the widget extension: widget snapshot, settings, language -->
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>group.com.oioiacademy.confmap</string>
+	</array>
+	<!-- favourites sync through the user's own iCloud key-value store (no CloudKit container) -->
+	<key>com.apple.developer.ubiquity-kvstore-identifier</key>
+	<string>$(TeamIdentifierPrefix)$(CFBundleIdentifier)</string>
+	<!-- 3-hours-before reminders may break through Focus -->
+	<key>com.apple.developer.usernotifications.time-sensitive</key>
+	<true/>
+</dict>
+</plist>

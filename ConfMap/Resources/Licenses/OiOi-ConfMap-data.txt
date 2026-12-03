@@ -1,0 +1,11 @@
+OiOi ConfMap conference data — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+© OiOi MedAI Academy and contributors · https://oioi-academy.com/conferences/
+The bundled snapshot and the online API share one source (github.com/2023anita/oioi-confmap):
+  • Medical disciplines (anesthesiology, critical care, pain, medical AI, general medicine,
+    China & East Asia national congresses): curated by OiOi Academy, CC BY 4.0.
+  • life, physics, math, earth, engineering, social, medicine-specialties: converted from
+    xzx34/conference-map (CC BY 4.0, © Conference Map contributors); code adapted from the same
+    project is MIT (see xzx34-conference-map-MIT.txt).
+  • Computer science: converted from ccfddl/ccf-deadlines, MIT (see ccf-deadlines-MIT.txt).
+  • City coordinates © GeoNames, CC BY 4.0. Country borders on the web: Natural Earth (public domain).
+Dates change — always confirm on the official conference website.

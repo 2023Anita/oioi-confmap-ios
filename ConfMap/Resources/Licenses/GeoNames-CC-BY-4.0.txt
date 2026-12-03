@@ -1,0 +1,5 @@
+GeoNames geographical database — https://www.geonames.org/
+Licensed under the Creative Commons Attribution 4.0 License: https://creativecommons.org/licenses/by/4.0/
+OiOi ConfMap uses the GeoNames city data shipped in the Python package `geonamescache`
+(MIT, https://github.com/yaph/geonamescache) for offline geocoding and the "night lights" layer
+(public/geo/lights.json). Attribution: "City coordinates © GeoNames, CC BY 4.0".

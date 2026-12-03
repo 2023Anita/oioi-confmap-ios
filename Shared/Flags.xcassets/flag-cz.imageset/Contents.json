@@ -1,0 +1,16 @@
+{
+  "info": {
+    "author": "xcode",
+    "version": 1
+  },
+  "images": [
+    {
+      "idiom": "universal",
+      "filename": "flag-cz.png",
+      "scale": "1x"
+    }
+  ],
+  "properties": {
+    "preserves-vector-representation": false
+  }
+}
