@@ -1,6 +1,6 @@
 # OiOi ConfMap · 会议地图 iOS — 上线状态（v1.0.0 (8) · 已提交 App Store 审核，Waiting for Review，审核通过后自动发布）
 
-更新：2026-12-03 15:15 CST。版本 1.0.0 = **WAITING_FOR_REVIEW**，build **1.0.0 (8)**，releaseType **AFTER_APPROVAL**（用户 2026-12-03 12:49 批准，仅 1.0.0）。网页仓库 oioi-confmap 未动。
+更新：2026-12-03 14:56 CST（14:54 提交）。版本 1.0.0 = **WAITING_FOR_REVIEW**，build **1.0.0 (8)**，releaseType **AFTER_APPROVAL**（用户 2026-12-03 12:49 批准，仅 1.0.0）。网页仓库 oioi-confmap 未动。
 
 ## 送审进度（续跑记录，2026-12-03 14:10 CST 起）
 - 已完成（前一个 worker）：ASC meta 步骤 run 47039099398（7 个商店语言 name/subtitle/描述/关键词/推广文本、支持/隐私 URL、类别 Reference/Education、年龄 4+、版权 2026 Lixin Yin、releaseType AFTER_APPROVAL、审核联系人与备注）；版本 1.0.0 PREPARE_FOR_SUBMISSION，当时挂 build 5；截图 0 张；无 reviewSubmission。
@@ -11,7 +11,7 @@
 - tag ios-v1.0.0-b7 → TestFlight run 47050366816 = **build 8**；metadata build 改 8。截图 run 47048071760（fea3acb）。
 - 截图 run 47048071760 已检查（6.9" 1320×2868、13" 2064×2752，无调试叠层，卡片完整），每语言 5 张（01-globe/02-card/03-deadlines/04-mine/05-disciplines）转 RGB 后提交到 appstore/screenshots/{iphone,ipad}/<lang>/（commit fde74c2）。build 8 上传 14:33 CST，14:53 仍 PROCESSING。
 - ASC 截图已上传：asc-submit run 47052404890（shots），7 个商店语言 × (iPhone 6.9" 5 张 + iPad 13" 5 张) = 70 张，全部 COMPLETE（es-MX/es-ES 共用 es）。
-- build 8（id a2c11c6c-36df-43a8-824f-1196a27243ea）约 15:05 VALID（处理约 30 分钟），加密 = No，仅警告 90725。
+- build 8（id a2c11c6c-36df-43a8-824f-1196a27243ea）约 14:52 VALID（14:33 上传，处理约 20 分钟），加密 = No，仅警告 90725。
 - asc-submit run 47053531724（meta,check）：版本挂 build 8，7 语言元数据/审核信息重写一致，每语言 iPhone 6.9" 5 张 + iPad 13" 5 张全部 COMPLETE。
 - **已提交**：asc-submit run 47053662735（submit）→ reviewSubmission **59c858cf-001f-4dca-8b2b-a54c4208dd4d** = WAITING_FOR_REVIEW；版本 1.0.0 WAITING_FOR_REVIEW，release AFTER_APPROVAL（复核 run 见下一条 check）。只有这一个 reviewSubmission。
 - 隐私 https://2023anita.github.io/oioi-confmap-ios/privacy.html 、支持 https://2023anita.github.io/oioi-confmap-ios/support.html 均 200（GitHub Pages main /docs）。
