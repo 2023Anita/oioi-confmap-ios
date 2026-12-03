@@ -112,6 +112,7 @@ private struct GroupHeader: View {
             Text("\(count) 个截稿")
         }
         .font(.system(size: 15, weight: .bold))
+        .lineLimit(1).minimumScaleFactor(0.8)
         .foregroundStyle(DesignTokens.Colors.muted)
         .accessibilityElement(children: .combine)
         .accessibilityAddTraits(.isHeader)

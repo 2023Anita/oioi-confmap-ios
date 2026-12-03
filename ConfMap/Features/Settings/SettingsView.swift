@@ -14,9 +14,9 @@ struct SettingsView: View {
         NavigationStack {
             Form {
                 Section {
-                    Button { model.showPicker = true } label: {
+                    Button { model.pickerDraft = nil; model.showPicker = true } label: {
                         HStack {
-                            Text("关注的学科").foregroundStyle(DesignTokens.Colors.ink)
+                            Text("关注的学科").foregroundStyle(DesignTokens.Colors.ink).lineLimit(1).layoutPriority(1)
                             Spacer()
                             Text(verbatim: disciplineSummary).foregroundStyle(DesignTokens.Colors.muted).lineLimit(1)
                             Image(systemName: "chevron.right").font(.footnote).foregroundStyle(DesignTokens.Colors.muted)
@@ -44,13 +44,8 @@ struct SettingsView: View {
                     }
                 } header: { Text("提醒") } footer: { Text("提醒全部在本机计算和发送，不经过任何服务器。") }
 
-                Section("显示") {
-                    Picker("语言", selection: Binding(get: { model.languageChoice }, set: { model.setLanguage($0) })) {
-                        Text("跟随系统").tag(AppLanguageChoice.system)
-                        Text(verbatim: "简体中文").tag(AppLanguageChoice.zhHans)
-                        Text(verbatim: "English").tag(AppLanguageChoice.en)
-                        Text(verbatim: "日本語").tag(AppLanguageChoice.ja)
-                    }
+                Section {
+                    LanguagePicker()
                     Picker("主题", selection: $model.settings.theme) {
                         ForEach(AppTheme.allCases, id: \.self) { Text(LocalizedStringKey($0.titleKey)).tag($0) }
                     }
@@ -61,7 +56,7 @@ struct SettingsView: View {
                                 .font(.caption).foregroundStyle(DesignTokens.Colors.muted)
                         }
                     }
-                }
+                } header: { Text("显示") } footer: { Text("语言切换后立即生效；会议名称保持原文。") }
 
                 Section {
                     LabeledContent("数据版本") { Text(verbatim: model.dataGenerated ?? "—").font(DesignTokens.Typography.mono(12)) }
@@ -125,6 +120,51 @@ struct SettingsView: View {
             URLQueryItem(name: "body", value: "\(LS("会议名称/链接："))\n\(LS("哪里不对："))\n\(LS("正确信息与来源："))\n\n— iOS app \(v), data \(model.dataGenerated ?? "")"),
         ]
         return c.url ?? URL(string: "mailto:ylx3020129@gmail.com")!
+    }
+}
+
+/// 语言: 跟随系统 + the six languages, each in its own name. Applies immediately (AppModel.setLanguage).
+struct LanguagePicker: View {
+    @Environment(AppModel.self) private var model
+
+    var body: some View {
+        Picker(selection: Binding(get: { model.languageChoice }, set: { model.setLanguage($0) })) {
+            ForEach(AppLanguageChoice.allCases) { c in
+                if let name = c.autonym {
+                    Text(verbatim: name).tag(c)
+                } else {
+                    Text("跟随系统").tag(c)
+                }
+            }
+        } label: {
+            Label { Text("语言") } icon: { Image(systemName: "globe") }
+        }
+    }
+}
+
+/// Compact language menu for the first-launch screen (globe button, current language in its own name).
+struct LanguageMenu: View {
+    @Environment(AppModel.self) private var model
+
+    var body: some View {
+        Menu {
+            Picker(selection: Binding(get: { model.languageChoice }, set: { model.setLanguage($0) })) {
+                ForEach(AppLanguageChoice.allCases) { c in
+                    if let name = c.autonym { Text(verbatim: name).tag(c) } else { Text("跟随系统").tag(c) }
+                }
+            } label: { Text("语言") }
+        } label: {
+            HStack(spacing: 6) {
+                Image(systemName: "globe")
+                Text(verbatim: AppLocalization.language.autonym).lineLimit(1)
+                Image(systemName: "chevron.down").font(.system(size: 10, weight: .bold))
+            }
+            .font(.system(size: 13, weight: .semibold))
+            .foregroundStyle(DesignTokens.Colors.ink)
+            .padding(.horizontal, 12).frame(height: 32)
+            .glassCard(cornerRadius: 16)
+        }
+        .accessibilityLabel(Text("语言"))
     }
 }
 

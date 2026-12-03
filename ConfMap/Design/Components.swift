@@ -16,7 +16,7 @@ struct DisciplineChip: View {
         Button(action: action) {
             HStack(spacing: 6) {
                 Circle().fill(color).frame(width: 8, height: 8).shadow(color: color, radius: 4)
-                Text(verbatim: title).font(.system(size: 14, weight: .semibold)).lineLimit(1)
+                Text(verbatim: title).font(.system(size: 14, weight: .semibold)).lineLimit(1).minimumScaleFactor(0.8)
                 if let count {
                     Text(verbatim: "\(count)").font(DesignTokens.Typography.mono(11))
                         .foregroundStyle(selected ? DesignTokens.Colors.onCyan.opacity(0.65) : DesignTokens.Colors.muted)
@@ -108,7 +108,8 @@ struct GlassSegmented<T: Hashable>: View {
                     Text(title(o))
                         .font(.system(size: 15, weight: .semibold))
                         .lineLimit(1)
-                        .padding(.horizontal, 14)
+                        .minimumScaleFactor(0.7)
+                        .padding(.horizontal, 12)
                         .frame(height: 34)
                         .foregroundStyle(selection == o ? DesignTokens.Colors.ink : DesignTokens.Colors.ink.opacity(0.75))
                         .background {

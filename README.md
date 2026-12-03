@@ -4,7 +4,7 @@ Conference Deadlines Map — every discipline's conferences on a 3D night globe,
 countdowns, hologram cards, widgets and a Live Activity. Native SwiftUI companion of the web app
 (`../oioi-confmap`, same open API). **Made by Lixin Yin · OiOi MedAI Academy.**
 
-* iOS 18+, iPhone + iPad · SwiftUI · zh-Hans / en / ja (String Catalogs, fully translated)
+* iOS 18+, iPhone + iPad · SwiftUI · 6 languages: 中文（简体）/ English / 日本語 / 한국어 / Español / Français (String Catalogs, fully translated; in-app switcher, applies instantly)
 * No account · **Data Not Collected** · everything on-device (notifications, Live Activity, widgets)
 * Bundle `com.oioiacademy.confmap` (+ `.widgets`) · App Group `group.com.oioiacademy.confmap` · Team `Q363G77A3C`
 
@@ -58,7 +58,9 @@ fastlane/, .github/   signing, CI (simulator build + tests), TestFlight (interna
 brew install xcodegen && xcodegen generate
 open ConfMap.xcodeproj            # or: fastlane test
 ```
-Strings: edit `tools/strings_table.py`, then `python3 tools/build_strings.py` (`--check` in CI).
+Strings: edit `tools/strings_table.py` (zh-Hans → en, ja) and `tools/strings_table_more.py` (→ ko, es, fr), then
+`python3 tools/build_strings.py` (`--check` in CI fails unless all 6 locales are complete). After `xcodegen generate`,
+`python3 tools/known_regions.py` adds the 6 languages to the project's knownRegions (CI does this).
 Assets: `python3 tools/make_assets.py` (flags SVG→PNG, icon, earth texture).
 Linux check (no Xcode): `SWIFT_BIN=/path/to/swift/usr/bin tools/linux_check.sh`.
 

@@ -1,4 +1,4 @@
-# OiOi ConfMap — UI string table (source zh-Hans → en, ja). build_strings.py turns it into
+# OiOi ConfMap — UI string table (source zh-Hans → en, ja; ko / es / fr are in strings_table_more.py). build_strings.py turns it into
 # ConfMap/Resources/Localizable.xcstrings + InfoPlist.xcstrings. Placeholders (%lld / %@) must match.
 # Conference names, cities and discipline names come from the data (meta.json carries zh/en/ja);
 # country names use the system's localized region names.
@@ -126,6 +126,7 @@ T = {
     "显示": ("Display", "表示"),
     "语言": ("Language", "言語"),
     "跟随系统": ("System", "システムに合わせる"),
+    "语言切换后立即生效；会议名称保持原文。": ("Language changes apply immediately; conference names stay in their original language.", "言語の変更はすぐに反映されます。学会名は原語のまま表示します。"),
     "主题": ("Theme", "テーマ"),
     "夜空": ("Night sky", "夜空"),
     "纯黑（OLED 省电）": ("Pure black (OLED)", "純黒（OLED 省電力）"),
@@ -196,6 +197,8 @@ T = {
 IGNORE = {
     "%@ で %@ を開く", "%@ 下一个截稿", "%@ 次の締切", "用 %@ 打开 %@",
     "%@ · %@%@", "%@\n%@\n%@\n\n— iOS app %@, data %@", "OiOi ConfMap – %@",
+    # language autonyms (Core AppLanguage.autonym) are shown verbatim, never translated
+    "中文（简体）", "日本語",
 }
 
 # Only reached through LS()/L() with a non-literal argument, so the scanner can't see them.

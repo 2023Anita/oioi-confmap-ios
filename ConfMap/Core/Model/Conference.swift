@@ -184,7 +184,8 @@ struct Conference: Codable, Hashable, Identifiable, Sendable {
         return (year > 0 && !name.hasSuffix(y)) ? "\(name) \(y)" : name
     }
 
-    /// Long name in the given language ("zh-Hans", "en", "ja"), falling back like the web app.
+    /// Long name in the given language ("zh-Hans", "en", "ja"; ko / es / fr use the English name),
+    /// falling back like the web app. The short conference name itself is never translated.
     func fullName(language: String) -> String {
         switch language {
         case "zh-Hans": return fullNameZh ?? fullNameEn ?? name

@@ -62,7 +62,10 @@ jobs:
           fastlane --version
 
       - name: Generate project
-        run: xcodegen generate
+        run: |
+          xcodegen generate
+          python3 tools/known_regions.py
+          python3 tools/known_regions.py --check
 
       - name: Sign, archive and upload to TestFlight
         run: fastlane ios beta

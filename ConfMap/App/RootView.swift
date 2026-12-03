@@ -24,12 +24,15 @@ struct RootView: View {
             }
         }
         .fullScreenCover(isPresented: $model.showPicker) {
-            DisciplinePickerView(initial: model.settings.disciplines) { chosen in
+            // pickerDraft keeps the selection when a language switch re-creates the view tree
+            DisciplinePickerView(initial: model.pickerDraft ?? model.settings.disciplines) { chosen in
+                model.pickerDraft = nil
                 model.settings.disciplines = chosen
                 model.settings.onboarded = true
                 model.showPicker = false
             }
             .environment(model)
+            .environment(\.locale, model.locale)
         }
     }
 }

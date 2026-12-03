@@ -105,10 +105,12 @@ struct OpenConferenceIntent: AppIntent {
 struct ConfMapShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(intent: NextDeadlineIntent(),
-                    phrases: ["\(.applicationName) 下一个截稿", "Next deadline in \(.applicationName)", "\(.applicationName) 次の締切"],
+                    phrases: ["\(.applicationName) 下一个截稿", "Next deadline in \(.applicationName)", "\(.applicationName) 次の締切",
+                              "\(.applicationName) 다음 마감", "Próximo plazo en \(.applicationName)", "Prochaine échéance dans \(.applicationName)"],
                     shortTitle: "下一个截稿", systemImageName: "hourglass")
         AppShortcut(intent: OpenConferenceIntent(),
-                    phrases: ["用 \(.applicationName) 打开 \(\.$conference)", "Open \(\.$conference) in \(.applicationName)", "\(.applicationName) で \(\.$conference) を開く"],
+                    phrases: ["用 \(.applicationName) 打开 \(\.$conference)", "Open \(\.$conference) in \(.applicationName)", "\(.applicationName) で \(\.$conference) を開く",
+                              "\(.applicationName)에서 \(\.$conference) 열기", "Abrir \(\.$conference) en \(.applicationName)", "Ouvrir \(\.$conference) dans \(.applicationName)"],
                     shortTitle: "打开会议", systemImageName: "globe")
     }
 }

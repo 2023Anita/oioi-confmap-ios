@@ -10,10 +10,28 @@
             "value": "OiOi ConfMap"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OiOi ConfMap"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OiOi ConfMap"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "OiOi 学会マップ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OiOi 학회 지도"
           }
         },
         "zh-Hans": {
@@ -33,10 +51,28 @@
             "value": "OiOi ConfMap"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OiOi ConfMap"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OiOi ConfMap"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "OiOi 学会マップ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OiOi 학회 지도"
           }
         },
         "zh-Hans": {
@@ -56,10 +92,28 @@
             "value": "Adds conference deadlines or dates to your calendar. The app never reads your events."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade los plazos o las fechas de los congresos a tu calendario. La app nunca lee tus eventos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajoute les échéances ou les dates des congrès à votre calendrier. L'app ne lit jamais vos événements."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "学会の締切や会期をカレンダーに追加します。予定を読み取ることはありません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "학회 마감일이나 학회 기간을 캘린더에 추가합니다. 앱은 일정을 읽지 않습니다."
           }
         },
         "zh-Hans": {

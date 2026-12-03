@@ -34,8 +34,14 @@ enum NotificationService {
     }
 
     /// Reconciles pending requests with the plan (idempotent; only touches our "dl." ids).
-    static func sync(plan: [PlannedReminder], language: String) async {
-        let pending = await center.pendingNotificationRequests().map(\.identifier)
+    /// `rebuild`: the UI language changed — replace every pending reminder so its text is re-rendered.
+    static func sync(plan: [PlannedReminder], language: String, rebuild: Bool = false) async {
+        var pending = await center.pendingNotificationRequests().map(\.identifier)
+        if rebuild {
+            let ours = pending.filter { $0.hasPrefix("dl.") }
+            center.removePendingNotificationRequests(withIdentifiers: ours)
+            pending.removeAll { $0.hasPrefix("dl.") }
+        }
         let diff = ReminderPlanner.diff(planned: plan, pendingIds: Set(pending))
         if !diff.remove.isEmpty { center.removePendingNotificationRequests(withIdentifiers: diff.remove) }
         guard !diff.add.isEmpty else { return }
@@ -103,7 +109,9 @@ enum CalendarService {
 
 @MainActor
 enum LiveActivityService {
-    static func sync(candidate: DeadlineRow?, enabled: Bool, catalog: DisciplineCatalog, language: String) async {
+    /// `relabel`: the UI language changed — replace the running activity (its subtitle is fixed at start).
+    static func sync(candidate: DeadlineRow?, enabled: Bool, catalog: DisciplineCatalog, language: String,
+                     relabel: Bool = false) async {
         let running = Activity<DeadlineActivityAttributes>.activities
         guard enabled, let row = candidate, ActivityAuthorizationInfo().areActivitiesEnabled else {
             for a in running { await a.end(nil, dismissalPolicy: .immediate) }
@@ -114,7 +122,7 @@ enum LiveActivityService {
         // keep one activity: update if it is for the same deadline, else replace
         var kept = false
         for a in running {
-            if a.attributes.conferenceId == row.conference.id && a.content.state.deadline == row.at && !kept {
+            if !relabel && a.attributes.conferenceId == row.conference.id && a.content.state.deadline == row.at && !kept {
                 await a.update(content); kept = true
             } else {
                 await a.end(nil, dismissalPolicy: .immediate)
@@ -166,9 +174,11 @@ enum SpotlightService {
 // MARK: - Widgets
 
 enum WidgetBridge {
-    static func publish(_ snapshot: WidgetSnapshot) {
+    /// `force`: reload even if the items are unchanged (language switch — the widget re-reads the
+    /// App Group choice and renders its own strings and dates in the new language).
+    static func publish(_ snapshot: WidgetSnapshot, force: Bool = false) {
         let old = SharedStore.readSnapshot()
-        guard old?.items != snapshot.items || old?.fromFavorites != snapshot.fromFavorites else { return }
+        guard force || old?.items != snapshot.items || old?.fromFavorites != snapshot.fromFavorites else { return }
         SharedStore.writeSnapshot(snapshot)
         WidgetCenter.shared.reloadAllTimelines()
     }

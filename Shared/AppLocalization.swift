@@ -3,15 +3,24 @@
 import Foundation
 import ObjectiveC
 
-/// The language the user picked in the app (Settings → Language, or the globe
-/// button on the first onboarding screen).
+/// The language the user picked in the app (Settings → Language, or the language menu on the
+/// first-launch discipline picker). Raw values are String Catalog codes; "system" follows the device.
 enum AppLanguageChoice: String, CaseIterable, Identifiable {
     case system
-    case en
     case zhHans = "zh-Hans"
+    case en
     case ja
+    case ko
+    case es
+    case fr
 
     var id: String { rawValue }
+
+    /// nil for "follow system".
+    var language: AppLanguage? { AppLanguage(rawValue: rawValue) }
+
+    /// Shown in the picker: each language in its own name ("跟随系统" is translated instead).
+    var autonym: String? { language?.autonym }
 }
 
 /// In-app language switching for the app AND the widget extension.
@@ -24,15 +33,17 @@ enum AppLanguageChoice: String, CaseIterable, Identifiable {
 ///    `Bundle.main`, so they follow it.
 /// 2. `L("…")` (used instead of `String(localized:)`) passes the chosen
 ///    `.lproj` bundle explicitly.
-/// 3. The app root injects `.environment(\.locale, AppLocalization.locale)`
-///    (pickers, `Text(date, style:)`, and any lookup SwiftUI does by locale)
-///    and is re-created with `.id(...)` when the choice changes.
-/// 4. `copy library language and the date formatters use
-///    `resolvedCode` / `locale`.
+/// 3. The app root injects `.environment(\.locale, model.locale)` (dates,
+///    weekdays, numbers, pickers) and is re-created with `.id(language)` when
+///    the choice changes; widgets / Live Activity inject `AppLocalization.locale`.
+/// 4. Discipline names (`LocalizedNames.pick`), country names
+///    (`locale.localizedString(forRegionCode:)`), notifications, Spotlight and
+///    App Intents use `resolvedCode` / `locale`. Conference names stay original.
 /// The choice lives in the App Group so the widget / Live Activity read it too.
+/// Resolution logic (six languages, device fallback) is in Core/Logic/Languages.swift.
 enum AppLocalization {
     static let storageKey = "confmap.language"
-    static let supported = ["en", "zh-Hans", "ja"]
+    static let supported = AppLanguage.allCases.map(\.rawValue)
 
     /// Shared App Group defaults (same suite as SharedStore.defaults).
     static let store: UserDefaults = UserDefaults(suiteName: "group.com.oioiacademy.confmap") ?? .standard
@@ -56,43 +67,25 @@ enum AppLocalization {
         store.set(newChoice.rawValue, forKey: storageKey)
     }
 
-    /// "en", "zh-Hans" or "ja": the localization actually in use.
-    static var resolvedCode: String {
-        switch choice {
-        case .en: return "en"
-        case .zhHans: return "zh-Hans"
-        case .ja: return "ja"
-        case .system: return systemCode
-        }
+    /// The language actually in use (choice, else the device's preferred languages; English fallback).
+    static var language: AppLanguage {
+        AppLanguage.resolve(choice: choice == .system ? nil : choice.rawValue, preferred: systemPreferred)
     }
 
-    /// The device's language, ignoring an earlier in-app choice still cached
+    /// "zh-Hans", "en", "ja", "ko", "es" or "fr": the String Catalog localization in use.
+    static var resolvedCode: String { language.rawValue }
+
+    /// The device's language list, ignoring an earlier in-app choice still cached
     /// in this process. (`AppleLanguages` read from defaults falls back to the
-    /// system-wide list once the app-level override is removed.)
-    private static var systemCode: String {
-        let prefs = UserDefaults.standard.stringArray(forKey: "AppleLanguages") ?? Locale.preferredLanguages
-        for raw in prefs {
-            let p = raw.lowercased()
-            if p.hasPrefix("zh") { return "zh-Hans" }
-            if p.hasPrefix("ja") { return "ja" }
-            if p.hasPrefix("en") { return "en" }
-        }
-        return "en"
+    /// system-wide list once the app-level override is removed; the widget
+    /// extension never has an override, so it reads the device list.)
+    private static var systemPreferred: [String] {
+        UserDefaults.standard.stringArray(forKey: "AppleLanguages") ?? Locale.preferredLanguages
     }
 
-    /// Locale for formatting and the SwiftUI environment: chosen language,
-    /// the device's region.
-    static var locale: Locale {
-        let region = Locale.current.region
-        switch resolvedCode {
-        case "zh-Hans":
-            return Locale(languageCode: Locale.LanguageCode("zh"), script: Locale.Script("Hans"), languageRegion: region)
-        case "ja":
-            return Locale(languageCode: Locale.LanguageCode("ja"), script: nil, languageRegion: region)
-        default:
-            return Locale(languageCode: Locale.LanguageCode("en"), script: nil, languageRegion: region)
-        }
-    }
+    /// Locale for formatting (dates, weekdays, numbers, country names) and the SwiftUI
+    /// environment: the chosen language with the device's region.
+    static var locale: Locale { language.locale(region: Locale.current.region?.identifier) }
 
     // MARK: Bundles
 

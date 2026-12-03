@@ -32,7 +32,10 @@ jobs:
         run: brew install xcodegen
 
       - name: Generate project
-        run: xcodegen generate
+        run: |
+          xcodegen generate
+          python3 tools/known_regions.py
+          python3 tools/known_regions.py --check
 
       - name: Build for iOS Simulator (Debug, no signing)
         run: |
@@ -45,6 +48,24 @@ jobs:
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
             2>&1 | tee build/logs/xcodebuild-sim.log | grep -E "error:|warning:|BUILD" || true
           grep -q "BUILD SUCCEEDED" build/logs/xcodebuild-sim.log
+
+      - name: Every language is in the app and the widget extension
+        run: |
+          APP=$(find build/DerivedData/Build/Products -maxdepth 2 -name "ConfMap.app" -type d | head -1)
+          echo "app: $APP"
+          rc=0
+          for b in "$APP" "$APP/PlugIns/ConfMapWidgets.appex"; do
+            for l in zh-Hans en ja ko es fr; do
+              f="$b/$l.lproj/Localizable.strings"
+              [ -f "$b/$l.lproj/Localizable.strings" ] || f=$(ls "$b/$l.lproj/"Localizable.* 2>/dev/null | head -1)
+              if [ -n "$f" ] && [ -f "$f" ]; then echo "ok  $(basename "$b") $l $(basename "$f")"; else echo "::error::missing $l.lproj Localizable in $(basename "$b")"; ls "$b" | grep lproj || true; rc=1; fi
+            done
+          done
+          for l in zh-Hans en ja ko es fr; do
+            [ -f "$APP/$l.lproj/InfoPlist.strings" ] && echo "ok  InfoPlist $l" || { echo "::error::missing $l InfoPlist.strings"; rc=1; }
+          done
+          plutil -p "$APP/Info.plist" | grep -A8 CFBundleLocalizations
+          exit $rc
 
       - name: Pick a simulator
         run: |

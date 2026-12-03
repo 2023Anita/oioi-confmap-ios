@@ -10,10 +10,28 @@
             "value": "%@ %@ deadline in %lld days (%@)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@: el plazo vence en %lld días (%@)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@ : échéance dans %lld jours (%@)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ の%@締切まであと %lld 日（%@）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ %@ 마감까지 %lld일 남았습니다 (%@)"
           }
         },
         "zh-Hans": {
@@ -33,10 +51,28 @@
             "value": "%@ %@ deadline in %lld h %lld min (%@)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@: el plazo vence en %lld h %lld min (%@)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@ : échéance dans %lld h %lld min (%@)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ の%@締切まであと %lld 時間 %lld 分（%@）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ %@ 마감까지 %lld시간 %lld분 남았습니다 (%@)"
           }
         },
         "zh-Hans": {
@@ -56,10 +92,28 @@
             "value": "%@ deadline"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plazo: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échéance : %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "%@締切"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 마감"
           }
         },
         "zh-Hans": {
@@ -79,10 +133,28 @@
             "value": "%@ deadline in 1 day"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: el plazo vence en 1 día"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ : échéance dans 1 jour"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "%@締切まであと 1 日"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 마감까지 1일 남았습니다"
           }
         },
         "zh-Hans": {
@@ -102,10 +174,28 @@
             "value": "%@ deadline in 3 hours"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: el plazo vence en 3 horas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ : échéance dans 3 heures"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "%@締切まであと 3 時間"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 마감까지 3시간 남았습니다"
           }
         },
         "zh-Hans": {
@@ -125,10 +215,28 @@
             "value": "%@ deadline in 7 days"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: el plazo vence en 7 días"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ : échéance dans 7 jours"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "%@締切まであと 7 日"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 마감까지 7일 남았습니다"
           }
         },
         "zh-Hans": {
@@ -148,10 +256,28 @@
             "value": "%lld conferences"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld congresos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld congrès"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "学会 %lld 件"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "학회 %lld개"
           }
         },
         "zh-Hans": {
@@ -171,10 +297,28 @@
             "value": "%lld deadlines"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld plazos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld échéances"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "締切 %lld 件"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마감 %lld건"
           }
         },
         "zh-Hans": {
@@ -194,10 +338,28 @@
             "value": "%lld"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld 件"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld개"
           }
         },
         "zh-Hans": {
@@ -217,10 +379,28 @@
             "value": "%lld conferences · %lld countries & regions"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld congresos · %lld países y regiones"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld congrès · %lld pays et régions"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "学会 %lld 件 · %lld の国・地域"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "학회 %lld개 · 국가·지역 %lld곳"
           }
         },
         "zh-Hans": {
@@ -240,10 +420,28 @@
             "value": "%lld conferences · %lld fields"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld congresos · %lld campos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld congrès · %lld domaines"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "学会 %lld 件 · %lld 分野"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "학회 %lld개 · 분야 %lld개"
           }
         },
         "zh-Hans": {
@@ -263,10 +461,28 @@
             "value": "%lld d"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld d"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld j"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld 日"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld일"
           }
         },
         "zh-Hans": {
@@ -286,10 +502,28 @@
             "value": "3D globe"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Globo 3D"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Globe 3D"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "3D 地球儀"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3D 지구본"
           }
         },
         "zh-Hans": {
@@ -309,10 +543,28 @@
             "value": "The app only downloads the public conference list from the data website (the same open API as the web version). Add to Calendar asks for add-only access and never reads your events."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La app solo descarga la lista pública de congresos desde el sitio web de datos (la misma API abierta que la versión web). «Añadir al calendario» solo pide permiso para añadir y nunca lee tus eventos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'app télécharge uniquement la liste publique des congrès depuis le site de données (la même API ouverte que la version web). « Ajouter au calendrier » ne demande qu'un accès en ajout et ne lit jamais vos événements."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "アプリはデータ用 Web サイトから公開の学会リスト（Web 版と同じオープン API）をダウンロードするだけです。カレンダーへの追加は「追加のみ」の権限で、予定を読み取ることはありません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앱은 학회 데이터 웹사이트에서 공개된 학회 목록(웹 버전과 같은 공개 API)만 내려받습니다. 캘린더 추가는 ‘추가 전용’ 권한만 요청하며 일정을 읽지 않습니다."
           }
         },
         "zh-Hans": {
@@ -332,10 +584,28 @@
             "value": "OiOi ConfMap has no account, no analytics, no ads and no third-party SDKs. Saved conferences, settings and reminders stay on your device; if you're signed in to iCloud, saved conferences sync between your devices through your own iCloud key-value storage, which the developer cannot see."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OiOi ConfMap no tiene cuentas, analíticas, anuncios ni SDK de terceros. Tus congresos guardados, ajustes y avisos se quedan en tu dispositivo; si has iniciado sesión en iCloud, los congresos guardados se sincronizan entre tus dispositivos mediante tu propio almacenamiento clave-valor de iCloud, al que el desarrollador no tiene acceso."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OiOi ConfMap n'a ni compte, ni statistiques, ni publicités, ni SDK tiers. Vos congrès enregistrés, réglages et rappels restent sur votre appareil ; si vous êtes connecté à iCloud, les congrès enregistrés se synchronisent entre vos appareils via votre propre stockage clé-valeur iCloud, auquel le développeur n'a pas accès."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "OiOi ConfMap にはアカウント・解析・広告・サードパーティ SDK がありません。保存・設定・通知は端末内にのみ保存されます。iCloud にサインインしている場合、保存した学会はあなた自身の iCloud キー値ストアでデバイス間に同期され、開発者は見ることができません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OiOi ConfMap에는 계정, 분석, 광고, 서드파티 SDK가 없습니다. 저장한 학회, 설정, 알림은 기기에만 보관됩니다. iCloud에 로그인되어 있으면 저장한 학회가 사용자 본인의 iCloud 키-값 저장소를 통해 기기 간에 동기화되며, 개발자는 이를 볼 수 없습니다."
           }
         },
         "zh-Hans": {
@@ -355,10 +625,28 @@
             "value": "Previous year"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Año anterior"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Année précédente"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "前の年"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이전 연도"
           }
         },
         "zh-Hans": {
@@ -378,10 +666,28 @@
             "value": "Last update failed: %@"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La última actualización falló: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échec de la dernière mise à jour : %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "前回の更新に失敗しました：%@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마지막 업데이트 실패: %@"
           }
         },
         "zh-Hans": {
@@ -401,10 +707,28 @@
             "value": "Next deadline"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próximo plazo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prochaine échéance"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "次の締切"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다음 마감"
           }
         },
         "zh-Hans": {
@@ -424,10 +748,28 @@
             "value": "Next deadline (%@)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próximo plazo (%@)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prochaine échéance (%@)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "次の締切（%@）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다음 마감 (%@)"
           }
         },
         "zh-Hans": {
@@ -447,10 +789,28 @@
             "value": "Next year"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Año siguiente"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Année suivante"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "次の年"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다음 연도"
           }
         },
         "zh-Hans": {
@@ -470,10 +830,28 @@
             "value": "Data Not Collected"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se recopilan datos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune donnée collectée"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "データの収集なし"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "데이터를 수집하지 않음"
           }
         },
         "zh-Hans": {
@@ -493,10 +871,28 @@
             "value": "The organisers have not announced deadlines yet"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los organizadores aún no han anunciado los plazos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les organisateurs n'ont pas encore annoncé les échéances"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "主催者はまだ締切を発表していません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "주최 측이 아직 마감일을 발표하지 않았습니다"
           }
         },
         "zh-Hans": {
@@ -516,10 +912,28 @@
             "value": "Theme"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tema"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thème"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "テーマ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "테마"
           }
         },
         "zh-Hans": {
@@ -539,10 +953,28 @@
             "value": "Today"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoy"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aujourd'hui"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "今日"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오늘"
           }
         },
         "zh-Hans": {
@@ -562,10 +994,28 @@
             "value": "Meeting"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Congreso"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Congrès"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "会期"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "학회 기간"
           }
         },
         "zh-Hans": {
@@ -585,10 +1035,28 @@
             "value": "Conference"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Congreso"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Congrès"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "学会"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "학회"
           }
         },
         "zh-Hans": {
@@ -608,10 +1076,28 @@
             "value": "Conference name / link:"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre del congreso / enlace:"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nom du congrès / lien :"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "学会名 / リンク："
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "학회 이름 / 링크:"
           }
         },
         "zh-Hans": {
@@ -631,10 +1117,28 @@
             "value": "Conference Deadlines Map"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapa de plazos de congresos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carte des échéances de congrès"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "学会マップ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "학회 마감 지도"
           }
         },
         "zh-Hans": {
@@ -654,10 +1158,28 @@
             "value": "Conferences"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Congresos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Congrès"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "学会数"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "학회 수"
           }
         },
         "zh-Hans": {
@@ -677,10 +1199,28 @@
             "value": "Conference data (CC BY 4.0)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datos de congresos (CC BY 4.0)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Données des congrès (CC BY 4.0)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "学会データ（CC BY 4.0）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "학회 데이터 (CC BY 4.0)"
           }
         },
         "zh-Hans": {
@@ -700,10 +1240,28 @@
             "value": "Conference dates"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fechas del congreso"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dates du congrès"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "会期"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "학회 일정"
           }
         },
         "zh-Hans": {
@@ -723,10 +1281,28 @@
             "value": "Which fields do you follow?"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Qué campos sigues?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quels domaines suivez-vous ?"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "どの分野をフォローしますか？"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "어떤 분야를 팔로우하시나요?"
           }
         },
         "zh-Hans": {
@@ -746,10 +1322,28 @@
             "value": "All"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "すべて"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전체"
           }
         },
         "zh-Hans": {
@@ -769,10 +1363,28 @@
             "value": "All fields"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos los campos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous les domaines"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "すべての分野"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모든 분야"
           }
         },
         "zh-Hans": {
@@ -792,10 +1404,28 @@
             "value": "Followed fields"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tus campos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos domaines"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "フォロー中の分野"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "관심 분야"
           }
         },
         "zh-Hans": {
@@ -815,10 +1445,28 @@
             "value": "Followed fields"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Campos seguidos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Domaines suivis"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "フォロー中の分野"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "관심 분야"
           }
         },
         "zh-Hans": {
@@ -838,10 +1486,28 @@
             "value": "Close"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fermer"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "閉じる"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "닫기"
           }
         },
         "zh-Hans": {
@@ -861,10 +1527,28 @@
             "value": "Built-in snapshot"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia integrada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instantané intégré"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "内蔵スナップショット"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내장 스냅숏"
           }
         },
         "zh-Hans": {
@@ -884,10 +1568,28 @@
             "value": "Share"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartir"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partager"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "共有"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "공유"
           }
         },
         "zh-Hans": {
@@ -907,10 +1609,28 @@
             "value": "Switch to 3D globe"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambiar al globo 3D"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passer au globe 3D"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "3D 地球儀に切り替え"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3D 지구본으로 전환"
           }
         },
         "zh-Hans": {
@@ -930,10 +1650,28 @@
             "value": "Switch to flat map"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambiar al mapa plano"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passer à la carte plane"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "平面地図に切り替え"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "평면 지도로 전환"
           }
         },
         "zh-Hans": {
@@ -953,10 +1691,28 @@
             "value": "left"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "restante"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "restant"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "残り"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "남음"
           }
         },
         "zh-Hans": {
@@ -976,10 +1732,28 @@
             "value": "Add to Calendar"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir al calendario"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter au calendrier"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "カレンダーに追加"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "캘린더에 추가"
           }
         },
         "zh-Hans": {
@@ -999,10 +1773,28 @@
             "value": "Medicine"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medicina"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Médecine"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "医学"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "의학"
           }
         },
         "zh-Hans": {
@@ -1022,10 +1814,28 @@
             "value": "Upcoming deadlines"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próximos plazos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échéances à venir"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "まもなく締切"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다가오는 마감"
           }
         },
         "zh-Hans": {
@@ -1045,10 +1855,28 @@
             "value": "Original %@ %@ %@"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original: %@ %@ %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original : %@ %@ %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "元の表記 %@ %@ %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원래 표기 %@ %@ %@"
           }
         },
         "zh-Hans": {
@@ -1068,10 +1896,28 @@
             "value": "Cancel"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "キャンセル"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "취소"
           }
         },
         "zh-Hans": {
@@ -1091,10 +1937,28 @@
             "value": "Remove from saved"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar de guardados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retirer des enregistrés"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "保存を解除"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장 해제"
           }
         },
         "zh-Hans": {
@@ -1114,10 +1978,28 @@
             "value": "Only applies to ranked computer-science conferences"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo se aplica a congresos de informática clasificados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'applique uniquement aux congrès d'informatique classés"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "ランクのある情報科学の学会にのみ適用"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "등급이 있는 컴퓨터과학 학회에만 적용됩니다"
           }
         },
         "zh-Hans": {
@@ -1137,10 +2019,28 @@
             "value": "Tells you how long until the next deadline among your saved conferences (or followed fields)."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te dice cuánto falta para el próximo plazo de tus congresos guardados (o de tus campos)."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indique le temps restant avant la prochaine échéance de vos congrès enregistrés (ou de vos domaines)."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "保存した学会（またはフォロー中の分野）で一番近い締切までの時間を教えます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장한 학회(또는 관심 분야)에서 가장 가까운 마감까지 남은 시간을 알려 줍니다."
           }
         },
         "zh-Hans": {
@@ -1160,10 +2060,28 @@
             "value": "What's wrong:"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qué está mal:"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce qui est erroné :"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "誤っている点："
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "잘못된 부분:"
           }
         },
         "zh-Hans": {
@@ -1183,10 +2101,28 @@
             "value": "Countries & regions"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Países y regiones"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pays et régions"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "国・地域"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "국가·지역"
           }
         },
         "zh-Hans": {
@@ -1206,10 +2142,28 @@
             "value": "Country ranking"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ranking por país"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Classement par pays"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "国・地域ランキング"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "국가·지역 순위"
           }
         },
         "zh-Hans": {
@@ -1229,10 +2183,28 @@
             "value": "Country borders (public domain, web version)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fronteras (dominio público, versión web)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frontières (domaine public, version web)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "国境（パブリックドメイン、Web 版）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "국경선 (퍼블릭 도메인, 웹 버전)"
           }
         },
         "zh-Hans": {
@@ -1252,10 +2224,28 @@
             "value": "Flag icons (MIT)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iconos de banderas (MIT)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icônes de drapeaux (MIT)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "国旗アイコン（MIT）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "국기 아이콘 (MIT)"
           }
         },
         "zh-Hans": {
@@ -1275,10 +2265,28 @@
             "value": "Opens the conference's hologram card in OiOi ConfMap."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la tarjeta holográfica del congreso en OiOi ConfMap."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvre la carte holographique du congrès dans OiOi ConfMap."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "OiOi ConfMap で学会のホログラムカードを開きます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OiOi ConfMap에서 학회의 홀로그램 카드를 엽니다."
           }
         },
         "zh-Hans": {
@@ -1298,10 +2306,28 @@
             "value": "Tap “Save” on a hologram card. You'll get on-device reminders 7 days, 1 day and 3 hours before each deadline, and a Live Activity in the last 24 hours."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca «Guardar» en una tarjeta holográfica. Recibirás avisos en el dispositivo 7 días, 1 día y 3 horas antes de cada plazo, y una Actividad en Vivo en las últimas 24 horas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez « Enregistrer » sur une carte holographique. Vous recevrez des rappels sur l'appareil 7 jours, 1 jour et 3 heures avant chaque échéance, et une activité en direct pendant les dernières 24 heures."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "ホログラムカードで「保存」をタップ。締切の 7 日前・1 日前・3 時間前に端末内で通知し、最後の 24 時間はダイナミックアイランドにも表示します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "홀로그램 카드에서 ‘저장’을 탭하세요. 마감 7일·1일·3시간 전에 기기에서 알려 드리고, 마지막 24시간에는 Dynamic Island에도 표시합니다."
           }
         },
         "zh-Hans": {
@@ -1321,10 +2347,28 @@
             "value": "Venue TBA"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sede por confirmar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lieu à confirmer"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "会場未定"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "장소 미정"
           }
         },
         "zh-Hans": {
@@ -1344,10 +2388,28 @@
             "value": "Globe"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Globo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Globe"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "地球"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지구본"
           }
         },
         "zh-Hans": {
@@ -1367,10 +2429,28 @@
             "value": "Earth & Environment"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tierra y medio ambiente"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terre et environnement"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "地球・環境"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지구·환경"
           }
         },
         "zh-Hans": {
@@ -1390,10 +2470,28 @@
             "value": "Night-earth texture (NASA, no copyright)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Textura de la Tierra de noche (NASA, sin derechos de autor)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texture de la Terre la nuit (NASA, libre de droits)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "夜の地球テクスチャ（NASA、著作権なし）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "야간 지구 텍스처 (NASA, 저작권 없음)"
           }
         },
         "zh-Hans": {
@@ -1413,10 +2511,28 @@
             "value": "City coordinates (CC BY 4.0)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coordenadas de ciudades (CC BY 4.0)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coordonnées des villes (CC BY 4.0)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "都市の座標（CC BY 4.0）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도시 좌표 (CC BY 4.0)"
           }
         },
         "zh-Hans": {
@@ -1436,10 +2552,28 @@
             "value": "Night sky"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cielo nocturno"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ciel nocturne"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "夜空"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "밤하늘"
           }
         },
         "zh-Hans": {
@@ -1459,10 +2593,28 @@
             "value": "days"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "días"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "jours"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "日"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "일"
           }
         },
         "zh-Hans": {
@@ -1482,10 +2634,28 @@
             "value": "Fields"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Campos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Domaines"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "分野"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "분야"
           }
         },
         "zh-Hans": {
@@ -1505,10 +2675,28 @@
             "value": "Done"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "完了"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "완료"
           }
         },
         "zh-Hans": {
@@ -1528,10 +2716,28 @@
             "value": "Website"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sitio web"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Site officiel"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "公式サイト"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "공식 웹사이트"
           }
         },
         "zh-Hans": {
@@ -1551,10 +2757,28 @@
             "value": "Added to Calendar"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadido al calendario"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouté au calendrier"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "カレンダーに追加しました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "캘린더에 추가했습니다"
           }
         },
         "zh-Hans": {
@@ -1574,10 +2798,28 @@
             "value": "Removed from saved"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminado de guardados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retiré des enregistrés"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "保存を解除しました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장을 해제했습니다"
           }
         },
         "zh-Hans": {
@@ -1597,10 +2839,28 @@
             "value": "Updated online"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizado en línea"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mis à jour en ligne"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "オンラインで更新済み"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "온라인으로 업데이트됨"
           }
         },
         "zh-Hans": {
@@ -1620,10 +2880,28 @@
             "value": "Closed"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clôturé"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "締切済み"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마감됨"
           }
         },
         "zh-Hans": {
@@ -1643,10 +2921,28 @@
             "value": "Saved"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrés"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "保存済み"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장됨"
           }
         },
         "zh-Hans": {
@@ -1666,10 +2962,28 @@
             "value": "Saved — you'll be reminded before the deadline"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardado: te avisaremos antes del plazo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistré : vous serez prévenu avant l'échéance"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "保存しました。締切前に通知します"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장했습니다. 마감 전에 알려 드립니다"
           }
         },
         "zh-Hans": {
@@ -1689,10 +3003,28 @@
             "value": "Flat map, no hologram effects, saves battery. On automatically when Reduce Motion is on."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapa plano, sin efectos holográficos y con menos consumo de batería. Se activa solo si «Reducir movimiento» está activado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carte plane, sans effets holographiques, plus économe en batterie. Activé automatiquement si « Réduire les animations » est activé."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "平面地図・ホログラム効果なしで省電力。「視差効果を減らす」がオンなら自動で有効。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "평면 지도, 홀로그램 효과 없음, 배터리 절약. 시스템의 ‘동작 줄이기’가 켜져 있으면 자동으로 적용됩니다."
           }
         },
         "zh-Hans": {
@@ -1712,10 +3044,28 @@
             "value": "Year timeline"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cronología anual"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chronologie annuelle"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "年間タイムライン"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "연간 타임라인"
           }
         },
         "zh-Hans": {
@@ -1735,10 +3085,28 @@
             "value": "Start exploring"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empezar a explorar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commencer"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "はじめる"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시작하기"
           }
         },
         "zh-Hans": {
@@ -1758,10 +3126,28 @@
             "value": "Format"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formato"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "形式"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "형식"
           }
         },
         "zh-Hans": {
@@ -1781,10 +3167,28 @@
             "value": "Restore built-in data"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar datos integrados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurer les données intégrées"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "内蔵データに戻す"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내장 데이터로 복원"
           }
         },
         "zh-Hans": {
@@ -1804,10 +3208,28 @@
             "value": "Mine"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mis congresos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mes congrès"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "マイ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내 학회"
           }
         },
         "zh-Hans": {
@@ -1827,10 +3249,28 @@
             "value": "Or only these (pick several)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O solo estos (puedes elegir varios)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ou seulement ceux-ci (choix multiple)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "または次の分野だけ（複数選択可）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "또는 다음 분야만 보기 (복수 선택 가능)"
           }
         },
         "zh-Hans": {
@@ -1850,10 +3290,28 @@
             "value": "Deadline"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otro"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autre"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "締切"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기타"
           }
         },
         "zh-Hans": {
@@ -1873,10 +3331,28 @@
             "value": "Deadlines"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plazos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échéances"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "締切"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마감"
           }
         },
         "zh-Hans": {
@@ -1896,10 +3372,28 @@
             "value": "Live Activity in the last 24 hours (Dynamic Island)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actividad en Vivo en las últimas 24 horas (Dynamic Island)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activité en direct pendant les 24 dernières heures (Dynamic Island)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "締切前 24 時間はライブアクティビティ（ダイナミックアイランド）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마감 전 24시간 동안 실시간 현황 표시 (Dynamic Island)"
           }
         },
         "zh-Hans": {
@@ -1919,10 +3413,28 @@
             "value": "Days to deadline"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Días hasta el plazo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jours avant l'échéance"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "締切までの日数"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마감까지 남은 일수"
           }
         },
         "zh-Hans": {
@@ -1942,10 +3454,28 @@
             "value": "TBA"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por anunciar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À annoncer"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "未発表"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "발표 예정"
           }
         },
         "zh-Hans": {
@@ -1965,10 +3495,28 @@
             "value": "Always confirm dates on the official conference website. Spotted an error? Tell us via Settings → Report a data error."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirma siempre las fechas en el sitio web oficial del congreso. ¿Has visto un error? Avísanos en Ajustes → Informar de un error en los datos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérifiez toujours les dates sur le site officiel du congrès. Une erreur ? Signalez-la via Réglages → Signaler une erreur de données."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "日付は必ず公式サイトでご確認ください。誤りは「設定 → データの誤りを報告」からお知らせください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마감일은 반드시 학회 공식 웹사이트에서 확인하세요. 오류를 발견하면 ‘설정 → 데이터 오류 신고’로 알려 주세요."
           }
         },
         "zh-Hans": {
@@ -1988,10 +3536,28 @@
             "value": "Deadlines · %@ (%@)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plazos · %@ (%@)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échéances · %@ (%@)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "締切 · %@ (%@)"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마감 시각 · %@ (%@)"
           }
         },
         "zh-Hans": {
@@ -2011,10 +3577,28 @@
             "value": "Deadline type"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo de plazo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type d'échéance"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "締切の種類"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마감 유형"
           }
         },
         "zh-Hans": {
@@ -2034,10 +3618,28 @@
             "value": "Open the app to save conferences"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la app para guardar congresos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez l'app pour enregistrer des congrès"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "アプリで学会を保存してください"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앱을 열어 학회를 저장하세요"
           }
         },
         "zh-Hans": {
@@ -2057,10 +3659,28 @@
             "value": "Open conference"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir congreso"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir un congrès"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "学会を開く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "학회 열기"
           }
         },
         "zh-Hans": {
@@ -2080,10 +3700,28 @@
             "value": "Opens the hologram card"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la tarjeta holográfica"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvre la carte holographique"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "ホログラムカードを開く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "홀로그램 카드를 엽니다"
           }
         },
         "zh-Hans": {
@@ -2103,10 +3741,28 @@
             "value": "Report a data error"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informar de un error en los datos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signaler une erreur de données"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "データの誤りを報告"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "데이터 오류 신고"
           }
         },
         "zh-Hans": {
@@ -2126,10 +3782,28 @@
             "value": "Drag to rotate, pinch to zoom"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrastra para girar, pellizca para ampliar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faites glisser pour pivoter, pincez pour zoomer"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "ドラッグで回転、ピンチでズーム"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "드래그하여 회전, 핀치하여 확대/축소"
           }
         },
         "zh-Hans": {
@@ -2149,10 +3823,28 @@
             "value": "The next 3 deadlines."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los 3 próximos plazos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les 3 prochaines échéances."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "次の 3 件の締切。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다음 마감 3건."
           }
         },
         "zh-Hans": {
@@ -2172,10 +3864,28 @@
             "value": "Submit"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soumettre"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "投稿ページ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "제출하기"
           }
         },
         "zh-Hans": {
@@ -2195,10 +3905,28 @@
             "value": "1 day before"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 día antes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 jour avant"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "1 日前"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1일 전"
           }
         },
         "zh-Hans": {
@@ -2218,10 +3946,28 @@
             "value": "3 hours before"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 horas antes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 heures avant"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "3 時間前"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3시간 전"
           }
         },
         "zh-Hans": {
@@ -2241,10 +3987,28 @@
             "value": "7 days before"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 días antes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 jours avant"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "7 日前"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7일 전"
           }
         },
         "zh-Hans": {
@@ -2264,10 +4028,28 @@
             "value": "Reminders"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avisos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rappels"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "通知"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "알림"
           }
         },
         "zh-Hans": {
@@ -2287,10 +4069,28 @@
             "value": "Reminders are computed and delivered on this device only — no server involved."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los avisos se calculan y se envían solo en este dispositivo, sin ningún servidor."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les rappels sont calculés et envoyés uniquement sur cet appareil, sans aucun serveur."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "通知はすべて端末内で計算・配信され、サーバーを経由しません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "알림은 모두 이 기기에서 계산·발송되며 서버를 거치지 않습니다."
           }
         },
         "zh-Hans": {
@@ -2310,10 +4110,28 @@
             "value": "Search conferences, cities, countries…"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar congresos, ciudades, países…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher congrès, villes, pays…"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "学会・都市・国を検索…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "학회, 도시, 국가 검색…"
           }
         },
         "zh-Hans": {
@@ -2333,10 +4151,28 @@
             "value": "Search results"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resultados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Résultats"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "検索結果"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "검색 결과"
           }
         },
         "zh-Hans": {
@@ -2356,10 +4192,28 @@
             "value": "Abstract"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Résumé"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "抄録"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "초록"
           }
         },
         "zh-Hans": {
@@ -2379,10 +4233,28 @@
             "value": "Save"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrer"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "保存"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장"
           }
         },
         "zh-Hans": {
@@ -2402,10 +4274,28 @@
             "value": "Once you save conferences only yours appear here; for now it shows the first 40 in your fields."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuando guardes congresos solo aparecerán los tuyos; por ahora se muestran los 40 primeros de tus campos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une fois des congrès enregistrés, seuls les vôtres s'affichent ici ; pour l'instant, les 40 premiers de vos domaines."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "保存すると自分の学会だけを表示します。今は関心分野の最初の 40 件を表示しています。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "학회를 저장하면 여기에는 저장한 학회만 표시됩니다. 지금은 관심 분야의 처음 40개를 보여 줍니다."
           }
         },
         "zh-Hans": {
@@ -2425,10 +4315,28 @@
             "value": "Reminders for saved conferences"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avisos de congresos guardados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rappels des congrès enregistrés"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "保存した学会の締切通知"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장한 학회 마감 알림"
           }
         },
         "zh-Hans": {
@@ -2448,10 +4356,28 @@
             "value": "Countdown to the next deadline among saved conferences (or followed fields)."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuenta atrás hasta el próximo plazo de tus congresos guardados (o de tus campos)."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compte à rebours jusqu'à la prochaine échéance de vos congrès enregistrés (ou de vos domaines)."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "保存した学会（なければフォロー中の分野）の次の締切までのカウントダウン。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장한 학회(없으면 관심 분야)에서 가장 가까운 마감까지 카운트다운합니다."
           }
         },
         "zh-Hans": {
@@ -2471,10 +4397,28 @@
             "value": "Saved conferences sync between your devices through your own iCloud"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tus congresos guardados se sincronizan entre tus dispositivos con tu propio iCloud"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos congrès enregistrés se synchronisent entre vos appareils via votre propre iCloud"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "保存した学会はあなた自身の iCloud でデバイス間に同期されます"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장한 학회는 사용자 본인의 iCloud로 기기 간에 동기화됩니다"
           }
         },
         "zh-Hans": {
@@ -2494,10 +4438,28 @@
             "value": "Data"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Données"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "データ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "데이터"
           }
         },
         "zh-Hans": {
@@ -2517,10 +4479,28 @@
             "value": "Data sources & licences"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuentes de datos y licencias"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sources des données et licences"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "データの出典とライセンス"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "데이터 출처 및 라이선스"
           }
         },
         "zh-Hans": {
@@ -2540,10 +4520,28 @@
             "value": "Data version"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versión de los datos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version des données"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "データの版"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "데이터 버전"
           }
         },
         "zh-Hans": {
@@ -2563,10 +4561,28 @@
             "value": "Data correction"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrección de datos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correction de données"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "データ修正"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "데이터 수정 요청"
           }
         },
         "zh-Hans": {
@@ -2586,10 +4602,28 @@
             "value": "Couldn't add to Calendar"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo añadir al calendario"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d'ajouter au calendrier"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "カレンダーに追加できませんでした"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "캘린더에 추가할 수 없습니다"
           }
         },
         "zh-Hans": {
@@ -2609,10 +4643,28 @@
             "value": "Early-bird registration"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inscripción anticipada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inscription anticipée"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "早期登録"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사전 등록"
           }
         },
         "zh-Hans": {
@@ -2632,10 +4684,28 @@
             "value": "Time zone unverified"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zona horaria sin verificar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuseau horaire non vérifié"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "タイムゾーン未確認"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시간대 미확인"
           }
         },
         "zh-Hans": {
@@ -2655,10 +4725,28 @@
             "value": "Time zone unverified · counting down to the earliest possible moment"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zona horaria sin verificar · cuenta atrás hasta el momento más temprano posible"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuseau horaire non vérifié · compte à rebours jusqu'au moment le plus tôt possible"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "タイムゾーン未確認 · 最も早い時刻で計算"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시간대 미확인 · 가능한 가장 이른 시각 기준으로 카운트다운"
           }
         },
         "zh-Hans": {
@@ -2678,10 +4766,28 @@
             "value": "Tomorrow"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mañana"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demain"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "明日"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내일"
           }
         },
         "zh-Hans": {
@@ -2701,10 +4807,28 @@
             "value": "Display"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pantalla"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Affichage"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "表示"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "표시"
           }
         },
         "zh-Hans": {
@@ -2724,10 +4848,28 @@
             "value": "No upcoming deadlines right now"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay plazos próximos por ahora"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune échéance à venir pour l'instant"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "今のところ近い締切はありません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 다가오는 마감이 없습니다"
           }
         },
         "zh-Hans": {
@@ -2747,10 +4889,28 @@
             "value": "Late-breaking"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última hora"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dernière minute"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "レイトブレイキング"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "레이트브레이킹"
           }
         },
         "zh-Hans": {
@@ -2770,10 +4930,28 @@
             "value": "Not signed in to iCloud: saved items stay on this device"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin sesión en iCloud: lo guardado solo está en este dispositivo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non connecté à iCloud : les enregistrements restent sur cet appareil"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "iCloud 未サインイン：保存はこの端末のみ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud에 로그인하지 않음: 저장 항목은 이 기기에만 보관됩니다"
           }
         },
         "zh-Hans": {
@@ -2793,10 +4971,28 @@
             "value": "This week"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta semana"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette semaine"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "今週"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이번 주"
           }
         },
         "zh-Hans": {
@@ -2816,10 +5012,28 @@
             "value": "local time"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hora local"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "heure locale"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "現地時刻"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현지 시간"
           }
         },
         "zh-Hans": {
@@ -2839,10 +5053,28 @@
             "value": "Cached on device"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caché en el dispositivo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache sur l'appareil"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "端末キャッシュ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기기 캐시"
           }
         },
         "zh-Hans": {
@@ -2862,10 +5094,28 @@
             "value": "Source"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Origen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "取得元"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "출처"
           }
         },
         "zh-Hans": {
@@ -2885,10 +5135,28 @@
             "value": "Welcome"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenido"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenue"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "ようこそ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "환영합니다"
           }
         },
         "zh-Hans": {
@@ -2908,10 +5176,28 @@
             "value": "Correct information and source:"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Información correcta y fuente:"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Information correcte et source :"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "正しい情報と出典："
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "올바른 정보와 출처:"
           }
         },
         "zh-Hans": {
@@ -2931,10 +5217,28 @@
             "value": "No deadlines match"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún plazo coincide"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune échéance ne correspond"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "条件に合う締切はありません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "조건에 맞는 마감이 없습니다"
           }
         },
         "zh-Hans": {
@@ -2954,10 +5258,28 @@
             "value": "Registration"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inscripción"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inscription"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "登録"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "등록"
           }
         },
         "zh-Hans": {
@@ -2977,10 +5299,28 @@
             "value": "Update data now"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizar datos ahora"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettre à jour les données"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "今すぐデータを更新"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금 데이터 업데이트"
           }
         },
         "zh-Hans": {
@@ -3000,10 +5340,28 @@
             "value": "Filter"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtrar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtrer"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "絞り込み"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "필터"
           }
         },
         "zh-Hans": {
@@ -3023,10 +5381,28 @@
             "value": "Simple mode"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo sencillo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode simplifié"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "シンプルモード"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "간결 모드"
           }
         },
         "zh-Hans": {
@@ -3046,10 +5422,28 @@
             "value": "Pure black (OLED)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Negro puro (OLED)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noir pur (OLED)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "純黒（OLED 省電力）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "완전한 검정 (OLED 절전)"
           }
         },
         "zh-Hans": {
@@ -3069,10 +5463,28 @@
             "value": "Online"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En línea"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En ligne"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "オンライン"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "온라인"
           }
         },
         "zh-Hans": {
@@ -3092,10 +5504,28 @@
             "value": "Hybrid"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Híbrido"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hybride"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "ハイブリッド"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "하이브리드"
           }
         },
         "zh-Hans": {
@@ -3115,10 +5545,28 @@
             "value": "In person"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presencial"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En présentiel"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "対面"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대면"
           }
         },
         "zh-Hans": {
@@ -3138,10 +5586,28 @@
             "value": "Computer Science"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informática"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informatique"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "情報科学"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "컴퓨터과학"
           }
         },
         "zh-Hans": {
@@ -3161,10 +5627,28 @@
             "value": "Computer-science conference data (MIT)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datos de congresos de informática (MIT)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Données des congrès d'informatique (MIT)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "情報科学の学会データ（MIT）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "컴퓨터과학 학회 데이터 (MIT)"
           }
         },
         "zh-Hans": {
@@ -3184,10 +5668,28 @@
             "value": "Computer science rank"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clasificación de informática"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Classement en informatique"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "情報科学のランク"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "컴퓨터과학 등급"
           }
         },
         "zh-Hans": {
@@ -3207,10 +5709,28 @@
             "value": "Once subscribed, the Calendar app refreshes deadlines from the website by itself; independent of the reminders for saved conferences."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Al suscribirte, la app Calendario actualiza los plazos desde el sitio web por sí sola; es independiente de los avisos de congresos guardados."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une fois abonné, l'app Calendrier met à jour les échéances depuis le site web ; indépendant des rappels des congrès enregistrés."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "購読するとカレンダーが Web サイトから締切を定期更新します。アプリの保存通知とは独立しています。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "구독하면 캘린더 앱이 웹사이트에서 마감일을 정기적으로 업데이트합니다. 이 앱의 저장 알림과는 별개입니다."
           }
         },
         "zh-Hans": {
@@ -3230,10 +5750,28 @@
             "value": "Subscribe to field calendars (.ics)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suscribirse a calendarios por campo (.ics)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'abonner aux calendriers par domaine (.ics)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "分野カレンダーを購読（.ics）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "분야별 캘린더 구독 (.ics)"
           }
         },
         "zh-Hans": {
@@ -3253,10 +5791,28 @@
             "value": "Subscribe to this field's calendar (.ics)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suscribirse al calendario de este campo (.ics)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'abonner au calendrier de ce domaine (.ics)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "この分野のカレンダーを購読（.ics）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 분야 캘린더 구독 (.ics)"
           }
         },
         "zh-Hans": {
@@ -3276,10 +5832,28 @@
             "value": "Full licence text"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texto completo de la licencia"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texte intégral de la licence"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "ライセンス全文"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "라이선스 전문"
           }
         },
         "zh-Hans": {
@@ -3299,10 +5873,28 @@
             "value": "Paper"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Artículo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Article"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "論文"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "논문"
           }
         },
         "zh-Hans": {
@@ -3322,10 +5914,28 @@
             "value": "Settings"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "設定"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정"
           }
         },
         "zh-Hans": {
@@ -3345,10 +5955,28 @@
             "value": "Ranking system"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistema de clasificación"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Système de classement"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "ランキング"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "등급 체계"
           }
         },
         "zh-Hans": {
@@ -3368,16 +5996,75 @@
             "value": "Language"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "言語"
           }
         },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "언어"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "语言"
+          }
+        }
+      }
+    },
+    "语言切换后立即生效；会议名称保持原文。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language changes apply immediately; conference names stay in their original language."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El cambio de idioma se aplica al instante; los nombres de los congresos se mantienen en su idioma original."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le changement de langue s'applique immédiatement ; les noms des congrès restent dans leur langue d'origine."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "言語の変更はすぐに反映されます。学会名は原語のまま表示します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "언어 변경은 즉시 적용됩니다. 학회 이름은 원어 그대로 표시합니다."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "语言切换后立即生效；会议名称保持原文。"
           }
         }
       }
@@ -3391,10 +6078,28 @@
             "value": "Allow calendar access in Settings"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permite el acceso al calendario en Ajustes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorisez l'accès au calendrier dans Réglages"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "「設定」でカレンダーへの追加を許可してください"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정에서 캘린더 접근을 허용하세요"
           }
         },
         "zh-Hans": {
@@ -3414,10 +6119,28 @@
             "value": "until %@ deadline"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plazo: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échéance : %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "%@締切まで"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 마감까지"
           }
         },
         "zh-Hans": {
@@ -3437,10 +6160,28 @@
             "value": "System"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Igual que el sistema"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comme le système"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "システムに合わせる"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시스템 설정 따르기"
           }
         },
         "zh-Hans": {
@@ -3460,10 +6201,28 @@
             "value": "Skip — show all fields"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Omitir y mostrar todos los campos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passer et afficher tous les domaines"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "スキップしてすべて表示"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "건너뛰고 모든 분야 보기"
           }
         },
         "zh-Hans": {
@@ -3483,10 +6242,28 @@
             "value": "Nothing saved yet"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no has guardado nada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien d'enregistré pour l'instant"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "まだ保存がありません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장한 학회가 없습니다"
           }
         },
         "zh-Hans": {
@@ -3506,10 +6283,28 @@
             "value": "Nothing saved yet. Tap “Save” on the globe or in the list and you'll be reminded before deadlines."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no has guardado nada. Toca «Guardar» en el globo o en la lista y te avisaremos antes de cada plazo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien d'enregistré pour l'instant. Touchez « Enregistrer » sur le globe ou dans la liste pour être prévenu avant les échéances."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "まだ保存がありません。地球儀やリストで「保存」すると、締切前に通知します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 저장한 학회가 없습니다. 지구본이나 목록에서 ‘저장’을 탭하면 마감 전에 알려 드립니다."
           }
         },
         "zh-Hans": {
@@ -3529,10 +6324,28 @@
             "value": "No conferences or deadlines this year"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay congresos ni plazos este año"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun congrès ni échéance cette année"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "この年の学会・締切はありません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 연도에는 학회나 마감이 없습니다"
           }
         },
         "zh-Hans": {
@@ -3552,10 +6365,28 @@
             "value": "Notifications are off — open Settings to turn them on"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las notificaciones están desactivadas: actívalas en Ajustes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les notifications sont désactivées : activez-les dans Réglages"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "通知がオフです。設定でオンにしてください"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "알림이 꺼져 있습니다. 설정에서 켜세요"
           }
         },
         "zh-Hans": {
@@ -3575,10 +6406,28 @@
             "value": "Some fields' data (CC BY 4.0) and code (MIT)"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datos de algunos campos (CC BY 4.0) y código (MIT)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Données de certains domaines (CC BY 4.0) et code (MIT)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "一部分野のデータ（CC BY 4.0）とコード（MIT）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "일부 분야 데이터 (CC BY 4.0) 및 코드 (MIT)"
           }
         },
         "zh-Hans": {
@@ -3598,10 +6447,28 @@
             "value": "Reset"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réinitialiser"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "リセット"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "재설정"
           }
         },
         "zh-Hans": {
@@ -3621,10 +6488,28 @@
             "value": "Days left until the next deadline, on the Lock Screen."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Días que faltan para el próximo plazo, en la pantalla de bloqueo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jours restants avant la prochaine échéance, sur l'écran verrouillé."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "ロック画面に次の締切までの日数を表示します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "잠금 화면에 다음 마감까지 남은 일수를 표시합니다."
           }
         },
         "zh-Hans": {
@@ -3644,10 +6529,28 @@
             "value": "Conferences nearby"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Congresos cercanos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Congrès à proximité"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "近くの学会"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "주변 학회"
           }
         },
         "zh-Hans": {
@@ -3667,10 +6570,28 @@
             "value": "Privacy"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacidad"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confidentialité"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "プライバシー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "개인정보 보호"
           }
         },
         "zh-Hans": {
@@ -3690,10 +6611,28 @@
             "value": "Default"
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Predeterminado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Par défaut"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "既定"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기본"
           }
         },
         "zh-Hans": {
@@ -3713,10 +6652,28 @@
             "value": "All fields by default. Only affects the default filter and widgets; change any time."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por defecto, todos los campos. Solo afecta al filtro predeterminado y a los widgets; puedes cambiarlo cuando quieras."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous les domaines par défaut. N'affecte que le filtre par défaut et les widgets ; modifiable à tout moment."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "既定はすべての分野。既定の絞り込みとウィジェットにだけ影響し、いつでも変更できます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기본값은 모든 분야입니다. 기본 필터와 위젯에만 영향을 주며 언제든지 바꿀 수 있습니다."
           }
         },
         "zh-Hans": {
@@ -3736,10 +6693,28 @@
             "value": "By default you see conferences and deadlines in every field. You can pick just a few — change it any time in Settings."
           }
         },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por defecto verás congresos y plazos de todos los campos. También puedes elegir solo algunos y cambiarlo cuando quieras en Ajustes."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Par défaut, vous voyez les congrès et échéances de tous les domaines. Vous pouvez n'en choisir que quelques-uns et modifier ce choix à tout moment dans Réglages."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "既定ではすべての分野の学会と締切を表示します。いくつかだけ選ぶこともでき、「設定」でいつでも変更できます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기본적으로 모든 분야의 학회와 마감을 표시합니다. 몇 개만 선택할 수도 있으며, 언제든지 ‘설정’에서 변경할 수 있습니다."
           }
         },
         "zh-Hans": {

@@ -16,7 +16,7 @@ struct ConfMapApp: App {
             RootView()
                 .id(model.language)
                 .environment(model)
-                .environment(\.locale, AppLocalization.locale)
+                .environment(\.locale, model.locale)
                 .environment(\.oledTheme, model.settings.theme == .oled)
                 .preferredColorScheme(.dark)
                 .task {

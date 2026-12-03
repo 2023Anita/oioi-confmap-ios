@@ -235,11 +235,14 @@ struct HologramCardContent: View {
                         Text(verbatim: cd.clock).font(DesignTokens.Typography.mono(14, .bold)).foregroundStyle(tint)
                         Text("距\(LS(next.deadline.type.titleKey))截稿").font(.system(size: 11, weight: .semibold))
                             .foregroundStyle(DesignTokens.Colors.muted)
+                            .lineLimit(2).minimumScaleFactor(0.75).multilineTextAlignment(.center)
+                            .frame(maxWidth: 104)
                     }
                     .accessibilityElement(children: .combine)
                 } else {
                     CountdownRing(fraction: 0, color: DesignTokens.Colors.muted, lineWidth: 8)
                     Text(rows.isEmpty ? "截稿待公布" : "已截止").font(.system(size: 14, weight: .bold)).foregroundStyle(DesignTokens.Colors.muted)
+                        .lineLimit(2).minimumScaleFactor(0.75).multilineTextAlignment(.center).frame(maxWidth: 104)
                 }
             }
             .frame(width: 128, height: 128)
@@ -365,7 +368,8 @@ struct HoloActionLabel: View {
     var body: some View {
         VStack(spacing: 6) {
             Image(systemName: icon).font(.system(size: 20, weight: .semibold))
-            Text(title).font(.system(size: 13, weight: .bold)).lineLimit(1).minimumScaleFactor(0.7)
+            Text(title).font(.system(size: 13, weight: .bold)).lineLimit(2).minimumScaleFactor(0.7)
+                .multilineTextAlignment(.center).padding(.horizontal, 4)
         }
         .foregroundStyle(prominent ? DesignTokens.Colors.onCyan : DesignTokens.Colors.ink)
         .frame(maxWidth: .infinity).frame(height: 66)

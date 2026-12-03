@@ -9,11 +9,19 @@ struct LocalizedNames: Codable, Hashable, Sendable {
     var zh: String?
     var en: String?
     var ja: String?
+    /// Not in the API yet; filled from DisciplineNameTable when the catalog is built.
+    var ko: String? = nil
+    var es: String? = nil
+    var fr: String? = nil
 
+    /// Name in a UI language code ("zh-Hans", "en", "ja", "ko", "es", "fr"); English, then any, as fallback.
     func pick(_ language: String) -> String {
         switch language {
         case "zh-Hans": return zh ?? en ?? ja ?? ""
         case "ja": return ja ?? en ?? zh ?? ""
+        case "ko": return ko ?? en ?? zh ?? ""
+        case "es": return es ?? en ?? zh ?? ""
+        case "fr": return fr ?? en ?? zh ?? ""
         default: return en ?? zh ?? ja ?? ""
         }
     }
@@ -64,6 +72,12 @@ struct DisciplineCatalog: Sendable {
     private let topByLeaf: [String: String]
 
     init(tabs: [Discipline]) {
+        let tabs = tabs.map { t -> Discipline in
+            var t = t
+            t.names = DisciplineNameTable.complete(t.names, slug: t.slug)
+            t.children = t.children.map { c in var c = c; c.names = DisciplineNameTable.complete(c.names, slug: c.slug); return c }
+            return t
+        }
         self.tabs = tabs
         var m: [String: String] = [:]
         for t in tabs { for l in t.leafSlugs { m[l] = t.slug } }

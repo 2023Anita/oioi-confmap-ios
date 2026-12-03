@@ -68,6 +68,7 @@ struct HomeView: View {
                     .font(.system(size: 30, weight: .heavy))
                     .shadow(color: DesignTokens.Colors.cyan.opacity(0.35), radius: 8)
                 Text("会议地图").font(.system(size: 13, weight: .semibold)).foregroundStyle(DesignTokens.Colors.muted)
+                    .lineLimit(1).minimumScaleFactor(0.7)
             }
             Spacer()
             HStack(spacing: 10) {
@@ -119,6 +120,7 @@ struct HomeView: View {
             Circle().fill(DesignTokens.Colors.ok).frame(width: 6, height: 6).shadow(color: DesignTokens.Colors.ok, radius: 4)
             Text("\(list.count) 场会议 · \(countries) 个国家和地区")
                 .font(.system(size: 12.5)).foregroundStyle(DesignTokens.Colors.muted)
+                .lineLimit(1).minimumScaleFactor(0.8)
             if model.refreshing { ProgressView().controlSize(.mini).tint(DesignTokens.Colors.muted) }
         }
         .padding(.horizontal, 20)
@@ -144,7 +146,7 @@ struct NextDeadlinePill: View {
                 FlagCircle(code: conference.countryCode, size: 50, ring: DesignTokens.Colors.cyan.opacity(0.7))
                     .shadow(color: DesignTokens.Colors.cyan.opacity(0.45), radius: 7)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("下一个截稿").font(.system(size: 12, weight: .bold)).foregroundStyle(DesignTokens.Colors.cyan)
+                    Text("下一个截稿").font(.system(size: 12, weight: .bold)).foregroundStyle(DesignTokens.Colors.cyan).lineLimit(1).minimumScaleFactor(0.8)
                     Text(verbatim: conference.displayName).font(.system(size: 16, weight: .bold)).lineLimit(1)
                     HStack(spacing: 4) {
                         Text(LocalizedStringKey(deadline.type.titleKey))
@@ -159,7 +161,7 @@ struct NextDeadlinePill: View {
                         .font(DesignTokens.Typography.mono(cd.days >= 1 ? 19 : 21, .bold))
                         .foregroundStyle(.white)
                         .shadow(color: tint.opacity(0.8), radius: 6)
-                    Text("剩余").font(.system(size: 10, weight: .semibold)).foregroundStyle(tint.opacity(0.85))
+                    Text("剩余").font(.system(size: 10, weight: .semibold)).foregroundStyle(tint.opacity(0.85)).lineLimit(1).minimumScaleFactor(0.8)
                 }
                 .padding(.horizontal, 14)
                 .frame(height: 54)

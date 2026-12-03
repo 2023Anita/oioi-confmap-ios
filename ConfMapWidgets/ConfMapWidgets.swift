@@ -96,6 +96,7 @@ struct NextDeadlineWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "confmap.next", provider: SnapshotProvider()) { e in
             SmallView(entry: e).containerBackground(for: .widget) { WidgetBackground() }
+                .environment(\.locale, AppLocalization.locale)
         }
         .configurationDisplayName(Text("下一个截稿"))
         .description(Text("收藏会议（没有收藏时为关注学科）里最近的截稿倒计时。"))
@@ -113,6 +114,7 @@ private struct SmallView: View {
                     Text(verbatim: it.shortName).font(.system(size: 15, weight: .bold)).lineLimit(1)
                     Spacer(minLength: 0)
                     Text(LocalizedStringKey(it.kind.titleKey)).font(.system(size: 11, weight: .bold)).foregroundStyle(DesignTokens.Colors.cyan)
+                        .lineLimit(1).minimumScaleFactor(0.7)
                 }
                 CountdownText(at: it.at, now: entry.date, size: 34).lineLimit(1).minimumScaleFactor(0.6)
                 Text(it.at, format: .dateTime.month().day().hour().minute())
@@ -138,6 +140,7 @@ private struct EmptyWidget: View {
         VStack(alignment: .leading, spacing: 6) {
             Image(systemName: "star").foregroundStyle(DesignTokens.Colors.cyan)
             Text("打开 App 收藏会议").font(.system(size: 13, weight: .semibold)).foregroundStyle(.white)
+                .lineLimit(3).minimumScaleFactor(0.8)
         }
         .widgetURL(DeepLink.deadlines)
     }
@@ -149,6 +152,7 @@ struct UpcomingWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "confmap.upcoming", provider: SnapshotProvider()) { e in
             MediumView(entry: e).containerBackground(for: .widget) { WidgetBackground() }
+                .environment(\.locale, AppLocalization.locale)
         }
         .configurationDisplayName(Text("即将截稿"))
         .description(Text("接下来的 3 个截稿。"))
@@ -162,8 +166,8 @@ private struct MediumView: View {
         let items = Array(entry.items.prefix(3))
         VStack(alignment: .leading, spacing: 6) {
             HStack {
-                Text("即将截稿").font(.system(size: 15, weight: .bold))
-                Spacer()
+                Text("即将截稿").font(.system(size: 15, weight: .bold)).lineLimit(1).minimumScaleFactor(0.8)
+                Spacer(minLength: 6)
                 Text(entry.snapshot?.fromFavorites == true ? "已收藏" : "关注学科").font(.system(size: 11, weight: .bold))
                     .foregroundStyle(DesignTokens.Colors.cyan)
             }
@@ -172,8 +176,9 @@ private struct MediumView: View {
                 Link(destination: DeepLink.conference(it.id)) {
                     HStack(spacing: 8) {
                         FlagCircle(code: it.countryCode, size: 22)
-                        Text(verbatim: it.name).font(.system(size: 14, weight: .semibold)).lineLimit(1)
+                        Text(verbatim: it.name).font(.system(size: 14, weight: .semibold)).lineLimit(1).layoutPriority(1)
                         Text(verbatim: it.disciplineName).font(.system(size: 10, weight: .bold))
+                            .lineLimit(1).truncationMode(.tail).frame(maxWidth: 96)
                             .padding(.horizontal, 5).padding(.vertical, 1)
                             .foregroundStyle(DesignTokens.Colors.onCyan)
                             .background(RoundedRectangle(cornerRadius: 5).fill(Color(hex: it.disciplineColor)))
@@ -196,6 +201,7 @@ struct DaysLeftAccessoryWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "confmap.accessory", provider: SnapshotProvider()) { e in
             AccessoryView(entry: e).containerBackground(for: .widget) { Color.clear }
+                .environment(\.locale, AppLocalization.locale)
         }
         .configurationDisplayName(Text("截稿天数"))
         .description(Text("锁屏上显示下一个截稿还剩几天。"))
@@ -245,6 +251,7 @@ struct DeadlineLiveActivity: Widget {
     var body: some WidgetConfiguration {
         ActivityConfiguration(for: DeadlineActivityAttributes.self) { ctx in
             LockScreenActivity(attrs: ctx.attributes, state: ctx.state)
+                .environment(\.locale, AppLocalization.locale)
                 .activityBackgroundTint(Color.black.opacity(0.85))
                 .activitySystemActionForegroundColor(DesignTokens.Colors.cyan)
                 .widgetURL(DeepLink.conference(ctx.attributes.conferenceId))
@@ -261,7 +268,9 @@ struct DeadlineLiveActivity: Widget {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(verbatim: ctx.attributes.name).font(.system(size: 17, weight: .bold)).lineLimit(1)
                         Text("\(ctx.state.kindTitle)截稿").font(.system(size: 13, weight: .semibold)).foregroundStyle(.secondary)
+                            .lineLimit(1).minimumScaleFactor(0.8)
                     }
+                    .environment(\.locale, AppLocalization.locale)
                 }
                 DynamicIslandExpandedRegion(.bottom) {
                     HStack {
@@ -303,7 +312,7 @@ private struct LockScreenActivity: View {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(verbatim: attrs.name).font(.system(size: 19, weight: .bold)).lineLimit(1)
                     HStack(spacing: 4) {
-                        Text("\(state.kindTitle)截稿")
+                        Text("\(state.kindTitle)截稿").lineLimit(1).minimumScaleFactor(0.8)
                         Text(verbatim: "·")
                         Text(state.deadline, format: .dateTime.hour().minute())
                     }

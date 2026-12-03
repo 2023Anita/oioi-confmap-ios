@@ -26,6 +26,8 @@ final class AppModel {
     var tab: AppTab = .globe
     var selected: Conference?            // hologram card
     var showPicker = false
+    /// Unsaved selection on the discipline picker (survives the view rebuild of a language switch).
+    @ObservationIgnored var pickerDraft: Set<String>?
     /// Filter shared by 地球 chips (disciplines only) and the 截稿 tab.
     var globeDisciplines: Set<String> = []
 
@@ -33,6 +35,8 @@ final class AppModel {
     var now = Date()
 
     private(set) var language: String
+    /// Formatting locale for the chosen language (injected as \.locale at the root).
+    private(set) var locale: Locale
     @ObservationIgnored private let localBacking = DefaultsBacking(SharedStore.defaults)
     @ObservationIgnored private let favorites: FavoritesStore
     @ObservationIgnored private var cloudObserver: NSObjectProtocol?
@@ -41,6 +45,7 @@ final class AppModel {
     init() {
         AppLocalization.install()
         language = AppLocalization.resolvedCode
+        locale = AppLocalization.locale
         let s = AppSettings.load(DefaultsBacking(SharedStore.defaults))
         settings = s
         favorites = FavoritesStore(local: DefaultsBacking(SharedStore.defaults), cloud: CloudBacking())
@@ -151,20 +156,22 @@ final class AppModel {
         sideEffects()
     }
 
-    func sideEffects() {
+    /// `languageChanged`: also re-create already scheduled notifications, the widget timelines and a
+    /// running Live Activity so their text follows the new language right away.
+    func sideEffects(languageChanged: Bool = false) {
         let favs = favoriteConferences
         let now = Date()
         let snapshot = WidgetSnapshot.build(favorites: favs, followed: followed, catalog: catalog, language: language, now: now)
-        WidgetBridge.publish(snapshot)
+        WidgetBridge.publish(snapshot, force: languageChanged)
         let plan = settings.remindersEnabled
             ? ReminderPlanner.plan(favorites: favs, offsets: settings.reminderOffsets, now: now) : []
         let candidate = LiveActivityPlanner.candidate(favorites: favs, now: now)
         let enabled = settings.liveActivityEnabled
         let cat = catalog, lang = language
         Task {
-            await NotificationService.sync(plan: plan, language: lang)
+            await NotificationService.sync(plan: plan, language: lang, rebuild: languageChanged)
             await LiveActivityService.endPassed(now: now)
-            await LiveActivityService.sync(candidate: candidate, enabled: enabled, catalog: cat, language: lang)
+            await LiveActivityService.sync(candidate: candidate, enabled: enabled, catalog: cat, language: lang, relabel: languageChanged)
         }
     }
 
@@ -172,11 +179,16 @@ final class AppModel {
 
     var languageChoice: AppLanguageChoice { AppLocalization.choice }
 
-    /// Switches the in-app language; RootView is re-created via .id(language).
+    /// Switches the in-app language immediately (no relaunch): the choice is saved in the App Group,
+    /// RootView is re-created via .id(language) with the new \.locale, and notifications, widgets and
+    /// the Live Activity are re-rendered in the new language.
     func setLanguage(_ choice: AppLanguageChoice) {
+        guard choice != AppLocalization.choice else { return }
         AppLocalization.set(choice)
+        let changed = AppLocalization.resolvedCode != language
         language = AppLocalization.resolvedCode
-        sideEffects()
+        locale = AppLocalization.locale
+        sideEffects(languageChanged: changed)
         SpotlightService.index(index.conferences.filter { $0.isUpcoming(at: now) }, catalog: catalog, language: language)
     }
 
