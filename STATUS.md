@@ -9,6 +9,8 @@
 - diag run 47046027613（build 7 代码 144fc6a）：ko/zh-acl27 卡片能出来，但 en/zh-euroanaesthesia 10–12 s 后仍半透明；main thread 采样 ~99% 卡在 GlobeSceneController.project()（cameraNode.presentation / convertPosition / projectPoint 每帧在主线程等 SceneKit 渲染锁）。ISO8601 缓存只是次要优化。
 - **真正修复 fea3acb**：徽章投影移到渲染线程（renderer(_:didApplyAnimationsAtTime:)），主线程每帧只做朝向 step，两次 hop 都合并（不排队）。CI 47048058928 绿；diag run 47048068406：5 种 case 在 5 s 时卡片全部完整显示，主线程采样全在 mach_msg（空闲）。
 - tag ios-v1.0.0-b7 → TestFlight run 47050366816 = **build 8**；metadata build 改 8。截图 run 47048071760（fea3acb）。
+- 截图 run 47048071760 已检查（6.9" 1320×2868、13" 2064×2752，无调试叠层，卡片完整），每语言 5 张（01-globe/02-card/03-deadlines/04-mine/05-disciplines）转 RGB 后提交到 appstore/screenshots/{iphone,ipad}/<lang>/（commit fde74c2）。build 8 上传 14:33 CST，14:53 仍 PROCESSING。
+- ASC 截图已上传：asc-submit run 47052404890（shots），7 个商店语言 × (iPhone 6.9" 5 张 + iPad 13" 5 张) = 70 张，全部 COMPLETE（es-MX/es-ES 共用 es）。
 - 待做：build 8 VALID → 检查截图 → 复制到 appstore/screenshots → asc-submit meta,shots,check → submit。
 
 ## 标识
