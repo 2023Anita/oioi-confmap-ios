@@ -108,16 +108,18 @@ struct ConferenceIndex: Sendable {
             if s == 0 { continue }
             out.append((c, s))
         }
-        let key: (Conference) -> Double = { c in
-            if let n = c.nextDeadline(after: now) { return n.at.timeIntervalSince1970 }
-            return 1e12 + (c.startDate?.timeIntervalSince1970 ?? 0)
+        // sort key computed once per conference (not once per comparison)
+        let keyed: [(c: Conference, score: Double, key: Double)] = out.map { c, s in
+            let k: Double
+            if let n = c.nextDeadline(after: now) { k = n.at.timeIntervalSince1970 }
+            else { k = 1e12 + (c.startDate?.timeIntervalSince1970 ?? 0) }
+            return (c, s, k)
         }
-        out.sort { a, b in
-            if !f.query.isEmpty && a.1 != b.1 { return a.1 > b.1 }
-            let ka = key(a.0), kb = key(b.0)
-            return ka != kb ? ka < kb : a.0.name < b.0.name
+        let sorted = keyed.sorted { a, b in
+            if !f.query.isEmpty && a.score != b.score { return a.score > b.score }
+            return a.key != b.key ? a.key < b.key : a.c.name < b.c.name
         }
-        return out.map(\.0)
+        return sorted.map(\.c)
     }
 
     /// Deadline rows for the 截稿 tab: future deadlines only, sorted by instant (or by score when searching).

@@ -269,9 +269,18 @@ enum ISO8601 {
         let f = ISO8601DateFormatter(); f.formatOptions = [.withInternetDateTime, .withFractionalSeconds]; return f
     }()
 
+    /// Parsed instants by string. Deadlines are re-read on every list/sort pass (hundreds of
+    /// conferences × several deadlines, many times a second while the UI animates), and
+    /// ISO8601DateFormatter is slow, so each distinct string is parsed once.
+    nonisolated(unsafe) private static var cache: [String: Date?] = [:]
+
     static func parse(_ s: String) -> Date? {
         lock.lock(); defer { lock.unlock() }
-        return full.date(from: s) ?? frac.date(from: s)
+        if let hit = cache[s] { return hit }
+        let d = full.date(from: s) ?? frac.date(from: s)
+        if cache.count > 20_000 { cache.removeAll(keepingCapacity: true) }
+        cache[s] = d
+        return d
     }
 
     static func string(_ d: Date) -> String {
