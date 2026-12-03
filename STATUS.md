@@ -1,56 +1,39 @@
-# OiOi ConfMap iOS — STATUS
+# OiOi ConfMap · 会议地图 iOS — 上线状态（v1.0.0 (3) · TestFlight 内部测试）
 
-## 2026-12-03 · Step 2: SwiftUI code written locally (not built on macOS yet)
+更新：2026-12-03 CST。仅内部 TestFlight；**未提交 App Review、未开外部测试、未发布**。网页仓库 oioi-confmap 未推送（不归本仓库）。
 
-Nothing pushed, no GitHub repo, no App Store Connect changes, nothing uploaded.
+## 标识
+- ASC App「OiOi ConfMap」，Apple ID **6842254026**，SKU oioi-confmap，主语言 English (U.S.)，2026-12-03 浏览器创建；版本 1.0 处于 Prepare for Submission（未动，元数据/价格/隐私均未填）
+- Bundle ID（开发者门户浏览器注册，2026-12-03）：
+  - `com.oioiacademy.confmap`「OiOi ConfMap」：App Groups（group.com.oioiacademy.confmap）、iCloud（Include CloudKit support 选项，未注册容器，仅用 KVS）、Time Sensitive Notifications；**未开 Push**（实时活动为本地启动）
+  - `com.oioiacademy.confmap.widgets`「OiOi ConfMap Widgets」：App Groups（同一组）
+  - App Group `group.com.oioiacademy.confmap`「OiOi ConfMap」
+  - fastlane 日志确认：主 App = IN_APP_PURCHASE（默认）, USERNOTIFICATIONS_TIMESENSITIVE, ICLOUD, APP_GROUPS；小组件 = IN_APP_PURCHASE, APP_GROUPS。未丢弃任何 entitlement。
+- Team Q363G77A3C；ASC API Key HVZY65836S，Issuer 73f0cdb5-90de-4e48-9354-549fdbba3611
+- iPhone + iPad，iOS 18+
 
-### Done
-- **Icon**: neutral badge (cyan→violet orb + orbit ring + white map pin, no country) replaces the
-  China flag. `ios-design/v1/AppIcon-1024-neutral.png` (= `AppIcon-1024.png`), home-screen strip
-  re-rendered; copied into `ConfMap/Resources/Assets.xcassets/AppIcon.appiconset`.
-- XcodeGen project (app + widget extension + hostless test bundle), Info.plist / entitlements /
-  PrivacyInfo for both targets, xcconfig API base, fastlane (Data Cosmos / Sleep Magic signing
-  approach), CI drafts (macos-26, tag `ios-v*`, TestFlight) in `ci-drafts/` — not enabled.
-- Core (pure Foundation) + 39 XCTests, **compiled with -warnings-as-errors and passing on Linux**
-  (Swift 6.1.2, `tools/linux_check.sh`), decoding the real bundled `all.json` (973 editions,
-  556 discipline/series pairs, 61 countries). The app's zone parser reproduces every one of the
-  web build's precomputed UTC instants.
-- All app/widget Swift files pass `swiftc -parse` (31 files). String Catalog: 163 keys + 3 Info.plist
-  keys, zh-Hans / en / ja all translated, `build_strings.py --check` passes.
-- 271 flags rasterised to PNG asset catalog (Shared/Flags.xcassets, used by app + widgets).
+## 仓库与 CI
+- 公开仓库 https://github.com/2023Anita/oioi-confmap-ios （本地 ios-app/ 即仓库根；作者 Lixin Yin <126993554+2023Anita@users.noreply.github.com>；代码 MIT（LICENSE），App 图标保留版权（ART_LICENSE.md），第三方数据/素材许可在 ConfMap/Resources/Licenses/）
+- Workflows：`.github/workflows/ci.yml`（push：字符串/JSON 校验 → 模拟器 Debug 编译 → 39 个单测）、`ios-testflight.yml`（推 `ios-v*` tag 或手动 → fastlane beta → 上传 → 内部组/测试员/状态）、`asc-testflight.yml`（手动：group,status | invite）。原 ci-drafts/ 已移入 .github/workflows/ 并删除。
+- Actions secrets（浏览器从保险库填入，2026-12-03）：ASC_KEY_ID / ASC_ISSUER_ID / ASC_KEY_P8 / IOS_DIST_P12_A / IOS_DIST_P12_B / IOS_DIST_P12_PASSWORD；Workflow permissions = Read and write
+- 签名：沿用 Apple Distribution 证书 **J6DKR537D6**（与 Data Cosmos 相同的 .p12，SHA-256 8369f430…4b14）。App Store 描述文件 "OiOi ConfMap AppStore com.oioiacademy.confmap" / "… .widgets" 由 fastlane sigh 用 API key 创建/拉取。公开仓库无任何证书/私钥。
+- **p12 secret 问题**：浏览器写入的 IOS_DIST_P12_A / _B 各自在第 2124 位之后多出 32 / 33 个字符（像是末尾被重打了一段）。tools/b64_diag.py 新增 `repair_runs`：用 DER 头算出真实长度（4248），每段各去掉一段连续字符，只接受 SHA-256 完全匹配的结果（日志出 ::warning::，不打印内容）。以后可重新保存这两个 secret 让警告消失。
 
-### Not verified (needs macOS + Xcode 26 / device)
-- Type-checking and building of every SwiftUI / SceneKit / MapKit / WidgetKit / ActivityKit /
-  AppIntents / EventKit file (Linux can only parse them). Expect a handful of small compile fixes.
-- Globe: SceneKit texture V orientation (assumed v=0 = top = north) and east/west direction of the
-  custom mesh; badge projection alignment; frame rate on older devices; atmosphere shader modifier.
-- Hologram: beam end point is a fixed screen point (80 % height) under the card, not the projected
-  venue — the globe is rotated so the venue sits there, but it is approximate.
-- Liquid Glass look on iOS 26 vs material fallback on iOS 18; mask-based scan reveal.
-- Live Activity start (only while the app is foreground — ActivityKit rule), Dynamic Island layout,
-  widget timelines, notification delivery, iCloud KVS sync between two devices, Spotlight,
-  Siri phrases, ImageRenderer share image, EventKit write-only prompt.
-- `Map(position:interactionModes:)` without content builder and `onMapCameraChange` reclustering.
+## 提交 / 运行
+- 4ade886 v1 全部代码 + workflows（tag ios-v1.0.0）→ ec46e57 p12 结构诊断 → **e7b2287** p12 双段修复（tag **ios-v1.0.0-b2**）
+- CI 绿：run 47019829851（4ade886）——**模拟器 Debug 第一次编译即通过，0 条编译警告**（Xcode 26.6，macos-26 runner），39/39 单测通过；e7b2287 的 CI run 47020979192 也绿
+- TestFlight 成功：run **47020981473**（tag ios-v1.0.0-b2，CURRENT_PROJECT_VERSION=3），签名、Release 归档、导出、上传一次通过
+- 前 2 次 TestFlight 失败（47020467837、47020680111）都在解码 p12 证书步骤，不是代码
+- 编译期代码修改：**无**（Linux 上写的 Swift 在 Xcode 26.6 上直接通过）
 
-### Before the first TestFlight
-1. Register App Group `group.com.oioiacademy.confmap` in the developer portal and assign it to
-   `com.oioiacademy.confmap` and `.widgets` (ASC API can't create groups); iCloud (KVS only) and
-   Time-Sensitive Notifications are enabled by fastlane `ensure_app_ids`.
-2. Create the GitHub repo, copy `ci-drafts/*.yml` → `.github/workflows/`, add secrets.
-3. Point `CONFMAP_API_BASE` at the deployed API if it differs from the default.
+## TestFlight（仅内部）
+- Build **1.0.0 (3)**：见下方状态行
+- 内部组「Internal」（id e716a15f-c1a9-43ac-a924-334a21fcbfd6，hasAccessToAllBuilds = true）；测试员 Lixin Yin 524607986@qq.com 由 API 创建并加入
+- 状态查询：workflow_dispatch asc-testflight.yml
 
-### Decisions
-- **SceneKit** for the globe (proven in Data Cosmos, `projectPoint` for the SwiftUI badge overlay,
-  works on iOS 18–26); all placement math is renderer-agnostic in `Core/Logic/GlobeLayout.swift`.
-- Country badge anchor = spherical centroid of that country's venues (not the capital).
-- Favourites sync with **NSUbiquitousKeyValueStore** (per-id newest-wins merge with tombstones),
-  not CloudKit: no container, no schema, works offline, falls back to local-only.
-- Metal is used for the title's chromatic aberration only; the scan reveal and scanlines are
-  SwiftUI masks/Canvas so the glass/material backdrop of the card keeps working.
-- Theme = "夜空" (navy) or "纯黑 OLED" — the design is night-only, so no light theme.
-- "Simple mode" (or system Reduce Motion) → flat map, no auto-rotation, no hologram effects.
-- Widgets show favourites; with no favourites they show the next deadlines in followed fields.
-- Live Activity: earliest favourite deadline within 24 h; one activity at a time; ended 15 min after.
-- Reminder ids `dl.<conf>.<kind>.<epoch>.<offset>`; reconcile is idempotent, capped at 60 pending.
-- Bundled licences: data CC BY 4.0, xzx34 MIT/CC BY, ccf-deadlines MIT, GeoNames, Natural Earth,
-  NASA Black Marble, flag-icons (MapLibre/topojson are web-only, not bundled).
+## 已知问题 / 未验证
+- 未在真机/模拟器上看过运行效果：SceneKit 地球（贴图 V 方向/东西向、徽章投影对齐、帧率、大气着色器）、全息卡（光束终点、扫描显现、Metal 色差）、iOS 26 Liquid Glass 与 iOS 18 材质降级、iPad 布局、Dynamic Type、zh/en/ja 文案长度。
+- 实时活动 / 灵动岛、小组件时间线、截稿通知送达（含 Time Sensitive）、iCloud KVS 两机同步、Spotlight、Siri 短语、分享图、EventKit 只写权限弹窗，都只验证了能编译和签名。
+- 单测只覆盖 Core（解码、时区、筛选、聚类、提醒/实时活动/时间线计划、收藏合并、小组件快照）。
+- CONFMAP_API_BASE 仍为默认值；网页 API 部署后若地址不同需改 Config/ConfMap.xcconfig。
+- App Store 元数据、截图、隐私问卷、隐私/支持页、价格与地区、送审均未做。

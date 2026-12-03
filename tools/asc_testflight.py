@@ -94,6 +94,10 @@ def step_status(aid):
     builds = call("GET", f"/v1/builds?filter[app]={aid}&sort=-uploadedDate&limit=5&include=preReleaseVersion,buildBetaDetail")
     if not builds or not builds["data"]:
         print("No builds yet")
+        # Uploads that have not become builds yet (or were rejected during processing).
+        ups = call("GET", f"/v1/apps/{aid}/buildUploads?limit=5", ok=(200,))
+        for u in (ups or {}).get("data", []):
+            print("upload", u["id"], json.dumps(u.get("attributes", {}))[:1500])
         return
     inc = {(i["type"], i["id"]): i for i in builds.get("included", [])}
     g = internal_group(aid, create=False)
