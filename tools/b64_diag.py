@@ -29,6 +29,37 @@ def digest(b64):
     return hashlib.sha256(raw).hexdigest(), raw
 
 
+
+def analyse():
+    """Safe structure report (lengths, positions, booleans only — never content)."""
+    for name in ("IOS_DIST_P12_A", "IOS_DIST_P12_B"):
+        rawv = os.getenv(name, "")
+        c = clean(rawv)
+        bad = [i for i, ch in enumerate(rawv) if not re.match(r"[A-Za-z0-9+/=]", ch)]
+        print(f"{name}: raw={len(rawv)} clean={len(c)} removed={len(bad)} at {bad[:20]} starts_MII={c.startswith('MII')} '=' at {[i for i,ch in enumerate(c) if ch=='='][:10]}")
+        reps = []
+        for n in range(48, 7, -1):
+            seen = {}
+            for i in range(len(c) - n + 1):
+                k = c[i:i + n]
+                if k in seen:
+                    reps.append((n, seen[k], i))
+                    break
+                seen[k] = i
+            if reps:
+                break
+        print(f"  longest repeat (len, first, second): {reps}")
+        if name.endswith("A") and c.startswith("MII"):
+            hdr = base64.b64decode(c[:8])
+            if hdr[0] == 0x30 and hdr[1] == 0x82:
+                total = ((hdr[2] << 8) | hdr[3]) + 4
+                print(f"  DER says p12 is {total} bytes -> base64 length {((total + 2) // 3) * 4}")
+    a_, b_ = clean(os.getenv("IOS_DIST_P12_A", "")), clean(os.getenv("IOS_DIST_P12_B", ""))
+    # where does A+B stop decoding into a consistent DER prefix? check A-start inside B and B-start inside A
+    print(f"  B contains A[:16]: {a_[:16] in b_} at {b_.find(a_[:16])}; A contains B[:16]: {b_[:16] in a_} at {a_.find(b_[:16])}")
+    print(f"  A contains B[-16:]: {b_[-16:] in a_}; B contains A[-16:]: {a_[-16:] in b_} at {b_.find(a_[-16:])}")
+
+
 a, b = clean(os.getenv("IOS_DIST_P12_A", "")), clean(os.getenv("IOS_DIST_P12_B", ""))
 print(f"part lengths: A={len(a)} B={len(b)}")
 h, raw = digest(a + b)
@@ -52,6 +83,7 @@ if h != expected:
         if found:
             break
     if not found:
+        analyse()
         sys.exit("::error::p12 secret does not match the expected checksum and could not be repaired; re-save IOS_DIST_P12_A/B")
     which, i, n, raw = found
     print(f"::warning::repaired IOS_DIST_P12_{which}: removed {n} stray character(s) at position {i}; please re-save that secret")
