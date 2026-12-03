@@ -232,7 +232,7 @@ Les dates limites changent et sont parfois prolongées. Vérifiez toujours les d
 
 META = {
     "version": "1.0.0",
-    "build": "7",
+    "build": "8",
     "copyright": "2026 Lixin Yin",
     "releaseType": "AFTER_APPROVAL",
     "primaryCategory": "REFERENCE",

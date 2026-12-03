@@ -6,7 +6,10 @@
 - 已完成（前一个 worker）：ASC meta 步骤 run 47039099398（7 个商店语言 name/subtitle/描述/关键词/推广文本、支持/隐私 URL、类别 Reference/Education、年龄 4+、版权 2026 Lixin Yin、releaseType AFTER_APPROVAL、审核联系人与备注）；版本 1.0.0 PREPARE_FOR_SUBMISSION，当时挂 build 5；截图 0 张；无 reviewSubmission。
 - build 6（fd103b6, tag b5）、build 7（144fc6a, tag b6, TestFlight run 47046008212 success）已上传。
 - 浏览器（14:05）核对：App 隐私 Data Not Collected 已发布；免费；仅美国；Mac/Vision Pro 关；App Compliance 新声明“非受监管医疗器械”。
-- 待做：diag run 47046027613（build 7 代码）确认卡片不卡 → 截图 → shots → meta（挂 build 7）→ submit。
+- diag run 47046027613（build 7 代码 144fc6a）：ko/zh-acl27 卡片能出来，但 en/zh-euroanaesthesia 10–12 s 后仍半透明；main thread 采样 ~99% 卡在 GlobeSceneController.project()（cameraNode.presentation / convertPosition / projectPoint 每帧在主线程等 SceneKit 渲染锁）。ISO8601 缓存只是次要优化。
+- **真正修复 fea3acb**：徽章投影移到渲染线程（renderer(_:didApplyAnimationsAtTime:)），主线程每帧只做朝向 step，两次 hop 都合并（不排队）。CI 47048058928 绿；diag run 47048068406：5 种 case 在 5 s 时卡片全部完整显示，主线程采样全在 mach_msg（空闲）。
+- tag ios-v1.0.0-b7 → TestFlight run 47050366816 = **build 8**；metadata build 改 8。截图 run 47048071760（fea3acb）。
+- 待做：build 8 VALID → 检查截图 → 复制到 appstore/screenshots → asc-submit meta,shots,check → submit。
 
 ## 标识
 - ASC App「OiOi ConfMap」，Apple ID **6842254026**，SKU oioi-confmap，主语言 English (U.S.)，2026-12-03 浏览器创建；版本 1.0 处于 Prepare for Submission（未动，元数据/价格/隐私均未填）
