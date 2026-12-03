@@ -1,6 +1,6 @@
-# OiOi ConfMap · 会议地图 iOS — 上线状态（v1.0.0 (4) · TestFlight 内部测试）
+# OiOi ConfMap · 会议地图 iOS — 上线状态（v1.0.0 (5) · TestFlight 内部测试）
 
-更新：2026-12-03 11:40 CST。仅内部 TestFlight；**未提交 App Review、未开外部测试、未发布**。网页仓库 oioi-confmap 未推送（不归本仓库）。
+更新：2026-12-03 12:25 CST。仅内部 TestFlight；**未提交 App Review、未开外部测试、未发布**。网页仓库 oioi-confmap 未推送（不归本仓库）。
 
 ## 标识
 - ASC App「OiOi ConfMap」，Apple ID **6842254026**，SKU oioi-confmap，主语言 English (U.S.)，2026-12-03 浏览器创建；版本 1.0 处于 Prepare for Submission（未动，元数据/价格/隐私均未填）
@@ -20,6 +20,14 @@
 - 解析逻辑在 Core（AppLanguage.resolve：显式选择优先，否则按设备首选语言匹配，zh-Hant 归为简体，其他回落英文），LanguageTests 8 个测试。
 - CI 新增检查：编译产物 ConfMap.app 与 ConfMapWidgets.appex 中 6 个 .lproj 的 Localizable、app 的 InfoPlist.strings 都存在（run 47026802722 全部 ok）。
 
+## 数据源（build 5 起）
+- 背景：build 4 设置 → 数据显示“上次更新失败：HTTP 404”，因为默认 API https://oioi-academy.com/conferences/api/v1/ 尚未部署（网页部署不归本仓库，未动 oioi-confmap）。
+- **公开镜像**：本仓库 `data/api/v1/`（all.json + meta.json + ics/16 个 .ics，与内置快照同一份，generated 2026-12-02T22:22:41Z，973 场会议），经 https://raw.githubusercontent.com/2023Anita/oioi-confmap-ios/main/data/api/v1/ 提供；2026-12-03 curl 验证 all.json / meta.json / ics/cs.ics 均 200 且 JSON 有效。刷新：`WEB=../oioi-confmap tools/update_mirror.sh`（拒绝比现有镜像旧的构建）→ 提交 data/ 推 main；说明见 data/README.md。CI 检查镜像 JSON 有效且不比内置快照旧。
+- **顺序**：CONFMAP_API_BASE（官网接口）→ CONFMAP_API_MIRROR（GitHub 镜像，xcconfig + Info.plist `ConfMapAPIMirror`）→ 本机缓存 → 内置快照。每个源请求超时 10 s、整次下载 25 s；整个刷新另有 45 s 硬上限（task group 竞速），`defer` 保证转圈在任何路径（含取消/超时）都会停。
+- **校验**：能解码、api_version 1、不少于现有一半、`generated` 不早于当前数据（FeedValidator → FeedError.stale）；generated 相同视为“已是最新”不重写缓存。ETag 按源分别保存，只在当前数据是缓存时才发 If-None-Match。缓存比新版内置快照旧时改用内置快照。
+- **界面**：来源显示 官网接口 / GitHub 镜像 / 本机缓存 / 内置快照；按钮下一行灰色状态：“已更新：GitHub 镜像 · 时间”/“已是最新：…”/全部失败时“在线数据暂不可用，正在使用内置数据（日期）”（或本机缓存），不再显示原始 HTTP 错误；数据版本按所选语言格式化；去掉原始 URL，改为说明脚注。学科日历订阅（.ics）跟随上次成功的源。状态（源 + 时间）存 UserDefaults，重启后保留；“恢复为内置数据”会清掉。隐私页文案加上“或它在 GitHub 上的公开镜像”。新增/改动 9 个字符串 × 6 语言（Localizable 共 170 键）。
+- **Tab 栏遮挡**：设置（Form）、订阅日历、隐私、数据来源与许可/许可证全文、截稿、我的 的滚动内容都加 `.tabBarClearance()`（`contentMargins(.bottom, 64, for: .scrollContent)`），最后一行和页脚可滚到浮动 Tab 栏上方。地球页不是滚动视图，未改。
+
 ## 仓库与 CI
 - 公开仓库 https://github.com/2023Anita/oioi-confmap-ios （本地 ios-app/ 即仓库根；作者 Lixin Yin <126993554+2023Anita@users.noreply.github.com>；代码 MIT（LICENSE），App 图标保留版权（ART_LICENSE.md），第三方数据/素材许可在 ConfMap/Resources/Licenses/）
 - Workflows：`.github/workflows/ci.yml`（push：字符串/JSON 校验 → 模拟器 Debug 编译 → 39 个单测）、`ios-testflight.yml`（推 `ios-v*` tag 或手动 → fastlane beta → 上传 → 内部组/测试员/状态）、`asc-testflight.yml`（手动：group,status | invite）。原 ci-drafts/ 已移入 .github/workflows/ 并删除。
@@ -33,6 +41,7 @@
 - TestFlight 成功：run **47020981473**（tag ios-v1.0.0-b2，CURRENT_PROJECT_VERSION=3），签名、Release 归档、导出、上传一次通过
 - 前 2 次 TestFlight 失败（47020467837、47020680111）都在解码 p12 证书步骤，不是代码
 - 编译期代码修改：**无**（Linux 上写的 Swift 在 Xcode 26.6 上直接通过；1ef9f8b 也是一次通过）
+- **a6d3e18** 数据镜像回退 + 平静的离线状态 + Tab 栏底部留白（tag **ios-v1.0.0-b4** → build 5）：CI run 47031508855 绿（0 编译警告，50/50 单测；Linux check 50/50），TestFlight run 47032415836（CURRENT_PROJECT_VERSION=5）一次通过
 - 1ef9f8b：CI run 47026802722 绿（0 编译警告，47/47 单测，6 语言 lproj 检查通过）；TestFlight run 47027527973（CURRENT_PROJECT_VERSION=4）一次通过
 
 ## TestFlight（仅内部）
@@ -47,5 +56,6 @@
 - App Intents / Shortcuts 的标题与描述由系统按设备语言取（不跟 App 内选择）；Siri 短语 ko/es/fr 未实测。
 - 实时活动 / 灵动岛、小组件时间线、截稿通知送达（含 Time Sensitive）、iCloud KVS 两机同步、Spotlight、Siri 短语、分享图、EventKit 只写权限弹窗，都只验证了能编译和签名。
 - 单测只覆盖 Core（解码、时区、筛选、聚类、提醒/实时活动/时间线计划、收藏合并、小组件快照）。
-- CONFMAP_API_BASE 仍为默认值；网页 API 部署后若地址不同需改 Config/ConfMap.xcconfig。
+- CONFMAP_API_BASE 仍为默认值（目前 404，App 自动用 GitHub 镜像）；网页 API 部署后若地址不同需改 Config/ConfMap.xcconfig。镜像需随网页数据手动刷新（tools/update_mirror.sh）。
+- build 5 的镜像回退、状态行、Tab 栏留白都只在 CI 编译/单测验证，未在真机看过；build 4 转圈不停的确切原因未在设备上复现，已用 45 s 硬上限 + defer 兜底。
 - App Store 元数据、截图、隐私问卷、隐私/支持页、价格与地区、送审均未做。

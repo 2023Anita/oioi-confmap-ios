@@ -99,6 +99,12 @@ def step_status(aid):
         for u in (ups or {}).get("data", []):
             print("upload", u["id"], json.dumps(u.get("attributes", {}))[:1500])
         return
+    # Recent uploads too: one still processing (or rejected) is not a build yet.
+    ups = call("GET", f"/v1/apps/{aid}/buildUploads?limit=3", ok=(200,))
+    for u in (ups or {}).get("data", []):
+        at = u.get("attributes", {})
+        print("upload", u["id"], json.dumps({k: at.get(k) for k in ("cfBundleShortVersionString", "cfBundleVersion",
+              "state", "uploadedDate", "createdDate")})[:600])
     inc = {(i["type"], i["id"]): i for i in builds.get("included", [])}
     g = internal_group(aid, create=False)
     in_group = set()
