@@ -30,6 +30,48 @@ def digest(b64):
 
 
 
+def repair_runs(a, b, expected):
+    """Browser-typed secrets can gain a re-typed run of characters in each part. The DER header gives
+    the true total length; assume each part was half of it and try removing one contiguous run from
+    each part, accepting only an exact SHA-256 match. Returns (which, pos, n, raw) or None."""
+    try:
+        hdr = base64.b64decode(a[:8])
+    except (binascii.Error, ValueError):
+        return None
+    if hdr[:2] != b"\x30\x82":
+        return None
+    total = ((hdr[2] << 8) | hdr[3]) + 4
+    L = ((total + 2) // 3) * 4
+    half = L // 2
+    ea, eb = len(a) - half, len(b) - (L - half)
+    print(f"run repair: expected base64 length {L}; extra A={ea} B={eb}")
+    if ea < 0 or eb < 0 or half % 4:
+        return None
+
+    def cands(part, n):
+        seen = set()
+        for i in range(len(part) - n + 1):
+            c = part[:i] + part[i + n:]
+            if c in seen:
+                continue
+            seen.add(c)
+            try:
+                yield i, base64.b64decode(c, validate=True)
+            except (binascii.Error, ValueError):
+                continue
+
+    bl = list(cands(b, eb))
+    for i, ra in cands(a, ea):
+        h0 = hashlib.sha256(ra)
+        for j, rb in bl:
+            h = h0.copy()
+            h.update(rb)
+            if h.hexdigest() == expected:
+                print(f"::warning::repaired both parts: removed {ea} chars at A[{i}] and {eb} chars at B[{j}]; please re-save the secrets")
+                return ("A+B", i, ea, ra + rb)
+    return None
+
+
 def analyse():
     """Safe structure report (lengths, positions, booleans only — never content)."""
     for name in ("IOS_DIST_P12_A", "IOS_DIST_P12_B"):
@@ -82,6 +124,8 @@ if h != expected:
                 break
         if found:
             break
+    if not found:
+        found = repair_runs(a, b, expected)
     if not found:
         analyse()
         sys.exit("::error::p12 secret does not match the expected checksum and could not be repaired; re-save IOS_DIST_P12_A/B")
