@@ -150,7 +150,7 @@ struct HologramCardContent: View {
                 Button("下一个截稿（\(LS(n.deadline.type.titleKey))）") { addToCalendar(c, row: n) }
             }
             if c.startDate != nil { Button("会议日程") { addToCalendar(c, row: nil) } }
-            if let u = APIConfig.icsSubscription(DataService.shared.base, slug: model.catalog.top(for: c.discipline)) {
+            if let u = APIConfig.icsSubscription(model.feedBase, slug: model.catalog.top(for: c.discipline)) {
                 Button("订阅本学科日历（.ics）") { openURL(u) }
             }
             Button("取消", role: .cancel) {}

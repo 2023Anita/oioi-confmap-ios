@@ -1,0 +1,319 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OiOi Academy//OiOi ConfMap//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OiOi ConfMap · Mathematics
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:jmm-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260108
+SUMMARY:JMM 2026
+LOCATION:Washington DC\, United States
+URL:https://jointmathematicsmeetings.org/meetings/national/jmm2026/jmm2026-
+ home
+DESCRIPTION:Joint Mathematics Meetings\n美国数学联合会议\nhttps://j
+ ointmathematicsmeetings.org/meetings/national/jmm2026/jmm2026-home\nSource
+ : https://jointmathematicsmeetings.org/meetings/national/jmm2026/jmm2026-h
+ ome
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:siam-op-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260606
+SUMMARY:SIAM OP 2026
+LOCATION:Edinburgh\, United Kingdom
+URL:https://www.siam.org/conferences-events/siam-conferences/op26/
+DESCRIPTION:SIAM Conference on Optimization\n美国工业与应用数学学
+ 会优化会议\nhttps://www.siam.org/conferences-events/siam-conferences/
+ op26/\nSource: https://www.siam.org/conferences-events/siam-conferences/op
+ 26/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isba-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260704
+SUMMARY:ISBA World Meeting 2026
+LOCATION:WINC AICHI\, Nagoya\, Japan
+URL:https://isba2026.github.io/
+DESCRIPTION:World Meeting of the International Society for Bayesian Analysi
+ s\n国际贝叶斯分析学会世界大会\nhttps://isba2026.github.io/\nS
+ ource: https://isba2026.github.io/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ims-2026-2@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260710
+SUMMARY:IMS Annual Meeting 2026
+LOCATION:Salzburg\, Austria
+URL:https://imstat.org/2025/12/14/see-you-in-salzburg/
+DESCRIPTION:Institute of Mathematical Statistics Annual Meeting\n国际数
+ 理统计学会年会\nhttps://imstat.org/2025/12/14/see-you-in-salzburg/\
+ nSource: https://imstat.org/2025/12/14/see-you-in-salzburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:siam-an-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260711
+SUMMARY:SIAM AN 2026
+LOCATION:Cleveland\, United States
+URL:https://www.siam.org/conferences-events/siam-conferences/an26/
+DESCRIPTION:SIAM Annual Meeting\n美国工业与应用数学学会年会\nh
+ ttps://www.siam.org/conferences-events/siam-conferences/an26/\nSource: htt
+ ps://www.siam.org/conferences-events/siam-conferences/an26/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:focm-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260719
+SUMMARY:FoCM 2026
+LOCATION:Vienna\, Austria
+URL:https://focm2026.univie.ac.at/
+DESCRIPTION:Foundations of Computational Mathematics Conference\n计算数
+ 学基础大会\nhttps://focm2026.univie.ac.at/\nSource: https://focm2026.
+ univie.ac.at/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icm-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260731
+SUMMARY:ICM 2026
+LOCATION:Pennsylvania Convention Center\, Philadelphia\, United States
+URL:https://www.mathunion.org/icm/icm-2026
+DESCRIPTION:International Congress of Mathematicians\n国际数学家大会
+ \nhttps://www.mathunion.org/icm/icm-2026\nSource: https://www.mathunion.or
+ g/icm/icm-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jsm-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260807
+SUMMARY:JSM 2026
+LOCATION:Boston\, United States
+URL:https://ww2.amstat.org/meetings/jsm/2026/conferenceinfo.cfm
+DESCRIPTION:Joint Statistical Meetings\n联合统计会议\nhttps://ww2.ams
+ tat.org/meetings/jsm/2026/conferenceinfo.cfm\nSource: https://ww2.amstat.o
+ rg/meetings/jsm/2026/onlineprogram/index.cfm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icbs-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260822
+SUMMARY:ICBS 2026
+LOCATION:Beijing\, China
+URL:https://www.bimsa.cn/research_detail/ICBS2026.html
+DESCRIPTION:International Congress of Basic Science\n国际基础科学大
+ 会\nhttps://www.bimsa.cn/research_detail/ICBS2026.html\nSource: https://w
+ ww.bimsa.cn/news/info/ICBS2026.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jmm-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:JMM 2027
+LOCATION:Chicago\, United States
+URL:https://jointmathematicsmeetings.org/meetings/national/jmm2027/jmm2027-
+ home
+DESCRIPTION:Joint Mathematics Meetings\n美国数学联合会议\nhttps://j
+ ointmathematicsmeetings.org/meetings/national/jmm2027/jmm2027-home\nSource
+ : https://jointmathematicsmeetings.org/meetings/national/jmm2027/jmm2027-h
+ ome
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isi-wsc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270716
+SUMMARY:ISI WSC 2027
+LOCATION:Mulungushi International Conference Centre\, Lusaka\, Zambia
+URL:https://www.isi-next.org/conferences/isi-wsc2027/
+DESCRIPTION:ISI World Statistics Congress\n国际统计学会世界统计
+ 大会\nhttps://www.isi-next.org/conferences/isi-wsc2027/\nSource: https:/
+ /www.isi-next.org/conferences/isi-wsc2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iciam-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270717
+SUMMARY:ICIAM 2027
+LOCATION:World Forum\, The Hague\, Netherlands
+URL:https://iciam2027.org/
+DESCRIPTION:International Congress on Industrial and Applied Mathematics\n
+ 国际工业与应用数学大会\nhttps://iciam2027.org/\nSource: https:/
+ /iciam2027.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iciam-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261207T225900Z
+DTEND:20261207T225900Z
+SUMMARY:⏰ ICIAM 2027 · Abstract deadline
+DESCRIPTION:Minisymposium proposals and poster abstracts\nhttps://iciam2027
+ .org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ICIAM Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ismp-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270731
+SUMMARY:ISMP 2027
+LOCATION:Amsterdam\, Netherlands
+URL:https://ismp2027.mathopt.nl/
+DESCRIPTION:International Symposium on Mathematical Programming\n国际数
+ 学规划大会\nhttps://ismp2027.mathopt.nl/\nSource: https://ismp2027.ma
+ thopt.nl/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ims-2027-2@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270813
+SUMMARY:IMS Annual Meeting 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://imstat.org/meetings-calendar/2027-joint-statistical-meetings-im
+ s-annual-meeting/
+DESCRIPTION:Institute of Mathematical Statistics Annual Meeting\n国际数
+ 理统计学会年会\nhttps://imstat.org/meetings-calendar/2027-joint-sta
+ tistical-meetings-ims-annual-meeting/\nSource: https://imstat.org/meetings
+ -calendar/2027-joint-statistical-meetings-ims-annual-meeting/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ims-2027-2-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270202T045900Z
+DTEND:20270202T045900Z
+SUMMARY:⏰ IMS Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Contributed abstracts (held with JSM 2027)\nhttps://imstat.org/
+ meetings-calendar/2027-joint-statistical-meetings-ims-annual-meeting/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IMS Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jsm-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270813
+SUMMARY:JSM 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://ww2.amstat.org/meetings/jsm/2027/
+DESCRIPTION:Joint Statistical Meetings\n联合统计会议\nhttps://ww2.ams
+ tat.org/meetings/jsm/2027/\nSource: https://ww2.amstat.org/meetings/jsm/20
+ 27/submissions.cfm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jsm-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270202T045900Z
+DTEND:20270202T045900Z
+SUMMARY:⏰ JSM 2027 · Abstract deadline
+DESCRIPTION:Abstracts for all session types\nhttps://ww2.amstat.org/meeting
+ s/jsm/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:JSM Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jmm-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280109
+SUMMARY:JMM 2028
+LOCATION:Philadelphia\, United States
+URL:https://www.ams.org/meetings/national/nationalcalendar/jmm-upcoming
+DESCRIPTION:Joint Mathematics Meetings\n美国数学联合会议\nhttps://w
+ ww.ams.org/meetings/national/nationalcalendar/jmm-upcoming\nSource: https:
+ //www.ams.org/meetings/national/nationalcalendar/jmm-upcoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isba-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280618
+DTEND;VALUE=DATE:20280624
+SUMMARY:ISBA World Meeting 2028
+LOCATION:Baird Center\, Milwaukee\, United States
+URL:https://bayesian.org/
+DESCRIPTION:World Meeting of the International Society for Bayesian Analysi
+ s\n国际贝叶斯分析学会世界大会\nhttps://bayesian.org/\nSource:
+  https://bayesian.org/wp-content/uploads/2025/07/IB-2506.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecm-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280717
+DTEND;VALUE=DATE:20280722
+SUMMARY:ECM 2028
+LOCATION:Bologna\, Italy
+URL:https://sites.google.com/view/bo-ecm2028/home
+DESCRIPTION:European Congress of Mathematics\n欧洲数学大会\nhttps://s
+ ites.google.com/view/bo-ecm2028/home\nSource: https://sites.google.com/vie
+ w/bo-ecm2028/home
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ims-2028-2@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280724
+DTEND;VALUE=DATE:20280729
+SUMMARY:IMS Annual Meeting 2028
+LOCATION:Singapore\, Singapore
+URL:https://wc2028.com/
+DESCRIPTION:Institute of Mathematical Statistics Annual Meeting\n国际数
+ 理统计学会年会\nhttps://wc2028.com/\nSource: https://imstat.org/mee
+ tings-calendar/bernoulli-ims-12th-world-congress-in-probability-and-statis
+ tics/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:siam-an-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280812
+SUMMARY:SIAM AN 2028
+LOCATION:Minneapolis\, United States
+URL:https://www.siam.org/conferences-events/siam-conferences/an28/
+DESCRIPTION:SIAM Annual Meeting\n美国工业与应用数学学会年会\nh
+ ttps://www.siam.org/conferences-events/siam-conferences/an28/\nSource: htt
+ ps://www.siam.org/conferences-events/siam-conferences/an28/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

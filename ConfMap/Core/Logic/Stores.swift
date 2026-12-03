@@ -220,16 +220,50 @@ struct WidgetSnapshot: Codable, Equatable, Sendable {
 
 // MARK: - API configuration
 
+/// Where online data comes from, in the order DataService tries them.
+enum DataSourceKind: String, Codable, Sendable, CaseIterable {
+    case web, mirror
+
+    var titleKey: String {
+        switch self {
+        case .web: return "官网接口"
+        case .mirror: return "GitHub 镜像"
+        }
+    }
+}
+
+struct DataEndpoint: Sendable, Equatable {
+    var kind: DataSourceKind
+    var base: URL
+}
+
 enum APIConfig {
     static let defaultBase = "https://oioi-academy.com/conferences/api/v1/"
+    /// Public mirror of the same files inside the iOS repo (data/api/v1/).
+    static let defaultMirror = "https://raw.githubusercontent.com/2023Anita/oioi-confmap-ios/main/data/api/v1/"
+    /// Per-request timeout for each source (seconds); the whole download is capped by `resourceTimeout`.
+    static let requestTimeout: TimeInterval = 10
+    static let resourceTimeout: TimeInterval = 25
 
     /// Normalises a base URL from Info.plist / xcconfig (adds the trailing slash, rejects non-https).
-    static func base(from raw: String?) -> URL {
+    static func base(from raw: String?) -> URL { normalized(raw, fallback: defaultBase) }
+
+    /// Mirror base from Info.plist key ConfMapAPIMirror ← CONFMAP_API_MIRROR.
+    static func mirror(from raw: String?) -> URL { normalized(raw, fallback: defaultMirror) }
+
+    private static func normalized(_ raw: String?, fallback: String) -> URL {
         var s = (raw ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
-        if s.isEmpty || s.hasPrefix("$(") { s = defaultBase }
+        if s.isEmpty || s.hasPrefix("$(") { s = fallback }
         if !s.hasSuffix("/") { s += "/" }
-        guard let u = URL(string: s), u.scheme == "https" else { return URL(string: defaultBase)! }
+        guard let u = URL(string: s), u.scheme == "https", u.host != nil else { return URL(string: fallback)! }
         return u
+    }
+
+    /// Ordered online sources: website API first, then the mirror (dropped if it is the same URL).
+    static func endpoints(primary: URL, mirror: URL) -> [DataEndpoint] {
+        var out = [DataEndpoint(kind: .web, base: primary)]
+        if mirror != primary { out.append(DataEndpoint(kind: .mirror, base: mirror)) }
+        return out
     }
 
     static func url(_ base: URL, _ path: String) -> URL { base.appendingPathComponent(path) }
@@ -241,12 +275,50 @@ enum APIConfig {
     }
 }
 
-/// Accept a downloaded feed only if it decodes, is the supported version, and is not suspiciously
-/// small compared with what we have (protects against a half-deployed or truncated API).
+/// The feed's `generated` stamp (ISO 8601, e.g. 2026-12-02T22:22:41Z).
+enum FeedDate {
+    static func parse(_ s: String?) -> Date? {
+        guard let s = s?.trimmingCharacters(in: .whitespaces), !s.isEmpty else { return nil }
+        let f = ISO8601DateFormatter()
+        if let d = f.date(from: s) { return d }
+        f.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+        return f.date(from: s)
+    }
+
+    /// True only when both stamps parse and `candidate` is strictly older than `current`.
+    static func isOlder(_ candidate: String?, than current: String?) -> Bool {
+        guard let c = parse(candidate), let cur = parse(current) else { return false }
+        return c < cur
+    }
+
+    static func isSame(_ a: String?, _ b: String?) -> Bool {
+        guard let x = parse(a), let y = parse(b) else { return false }
+        return x == y
+    }
+}
+
+/// Accept a downloaded feed only if it decodes, is the supported version, is not suspiciously
+/// small compared with what we have (protects against a half-deployed or truncated API), and is
+/// not older than the data already shown (a lagging mirror never rolls the app back).
 enum FeedValidator {
-    static func accept(_ data: Data, current: Int) throws -> ConferenceFeed {
+    static func accept(_ data: Data, current: Int, currentGenerated: String? = nil) throws -> ConferenceFeed {
         let feed = try ConferenceFeed.decode(data)
         guard !feed.conferences.isEmpty, feed.conferences.count >= current / 2 else { throw FeedError.empty }
+        if FeedDate.isOlder(feed.generated, than: currentGenerated) { throw FeedError.stale }
         return feed
     }
+}
+
+/// What Settings → 数据 says about the last online check (never a raw HTTP error).
+enum DataStatus: Equatable, Sendable {
+    /// No check finished yet this session and none remembered.
+    case unknown
+    /// New data was downloaded from `source` at `at`.
+    case updated(DataSourceKind, Date)
+    /// `source` answered at `at` with nothing newer than what the app has.
+    case upToDate(DataSourceKind, Date)
+    /// Every online source failed; the app keeps using its cached or bundled data.
+    case offline(usingCache: Bool)
+
+    var isOffline: Bool { if case .offline = self { return true } else { return false } }
 }

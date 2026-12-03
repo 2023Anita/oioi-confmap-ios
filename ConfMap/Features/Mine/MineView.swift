@@ -21,6 +21,7 @@ struct MineView: View {
                     .padding(.bottom, 30)
                     .readableColumn()
                 }
+                .tabBarClearance()
             }
             .navigationTitle(Text("我的"))
         }

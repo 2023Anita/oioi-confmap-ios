@@ -1,0 +1,609 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OiOi Academy//OiOi ConfMap//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OiOi ConfMap · Earth & Environment
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ams-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260130
+SUMMARY:AMS Annual Meeting 2026
+LOCATION:Houston\, United States
+URL:https://annual.ametsoc.org/2026/
+DESCRIPTION:American Meteorological Society Annual Meeting\n美国气象学
+ 会年会\nhttps://annual.ametsoc.org/2026/\nSource: https://annual.ametso
+ c.org/2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:osm-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260228
+SUMMARY:Ocean Sciences Meeting 2026
+LOCATION:Glasgow\, United Kingdom
+URL:https://www.agu.org/ocean-sciences-meeting-2026
+DESCRIPTION:Ocean Sciences Meeting (AGU\, ASLO and The Oceanography Society
+ )\n海洋科学大会\nhttps://www.agu.org/ocean-sciences-meeting-2026\nSo
+ urce: https://www.aslo.org/meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aag-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260322
+SUMMARY:AAG Annual Meeting 2026
+LOCATION:Hilton Union Square\, San Francisco\, United States
+URL:https://www.aag.org/events/aag2026/
+DESCRIPTION:American Association of Geographers Annual Meeting\n美国地
+ 理学家协会年会\nhttps://www.aag.org/events/aag2026/\nSource: https:
+ //www.aag.org/events/aag2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egu-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260509
+SUMMARY:EGU General Assembly 2026
+LOCATION:Vienna\, Austria
+URL:https://www.egu26.eu/
+DESCRIPTION:European Geosciences Union General Assembly\n欧洲地球科学
+ 联合会大会\nhttps://www.egu26.eu/\nSource: https://www.egu.eu/meeting
+ s/general-assembly/meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setac-europe-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260522
+SUMMARY:SETAC Europe Annual Meeting 2026
+LOCATION:Maastricht\, Netherlands
+URL:https://www.setac.org/discover-events/global-meetings/setac-europe-36th
+ -annual-meeting.html
+DESCRIPTION:Society of Environmental Toxicology and Chemistry Europe Annual
+  Meeting\n国际环境毒理学与化学学会欧洲年会\nhttps://www.se
+ tac.org/discover-events/global-meetings/setac-europe-36th-annual-meeting.h
+ tml\nSource: https://www.setac.org/discover-events/global-meetings/setac-e
+ urope-36th-annual-meeting.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpgu-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260530
+SUMMARY:JpGU Meeting 2026
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://www.jpgu.org/meeting_e2026/
+DESCRIPTION:Japan Geoscience Union Meeting\n日本地球惑星科学联合
+ 会大会\nhttps://www.jpgu.org/meeting_e2026/\nSource: https://www.jpgu.o
+ rg/meeting_e2026/about.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isprs-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260712
+SUMMARY:ISPRS Congress 2026
+LOCATION:Toronto\, Canada
+URL:https://www.isprs2026toronto.com/
+DESCRIPTION:Congress of the International Society for Photogrammetry and Re
+ mote Sensing\n国际摄影测量与遥感学会大会\nhttps://www.isprs20
+ 26toronto.com/\nSource: https://www.isprs.org/society/congress.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:goldschmidt-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260718
+SUMMARY:Goldschmidt 2026
+LOCATION:Palais des congrès de Montréal\, Montreal\, Canada
+URL:https://conf.goldschmidt.info/goldschmidt/2026/meetingapp.cgi
+DESCRIPTION:Goldschmidt Conference (Geochemical Society and European Associ
+ ation of Geochemistry)\nGoldschmidt 国际地球化学大会\nhttps://conf
+ .goldschmidt.info/goldschmidt/2026/meetingapp.cgi\nSource: https://geochem
+ soc.org/events/goldschmidt-conference
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aogs-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260808
+SUMMARY:AOGS Annual Meeting 2026
+LOCATION:Fukuoka\, Japan
+URL:https://www.asiaoceania.org/AOGS2026/Home
+DESCRIPTION:Asia Oceania Geosciences Society Annual Meeting\n亚洲大洋
+ 洲地球科学学会年会\nhttps://www.asiaoceania.org/AOGS2026/Home\nSo
+ urce: https://www.asiaoceania.org/society/public.asp?page=annual_meetings_
+ 2026.asp
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igarss-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260815
+SUMMARY:IGARSS 2026
+LOCATION:Washington DC\, United States
+URL:https://2026.ieeeigarss.org/
+DESCRIPTION:IEEE International Geoscience and Remote Sensing Symposium\n国
+ 际地球科学与遥感大会\nhttps://2026.ieeeigarss.org/\nSource: http
+ s://2026.ieeeigarss.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ems-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260912
+SUMMARY:EMS Annual Meeting 2026
+LOCATION:Jaarbeurs\, Utrecht\, Netherlands
+URL:https://www.ems2026.eu/
+DESCRIPTION:Annual Meeting of the European Meteorological Society\n欧洲
+ 气象学会年会\nhttps://www.ems2026.eu/\nSource: https://www.ems2026.e
+ u/about/updates/call-for-abstracts.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gsa-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261015
+SUMMARY:GSA Connects 2026
+LOCATION:Colorado Convention Center\, Denver\, United States
+URL:https://connects.geosociety.org/
+DESCRIPTION:Geological Society of America Annual Meeting (GSA Connects)\n
+ 美国地质学会年会\nhttps://connects.geosociety.org/\nSource: https:
+ //www.geosociety.org/news/media-invitation-gsa-connects-2026-cover-the-con
+ versations-shaping-the-future-of-earth-science
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setac-na-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261106
+SUMMARY:SETAC North America Annual Meeting 2026
+LOCATION:Palais des congrès de Montréal\, Montreal\, Canada
+URL:https://www.setac.org/discover-events/global-meetings/setac-north-ameri
+ ca-47th-annual-meeting.html
+DESCRIPTION:Society of Environmental Toxicology and Chemistry North America
+  Annual Meeting\n国际环境毒理学与化学学会北美年会\nhttps:/
+ /www.setac.org/discover-events/global-meetings/setac-north-america-47th-an
+ nual-meeting.html\nSource: https://www.setac.org/discover-events/global-me
+ etings/setac-north-america-47th-annual-meeting.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agu-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261212
+SUMMARY:AGU Annual Meeting 2026
+LOCATION:Moscone Center\, San Francisco\, United States
+URL:https://www.agu.org/annual-meeting
+DESCRIPTION:American Geophysical Union Annual Meeting (formerly AGU Fall Me
+ eting)\n美国地球物理联合会年会\nhttps://www.agu.org/annual-meet
+ ing\nSource: https://www.agu.org/annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ams-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270115
+SUMMARY:AMS Annual Meeting 2027
+LOCATION:Denver\, United States
+URL:https://annual.ametsoc.org/2027/
+DESCRIPTION:American Meteorological Society Annual Meeting\n美国气象学
+ 会年会\nhttps://annual.ametsoc.org/2027/\nSource: https://annual.ametso
+ c.org/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aag-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+SUMMARY:AAG Annual Meeting 2027
+LOCATION:New York\, United States
+URL:https://www.aag.org/events/aag2027/
+DESCRIPTION:American Association of Geographers Annual Meeting\n美国地
+ 理学家协会年会\nhttps://www.aag.org/events/aag2027/\nSource: https:
+ //www.aag.org/events/aag2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aslo-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270306
+SUMMARY:ASLO Aquatic Sciences Meeting 2027
+LOCATION:Puerto Rico Convention Center\, San Juan\, Puerto Rico
+URL:https://www.aslo.org/san-juan-2027/
+DESCRIPTION:Aquatic Sciences Meeting of the Association for the Sciences of
+  Limnology and Oceanography\n美国湖沼与海洋学会水科学大会\nh
+ ttps://www.aslo.org/san-juan-2027/\nSource: https://www.aslo.org/san-juan-
+ 2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aslo-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270120T055900Z
+DTEND:20270120T055900Z
+SUMMARY:⏰ ASLO Aquatic Sciences Meeting 2027 · Abstract deadline
+DESCRIPTION:Late-breaking posters\, 11:59 pm CST (aslo.org/san-juan-2027/la
+ te-breaking-posters)\nhttps://www.aslo.org/san-juan-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASLO Aquatic Sciences Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egu-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270410
+SUMMARY:EGU General Assembly 2027
+LOCATION:Vienna\, Austria
+URL:https://www.egu27.eu/
+DESCRIPTION:European Geosciences Union General Assembly\n欧洲地球科学
+ 联合会大会\nhttps://www.egu27.eu/\nSource: https://www.egu27.eu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egu-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270112T120000Z
+DTEND:20270112T120000Z
+SUMMARY:⏰ EGU General Assembly 2027 · Abstract deadline
+DESCRIPTION:Abstract submission\nhttps://www.egu27.eu/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EGU General Assembly Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:setac-europe-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270430
+SUMMARY:SETAC Europe Annual Meeting 2027
+LOCATION:Palexpo\, Geneva\, Switzerland
+URL:https://www.setac.org/discover-events/global-meetings/setac-europe-37th
+ -annual-meeting.html
+DESCRIPTION:Society of Environmental Toxicology and Chemistry Europe Annual
+  Meeting\n国际环境毒理学与化学学会欧洲年会\nhttps://www.se
+ tac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting.h
+ tml\nSource: https://www.setac.org/discover-events/global-meetings/setac-e
+ urope-37th-annual-meeting.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpgu-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270529
+SUMMARY:JpGU Meeting 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://www.jpgu.org/meeting_e2027/
+DESCRIPTION:Japan Geoscience Union Meeting\n日本地球惑星科学联合
+ 会大会\nhttps://www.jpgu.org/meeting_e2027/\nSource: https://www.jpgu.o
+ rg/meeting_e2027/about.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jpgu-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270216T080000Z
+DTEND:20270216T080000Z
+SUMMARY:⏰ JpGU Meeting 2027 · Abstract deadline
+DESCRIPTION:Final abstract deadline\, 17:00 JST (jpgu.org/meeting_e2027/sub
+ mission.php)\; the early deadline\, with a lower fee\, is 23:59 JST on Feb
+ ruary 3.\nhttps://www.jpgu.org/meeting_e2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:JpGU Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:goldschmidt-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270717
+SUMMARY:Goldschmidt 2027
+LOCATION:Paris\, France
+URL:https://conf.goldschmidt.info/goldschmidt/2027/meetingapp.cgi
+DESCRIPTION:Goldschmidt Conference (Geochemical Society and European Associ
+ ation of Geochemistry)\nGoldschmidt 国际地球化学大会\nhttps://conf
+ .goldschmidt.info/goldschmidt/2027/meetingapp.cgi\nSource: https://geochem
+ soc.org/events/goldschmidt-conference
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igarss-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270717
+SUMMARY:IGARSS 2027
+LOCATION:Harpa Concert Hall & Conference Centre\, Reykjavík\, Iceland
+URL:https://2027.ieeeigarss.org/
+DESCRIPTION:IEEE International Geoscience and Remote Sensing Symposium\n国
+ 际地球科学与遥感大会\nhttps://2027.ieeeigarss.org/\nSource: http
+ s://2027.ieeeigarss.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igarss-2027-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270112T115900Z
+DTEND:20270112T115900Z
+SUMMARY:⏰ IGARSS 2027 · Paper deadline
+DESCRIPTION:Full papers and abstracts\, 11:59 PM AoE (2027.ieeeigarss.org/p
+ apers.php)\nhttps://2027.ieeeigarss.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IGARSS Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iugg-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270723
+SUMMARY:IUGG General Assembly 2027
+LOCATION:Songdo ConvensiA\, Incheon\, South Korea
+URL:https://iugg2027korea.org/
+DESCRIPTION:General Assembly of the International Union of Geodesy and Geop
+ hysics\n国际大地测量与地球物理学联合会大会\nhttps://iugg2
+ 027korea.org/\nSource: https://iugg2027korea.org/fairContents.do?FAIRMENU_
+ IDX=23482&hl=ENG
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iugg-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270217T095900Z
+DTEND:20270217T095900Z
+SUMMARY:⏰ IUGG General Assembly 2027 · Abstract deadline
+DESCRIPTION:Abstract submission\, 23:59 HST (UTC-10)\nhttps://iugg2027korea
+ .org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IUGG General Assembly Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aogs-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270731
+SUMMARY:AOGS Annual Meeting 2027
+LOCATION:Sands Expo & Convention Centre\, Singapore\, Singapore
+URL:https://www.asiaoceania.org/AOGS2027/Home
+DESCRIPTION:Asia Oceania Geosciences Society Annual Meeting\n亚洲大洋
+ 洲地球科学学会年会\nhttps://www.asiaoceania.org/AOGS2027/Home\nSo
+ urce: https://www.asiaoceania.org/AOGS2027/Home
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aogs-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270115T155900Z
+DTEND:20270115T155900Z
+SUMMARY:⏰ AOGS Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Abstracts and funding requests\, 23:59 Singapore time\nhttps://
+ www.asiaoceania.org/AOGS2027/Home
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AOGS Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ems-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270911
+SUMMARY:EMS Annual Meeting 2027
+LOCATION:Auditorium Maximum\, Jagiellonian University\, Kraków\, Poland
+URL:https://www.ems2027.eu/
+DESCRIPTION:Annual Meeting of the European Meteorological Society\n欧洲
+ 气象学会年会\nhttps://www.ems2027.eu/\nSource: https://www.ems2027.e
+ u/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gsa-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271021
+SUMMARY:GSA Connects 2027
+LOCATION:Montréal\, Canada
+URL:https://connects.geosociety.org/future-meetings
+DESCRIPTION:Geological Society of America Annual Meeting (GSA Connects)\n
+ 美国地质学会年会\nhttps://connects.geosociety.org/future-meetings\
+ nSource: https://connects.geosociety.org/future-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setac-na-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271105
+SUMMARY:SETAC North America Annual Meeting 2027
+LOCATION:Long Beach\, United States
+URL:https://www.setac.org/discover-events/global-meetings/setac-north-ameri
+ ca-48th-annual-meeting.html
+DESCRIPTION:Society of Environmental Toxicology and Chemistry North America
+  Annual Meeting\n国际环境毒理学与化学学会北美年会\nhttps:/
+ /www.setac.org/discover-events/global-meetings/setac-north-america-48th-an
+ nual-meeting.html\nSource: https://www.setac.org/discover-events/global-me
+ etings/setac-north-america-48th-annual-meeting.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agu-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271218
+SUMMARY:AGU Annual Meeting 2027
+LOCATION:Washington DC\, United States
+URL:https://www.agu.org/agu27
+DESCRIPTION:American Geophysical Union Annual Meeting (formerly AGU Fall Me
+ eting)\n美国地球物理联合会年会\nhttps://www.agu.org/agu27\nSour
+ ce: https://www.agu.org/agu27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ams-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280130
+DTEND;VALUE=DATE:20280204
+SUMMARY:AMS Annual Meeting 2028
+LOCATION:Baltimore\, United States
+URL:https://www.ametsoc.org/ams/meetings-events/upcoming-meetings/annual-me
+ eting/
+DESCRIPTION:American Meteorological Society Annual Meeting\n美国气象学
+ 会年会\nhttps://www.ametsoc.org/ams/meetings-events/upcoming-meetings/a
+ nnual-meeting/\nSource: https://www.ametsoc.org/ams/meetings-events/upcomi
+ ng-meetings/annual-meeting/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:osm-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280227
+DTEND;VALUE=DATE:20280304
+SUMMARY:Ocean Sciences Meeting 2028
+LOCATION:Vancouver\, Canada
+URL:https://www.agu.org/ocean-sciences-meeting
+DESCRIPTION:Ocean Sciences Meeting (AGU\, ASLO and The Oceanography Society
+ )\n海洋科学大会\nhttps://www.agu.org/ocean-sciences-meeting\nSource:
+  https://www.agu.org/ocean-sciences-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aag-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280314
+DTEND;VALUE=DATE:20280319
+SUMMARY:AAG Annual Meeting 2028
+LOCATION:Chicago\, United States
+URL:https://www.aag.org/all-events/
+DESCRIPTION:American Association of Geographers Annual Meeting\n美国地
+ 理学家协会年会\nhttps://www.aag.org/all-events/\nSource: https://ww
+ w.aag.org/all-events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egu-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280423
+DTEND;VALUE=DATE:20280429
+SUMMARY:EGU General Assembly 2028
+LOCATION:Vienna\, Austria
+URL:https://www.egu.eu/meetings/general-assembly/meetings/
+DESCRIPTION:European Geosciences Union General Assembly\n欧洲地球科学
+ 联合会大会\nhttps://www.egu.eu/meetings/general-assembly/meetings/\nS
+ ource: https://www.egu.eu/meetings/general-assembly/meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:goldschmidt-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280709
+DTEND;VALUE=DATE:20280715
+SUMMARY:Goldschmidt 2028
+LOCATION:Tokyo\, Japan
+URL:https://geochemsoc.org/news/announcing-goldschmidt-2028
+DESCRIPTION:Goldschmidt Conference (Geochemical Society and European Associ
+ ation of Geochemistry)\nGoldschmidt 国际地球化学大会\nhttps://geoc
+ hemsoc.org/news/announcing-goldschmidt-2028\nSource: https://geochemsoc.or
+ g/news/announcing-goldschmidt-2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igc-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280812
+DTEND;VALUE=DATE:20280821
+SUMMARY:IGC 2028
+LOCATION:BMO Centre\, Calgary\, Canada
+URL:https://www.igc2028canada.org/
+DESCRIPTION:International Geological Congress\n国际地质大会\nhttps://
+ www.igc2028canada.org/\nSource: https://www.iugs.org/about-igc/next-igc/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ems-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280910
+DTEND;VALUE=DATE:20280916
+SUMMARY:EMS Annual Meeting 2028
+LOCATION:Zagreb\, Croatia
+URL:https://www.emetsoc.org/events/ems-annual-meetings/
+DESCRIPTION:Annual Meeting of the European Meteorological Society\n欧洲
+ 气象学会年会\nhttps://www.emetsoc.org/events/ems-annual-meetings/\nS
+ ource: https://www.emetsoc.org/events/ems-annual-meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gsa-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281008
+DTEND;VALUE=DATE:20281012
+SUMMARY:GSA Connects 2028
+LOCATION:Portland\, United States
+URL:https://connects.geosociety.org/future-meetings
+DESCRIPTION:Geological Society of America Annual Meeting (GSA Connects)\n
+ 美国地质学会年会\nhttps://connects.geosociety.org/future-meetings\
+ nSource: https://connects.geosociety.org/future-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setac-na-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281030
+DTEND;VALUE=DATE:20281103
+SUMMARY:SETAC North America Annual Meeting 2028
+LOCATION:Phoenix\, United States
+URL:https://www.setac.org/discover-events/ems-event-calendar/setac-north-am
+ erica-49th-annual-meeting.html
+DESCRIPTION:Society of Environmental Toxicology and Chemistry North America
+  Annual Meeting\n国际环境毒理学与化学学会北美年会\nhttps:/
+ /www.setac.org/discover-events/ems-event-calendar/setac-north-america-49th
+ -annual-meeting.html\nSource: https://www.setac.org/discover-events/ems-ev
+ ent-calendar/setac-north-america-49th-annual-meeting.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agu-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281211
+DTEND;VALUE=DATE:20281216
+SUMMARY:AGU Annual Meeting 2028
+LOCATION:San Diego\, United States
+URL:https://www.agu.org/agu28
+DESCRIPTION:American Geophysical Union Annual Meeting (formerly AGU Fall Me
+ eting)\n美国地球物理联合会年会\nhttps://www.agu.org/agu28\nSour
+ ce: https://www.agu.org/agu28
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

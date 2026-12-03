@@ -27,6 +27,8 @@ jobs:
           python3 tools/build_strings.py --check
           python3 -m json.tool ConfMap/Resources/all.json > /dev/null
           python3 -m json.tool ConfMap/Resources/meta.json > /dev/null
+          # public data mirror (data/api/v1/): valid JSON and never older than the bundled snapshot
+          python3 -c "import json; m=json.load(open('data/api/v1/all.json')); b=json.load(open('ConfMap/Resources/all.json')); json.load(open('data/api/v1/meta.json')); assert m['api_version']==1 and m['conferences']; assert m['generated']>=b['generated'], (m['generated'], b['generated']); print('mirror', len(m['conferences']), m['generated'])"
 
       - name: Install XcodeGen
         run: brew install xcodegen

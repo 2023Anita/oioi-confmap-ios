@@ -1,0 +1,205 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OiOi Academy//OiOi ConfMap//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OiOi ConfMap · Pain Medicine
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:casp-cma-pain-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260907
+SUMMARY:CASP 中华医学会疼痛学分会学术年会 2026
+LOCATION:杭州开元名都大酒店 (Hangzhou New Century Grand Hotel)\, H
+ angzhou\, China
+URL:http://casp.ijournals.cn/
+DESCRIPTION:Annual Meeting of the Chinese Association for the Study of Pain
+  (CMA Pain Branch)\n中华医学会疼痛学分会学术年会\nhttp://cas
+ p.ijournals.cn/\nSource: http://casp.ijournals.cn/zgttyx/news/view/2026082
+ 4155238001
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iasp-wcp-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261031
+SUMMARY:IASP World Congress on Pain 2026
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok\
+ , Thailand
+URL:https://www.iasp-pain.org/world-congress-on-pain
+DESCRIPTION:World Congress on Pain of the International Association for the
+  Study of Pain\n国际疼痛研究协会世界疼痛大会\nhttps://www.ia
+ sp-pain.org/world-congress-on-pain\nSource: https://www.iasp-pain.org/even
+ t/iasp-2026-world-congress-on-pain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-pain-meeting-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261108
+SUMMARY:ASRA Pain Medicine Meeting (Fall) 2026
+LOCATION:JW Marriott Tampa Water Street\, Tampa\, United States
+URL:https://asra.com/events-education/pain-medicine-meeting
+DESCRIPTION:Annual Pain Medicine Meeting of ASRA Pain Medicine\n美国区
+ 域麻醉与疼痛医学会疼痛医学年会（秋季）\nhttps://asra.co
+ m/events-education/pain-medicine-meeting\nSource: https://asra.com/events-
+ education/pain-medicine-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-pain-meeting-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260811T035900Z
+DTEND:20260811T035900Z
+SUMMARY:⏰ ASRA Pain Medicine Meeting (Fall) 2026 · Abstract deadline
+DESCRIPTION:Abstracts (11:59 pm ET)\nhttps://asra.com/events-education/pain
+ -medicine-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASRA Pain Medicine Meeting (Fall) Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-pain-meeting-2026-early_bird_registration-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260918T035900Z
+DTEND:20260918T035900Z
+SUMMARY:⏰ ASRA Pain Medicine Meeting (Fall) 2026 · Early-bird registrati
+ on
+DESCRIPTION:\nhttps://asra.com/events-education/pain-medicine-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASRA Pain Medicine Meeting (Fall) Early-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aapm-painconnect-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:AAPM PainConnect 2027
+LOCATION:Hyatt Regency Grand Cypress Resort\, Orlando\, United States
+URL:https://painconnect.org/
+DESCRIPTION:PainConnect — Annual Meeting of the American Academy of Pain 
+ Medicine\n美国疼痛医学会年会\nhttps://painconnect.org/\nSource: h
+ ttps://painconnect.org/call-for-poster-abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aapm-painconnect-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261112T045900Z
+DTEND:20261112T045900Z
+SUMMARY:⏰ AAPM PainConnect 2027 · Abstract deadline
+DESCRIPTION:Poster abstracts (11:59 PM Eastern\; closed)\nhttps://painconne
+ ct.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AAPM PainConnect Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efic-congress-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:EFIC Congress (Pain in Europe) 2027
+LOCATION:Scottish Event Campus (SEC)\, Glasgow\, United Kingdom
+URL:https://europeanpainfederation.eu/efic2027
+DESCRIPTION:Congress of the European Pain Federation EFIC — Pain in Europ
+ e\n欧洲疼痛联合会大会\nhttps://europeanpainfederation.eu/efic2027
+ \nSource: https://europeanpainfederation.eu/efic2027/efic2027-abstract-sub
+ mission
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:efic-congress-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260930T215900Z
+DTEND:20260930T215900Z
+SUMMARY:⏰ EFIC Congress (Pain in Europe) 2027 · Abstract deadline
+DESCRIPTION:Abstracts round 1 (23:59 CET\; closed)\nhttps://europeanpainfed
+ eration.eu/efic2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EFIC Congress (Pain in Europe) Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efic-congress-2027-early_bird_registration-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261214T225900Z
+DTEND:20261214T225900Z
+SUMMARY:⏰ EFIC Congress (Pain in Europe) 2027 · Early-bird registration
+DESCRIPTION:Early registration (23:59 CET)\nhttps://europeanpainfederation.
+ eu/efic2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EFIC Congress (Pain in Europe) Early-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-pain-meeting-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271121
+SUMMARY:ASRA Pain Medicine Meeting (Fall) 2027
+LOCATION:Atlanta Marriott Marquis\, Atlanta\, United States
+URL:https://asra.com/events-education/pain-medicine-meeting
+DESCRIPTION:Annual Pain Medicine Meeting of ASRA Pain Medicine\n美国区
+ 域麻醉与疼痛医学会疼痛医学年会（秋季）\nhttps://asra.co
+ m/events-education/pain-medicine-meeting\nSource: https://asra.com/events-
+ education/event-item/2027/11/18/events/26th-annual-pain-medicine-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aapm-painconnect-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280313
+SUMMARY:AAPM PainConnect 2028
+LOCATION:Hyatt Regency New Orleans\, New Orleans\, United States
+URL:https://painconnect.org/
+DESCRIPTION:PainConnect — Annual Meeting of the American Academy of Pain 
+ Medicine\n美国疼痛医学会年会\nhttps://painconnect.org/\nSource: h
+ ttps://painconnect.org/about-painconnect
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iasp-wcp-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281004
+DTEND;VALUE=DATE:20281008
+SUMMARY:IASP World Congress on Pain 2028
+LOCATION:Palexpo\, Geneva\, Switzerland
+URL:https://www.iasp-pain.org/world-congress-on-pain
+DESCRIPTION:World Congress on Pain of the International Association for the
+  Study of Pain\n国际疼痛研究协会世界疼痛大会\nhttps://www.ia
+ sp-pain.org/world-congress-on-pain\nSource: https://www.geneve.com/fileadm
+ in/user_upload/B2C/Pages/What_s_on/CVB_link-in-bio/Flyer_IASP28_web.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-pain-meeting-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281116
+DTEND;VALUE=DATE:20281117
+SUMMARY:ASRA Pain Medicine Meeting (Fall) 2028
+LOCATION:New Orleans\, United States
+URL:https://asra.com/events-education/pain-medicine-meeting
+DESCRIPTION:Annual Pain Medicine Meeting of ASRA Pain Medicine\n美国区
+ 域麻醉与疼痛医学会疼痛医学年会（秋季）\nhttps://asra.co
+ m/events-education/pain-medicine-meeting\nSource: https://asra.com/events-
+ education/annual-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

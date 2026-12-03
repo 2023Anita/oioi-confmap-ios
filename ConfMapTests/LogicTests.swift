@@ -292,11 +292,68 @@ final class StoreTests: XCTestCase {
         XCTAssertEqual(APIConfig.icsSubscription(b, slug: "cs")?.absoluteString, "webcal://oioi-academy.com/conferences/api/v1/ics/cs.ics")
     }
 
+    func testAPIMirrorConfig() {
+        XCTAssertEqual(APIConfig.mirror(from: nil).absoluteString, APIConfig.defaultMirror)
+        XCTAssertEqual(APIConfig.mirror(from: "$(CONFMAP_API_MIRROR)").absoluteString, APIConfig.defaultMirror)
+        XCTAssertEqual(APIConfig.mirror(from: "  ").absoluteString, APIConfig.defaultMirror)
+        XCTAssertEqual(APIConfig.mirror(from: "http://raw.example/").absoluteString, APIConfig.defaultMirror)
+        XCTAssertEqual(APIConfig.mirror(from: "https://m.example.org/v1").absoluteString, "https://m.example.org/v1/")
+        let m = APIConfig.mirror(from: nil)
+        XCTAssertEqual(APIConfig.url(m, "all.json").absoluteString,
+                       "https://raw.githubusercontent.com/2023Anita/oioi-confmap-ios/main/data/api/v1/all.json")
+        XCTAssertEqual(APIConfig.icsSubscription(m, slug: "pain")?.absoluteString,
+                       "webcal://raw.githubusercontent.com/2023Anita/oioi-confmap-ios/main/data/api/v1/ics/pain.ics")
+        // order: website API first, then the mirror; a mirror equal to the base is dropped
+        let eps = APIConfig.endpoints(primary: APIConfig.base(from: nil), mirror: m)
+        XCTAssertEqual(eps.map(\.kind), [.web, .mirror])
+        XCTAssertEqual(eps.map(\.base), [APIConfig.base(from: nil), m])
+        XCTAssertEqual(APIConfig.endpoints(primary: m, mirror: m).map(\.kind), [.web])
+        XCTAssertEqual(DataSourceKind.web.titleKey, "官网接口")
+        XCTAssertEqual(DataSourceKind.mirror.titleKey, "GitHub 镜像")
+        XCTAssertLessThanOrEqual(APIConfig.requestTimeout, 15)
+    }
+
+    func testFeedDate() {
+        let a = FeedDate.parse("2026-12-02T22:22:41Z")
+        XCTAssertNotNil(a)
+        XCTAssertEqual(a, FeedDate.parse("2026-12-03T06:22:41+08:00"))
+        XCTAssertNotNil(FeedDate.parse("2026-12-02T22:22:41.500Z"))
+        XCTAssertNil(FeedDate.parse(nil))
+        XCTAssertNil(FeedDate.parse("yesterday"))
+        XCTAssertTrue(FeedDate.isOlder("2026-12-01T00:00:00Z", than: "2026-12-02T22:22:41Z"))
+        XCTAssertFalse(FeedDate.isOlder("2026-12-03T00:00:00Z", than: "2026-12-02T22:22:41Z"))
+        XCTAssertFalse(FeedDate.isOlder("2026-12-02T22:22:41Z", than: "2026-12-02T22:22:41Z"))
+        XCTAssertFalse(FeedDate.isOlder(nil, than: "2026-12-02T22:22:41Z"))       // unknown stamps never block
+        XCTAssertFalse(FeedDate.isOlder("2026-12-01T00:00:00Z", than: nil))
+        XCTAssertTrue(FeedDate.isSame("2026-12-02T22:22:41Z", "2026-12-03T06:22:41+08:00"))
+        XCTAssertFalse(FeedDate.isSame(nil, nil))
+    }
+
     func testFeedValidator() throws {
         let data = try Fixtures.resource("all", "json")
+        let bundled = try ConferenceFeed.decode(data)
+        XCTAssertNotNil(FeedDate.parse(bundled.generated), "bundled snapshot carries an ISO 8601 generated stamp")
         XCTAssertEqual(try FeedValidator.accept(data, current: 973).conferences.count, 973)
+        XCTAssertEqual(try FeedValidator.accept(data, current: 973, currentGenerated: bundled.generated).conferences.count, 973)
         let tiny = try ConferenceFeed(conferences: Array(Fixtures.feed.conferences.prefix(10))).encoded()
         XCTAssertThrowsError(try FeedValidator.accept(tiny, current: 973))
         XCTAssertThrowsError(try FeedValidator.accept(Data("{".utf8), current: 0))
+        // an older feed (e.g. a lagging mirror) never replaces newer data
+        let older = try ConferenceFeed(generated: "2026-01-01T00:00:00Z", conferences: bundled.conferences).encoded()
+        XCTAssertThrowsError(try FeedValidator.accept(older, current: 973, currentGenerated: bundled.generated)) { e in
+            XCTAssertEqual(e as? FeedError, .stale)
+        }
+        let newer = try ConferenceFeed(generated: "2030-01-01T00:00:00Z", conferences: bundled.conferences).encoded()
+        XCTAssertEqual(try FeedValidator.accept(newer, current: 973, currentGenerated: bundled.generated).generated,
+                       "2030-01-01T00:00:00Z")
+    }
+
+    func testDataStatus() {
+        let at = Date(timeIntervalSince1970: 1_800_000_000)
+        XCTAssertTrue(DataStatus.offline(usingCache: false).isOffline)
+        XCTAssertFalse(DataStatus.updated(.mirror, at).isOffline)
+        XCTAssertFalse(DataStatus.upToDate(.web, at).isOffline)
+        XCTAssertFalse(DataStatus.unknown.isOffline)
+        XCTAssertNotEqual(DataStatus.updated(.mirror, at), .updated(.web, at))
     }
 }

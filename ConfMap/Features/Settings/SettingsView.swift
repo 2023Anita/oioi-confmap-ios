@@ -59,23 +59,25 @@ struct SettingsView: View {
                 } header: { Text("显示") } footer: { Text("语言切换后立即生效；会议名称保持原文。") }
 
                 Section {
-                    LabeledContent("数据版本") { Text(verbatim: model.dataGenerated ?? "—").font(DesignTokens.Typography.mono(12)) }
+                    LabeledContent("数据版本") { Text(verbatim: dataVersionText).monospacedDigit() }
                     LabeledContent("来源") { Text(LocalizedStringKey(sourceKey)) }
                     LabeledContent("会议数") { Text(verbatim: "\(model.index.conferences.count)") }
                     Button {
                         Task { await model.refresh(force: true) }
                     } label: {
-                        HStack { Text("立即更新数据"); Spacer(); if model.refreshing { ProgressView() } }
+                        HStack {
+                            Text("立即更新数据")
+                            Spacer()
+                            if model.refreshing { ProgressView().accessibilityLabel(Text("正在更新")) }
+                        }
                     }
                     .disabled(model.refreshing)
-                    if let e = model.refreshError {
-                        Text("上次更新失败：\(e)").font(.caption).foregroundStyle(DesignTokens.Colors.warn)
-                    }
+                    DataStatusLine()
                     Button("恢复为内置数据") { Task { await model.resetToBundled() } }
                     NavigationLink("订阅学科日历（.ics）") { CalendarFeedsView() }
                     NavigationLink("数据来源与许可") { AcknowledgementsView() }
                 } header: { Text("数据") } footer: {
-                    Text(verbatim: DataService.shared.base.absoluteString).font(DesignTokens.Typography.mono(11))
+                    Text("优先使用官网接口，不可用时自动改用 GitHub 镜像；都连不上时使用内置数据。")
                 }
 
                 Section {
@@ -90,6 +92,7 @@ struct SettingsView: View {
                 }
             }
             .scrollContentBackground(.hidden)
+            .tabBarClearance()
             .background(DesignTokens.screenBackground)
             .navigationTitle(Text("设置"))
             .task { notificationsDenied = await NotificationService.authorizationDenied() }
@@ -105,9 +108,13 @@ struct SettingsView: View {
     private var sourceKey: String {
         switch model.dataSource {
         case .bundled: return "内置快照"
-        case .cache: return "本机缓存"
-        case .network: return "已在线更新"
+        case .cache, .network: return model.onlineSource?.titleKey ?? "本机缓存"
         }
+    }
+
+    private var dataVersionText: String {
+        guard let d = FeedDate.parse(model.dataGenerated) else { return model.dataGenerated ?? "—" }
+        return d.formatted(Date.FormatStyle(date: .abbreviated, time: .shortened).locale(model.locale))
     }
 
     private func reportURL() -> URL {
@@ -120,6 +127,47 @@ struct SettingsView: View {
             URLQueryItem(name: "body", value: "\(LS("会议名称/链接："))\n\(LS("哪里不对："))\n\(LS("正确信息与来源："))\n\n— iOS app \(v), data \(model.dataGenerated ?? "")"),
         ]
         return c.url ?? URL(string: "mailto:ylx3020129@gmail.com")!
+    }
+}
+
+/// One calm line under 立即更新数据: where the data came from and when, or a neutral offline note.
+/// Never a raw HTTP error.
+struct DataStatusLine: View {
+    @Environment(AppModel.self) private var model
+
+    var body: some View {
+        switch model.dataStatus {
+        case .unknown:
+            EmptyView()
+        case .updated(let kind, let at):
+            let source = LS(kind.titleKey), time = format(at)
+            line(Text("已更新：\(source) · \(time)"), icon: "checkmark.circle")
+        case .upToDate(let kind, let at):
+            let source = LS(kind.titleKey), time = format(at)
+            line(Text("已是最新：\(source) · \(time)"), icon: "checkmark.circle")
+        case .offline(let usingCache):
+            let date = dataDate
+            if usingCache {
+                line(Text("在线数据暂不可用，正在使用本机缓存（\(date)）"), icon: "icloud.slash")
+            } else {
+                line(Text("在线数据暂不可用，正在使用内置数据（\(date)）"), icon: "icloud.slash")
+            }
+        }
+    }
+
+    private func line(_ text: Text, icon: String) -> some View {
+        Label { text } icon: { Image(systemName: icon) }
+            .font(.caption)
+            .foregroundStyle(DesignTokens.Colors.muted)
+    }
+
+    private func format(_ d: Date) -> String {
+        d.formatted(Date.FormatStyle(date: .abbreviated, time: .shortened).locale(model.locale))
+    }
+
+    private var dataDate: String {
+        guard let d = FeedDate.parse(model.dataGenerated) else { return model.dataGenerated ?? "—" }
+        return d.formatted(Date.FormatStyle(date: .abbreviated, time: .omitted).locale(model.locale))
     }
 }
 
@@ -176,12 +224,13 @@ struct CalendarFeedsView: View {
             Section {
                 ForEach([("all", LS("全部学科"))] + model.catalog.tabs.map { ($0.slug, $0.names.pick(model.language)) }, id: \.0) { slug, name in
                     Button {
-                        if let u = APIConfig.icsSubscription(DataService.shared.base, slug: slug) { openURL(u) }
+                        if let u = APIConfig.icsSubscription(model.feedBase, slug: slug) { openURL(u) }
                     } label: { Label { Text(verbatim: name) } icon: { Image(systemName: "calendar.badge.plus") } }
                 }
             } footer: { Text("订阅后，系统日历会定期从网站更新截稿日期；与本 App 的收藏提醒相互独立。") }
         }
         .scrollContentBackground(.hidden)
+        .tabBarClearance()
         .background(DesignTokens.screenBackground)
         .navigationTitle(Text("订阅学科日历（.ics）"))
     }
@@ -193,13 +242,14 @@ struct PrivacyView: View {
             VStack(alignment: .leading, spacing: 14) {
                 Text("不收集任何数据").font(DesignTokens.Typography.title)
                 Text("OiOi ConfMap 没有账号、没有统计、没有广告、没有第三方 SDK。收藏、设置和提醒只保存在本机；如果你登录了 iCloud，收藏会通过你自己的 iCloud 键值存储在你的设备之间同步，开发者无法看到。")
-                Text("App 只会从会议数据网站下载公开的会议列表（与网页版相同的开放 API）。加入日历只请求“仅添加”权限，不会读取你的日程。")
+                Text("App 只会下载公开的会议列表（与网页版相同的开放 API，或它在 GitHub 上的公开镜像）。加入日历只请求“仅添加”权限，不会读取你的日程。")
             }
             .font(.system(size: 15))
             .foregroundStyle(DesignTokens.Colors.ink)
             .padding(DesignTokens.Spacing.page)
             .readableColumn()
         }
+        .tabBarClearance()
         .background(DesignTokens.screenBackground)
         .navigationTitle(Text("隐私"))
     }

@@ -1,0 +1,304 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OiOi Academy//OiOi ConfMap//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OiOi ConfMap · Physics & Astronomy
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:aas-winter-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260109
+SUMMARY:AAS Winter Meeting 2026
+LOCATION:Phoenix\, United States
+URL:https://aas.org/meetings/aas247
+DESCRIPTION:Winter Meeting of the American Astronomical Society\n美国天
+ 文学会冬季会议\nhttps://aas.org/meetings/aas247\nSource: https://aa
+ s.org/meetings/aas247
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aps-summit-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260321
+SUMMARY:APS Global Physics Summit 2026
+LOCATION:Colorado Convention Center\, Denver\, United States
+URL:https://schedule.aps.org/smt/2026/
+DESCRIPTION:American Physical Society Global Physics Summit (joint March Me
+ eting and April Meeting)\n美国物理学会全球物理峰会（三月会
+ 议与四月会议合办）\nhttps://schedule.aps.org/smt/2026/\nSource: h
+ ttps://www.aps.org/about/news/2026/01/largest-conference-denver-online-mar
+ ch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cleo-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260522
+SUMMARY:CLEO 2026
+LOCATION:Charlotte\, United States
+URL:https://www.optica.org/events/global_calendar/events/2026/charlotte_con
+ vention_center/
+DESCRIPTION:Conference on Lasers and Electro-Optics\n激光与电光学会
+ 议\nhttps://www.optica.org/events/global_calendar/events/2026/charlotte_c
+ onvention_center/\nSource: https://www.optica.org/events/global_calendar/e
+ vents/2026/charlotte_convention_center/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:damop-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260606
+SUMMARY:DAMOP 2026
+LOCATION:Rhode Island Convention Center\, Providence\, United States
+URL:https://meetings-archive.aps.org/damop/2026/
+DESCRIPTION:Annual Meeting of the APS Division of Atomic\, Molecular and Op
+ tical Physics\n美国物理学会原子分子与光物理分会年会\nhtt
+ ps://meetings-archive.aps.org/damop/2026/\nSource: https://meetings-archiv
+ e.aps.org/damop/2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aas-summer-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260619
+SUMMARY:AAS Summer Meeting 2026
+LOCATION:Pasadena\, United States
+URL:https://aas.org/meetings/aas248
+DESCRIPTION:Summer Meeting of the American Astronomical Society\n美国天
+ 文学会夏季会议\nhttps://aas.org/meetings/aas248\nSource: https://aa
+ s.org/meetings/aas248
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lattice-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260802
+SUMMARY:Lattice 2026
+LOCATION:University of Maryland\, College Park\, United States
+URL:https://indico.global/event/16565/
+DESCRIPTION:International Symposium on Lattice Field Theory\n国际格点
+ 场论研讨会\nhttps://indico.global/event/16565/\nSource: https://indic
+ o.global/event/16565/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ichep-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260806
+SUMMARY:ICHEP 2026
+LOCATION:Natal\, Brazil
+URL:https://indico.cern.ch/event/1522800/
+DESCRIPTION:International Conference on High Energy Physics\n国际高能
+ 物理大会\nhttps://indico.cern.ch/event/1522800/\nSource: https://indic
+ o.cern.ch/event/1522800/overview
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dpp-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261107
+SUMMARY:APS DPP 2026
+LOCATION:Chicago\, United States
+URL:https://www.aps.org/events/2026/68th-annual-meeting-dpp-gec
+DESCRIPTION:Annual Meeting of the APS Division of Plasma Physics\n美国物
+ 理学会等离子体物理分会年会\nhttps://www.aps.org/events/2026/6
+ 8th-annual-meeting-dpp-gec\nSource: https://engage.aps.org/dpp/meetings/an
+ nual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aas-winter-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270115
+SUMMARY:AAS Winter Meeting 2027
+LOCATION:Salt Palace Convention Center\, Salt Lake City\, United States
+URL:https://aas.org/meetings/aas249
+DESCRIPTION:Winter Meeting of the American Astronomical Society\n美国天
+ 文学会冬季会议\nhttps://aas.org/meetings/aas249\nSource: https://aa
+ s.org/meetings/aas249
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:qm-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270328
+SUMMARY:Quark Matter 2027
+LOCATION:Jeju\, South Korea
+URL:https://indico.cern.ch/event/1622375/
+DESCRIPTION:International Conference on Ultra-relativistic Nucleus-Nucleus 
+ Collisions (Quark Matter)\n夸克物质国际会议\nhttps://indico.cern.c
+ h/event/1622375/\nSource: https://indico.cern.ch/event/1622375/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aps-summit-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270417
+SUMMARY:APS Global Physics Summit 2027
+LOCATION:Georgia World Congress Center\, Atlanta\, United States
+URL:https://www.aps.org/events/2027/summit
+DESCRIPTION:American Physical Society Global Physics Summit (joint March Me
+ eting and April Meeting)\n美国物理学会全球物理峰会（三月会
+ 议与四月会议合办）\nhttps://www.aps.org/events/2027/summit\nSourc
+ e: https://www.aps.org/events/2027/summit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cleo-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270508
+SUMMARY:CLEO 2027
+LOCATION:Long Beach\, United States
+URL:https://www.cleoconference.org/
+DESCRIPTION:Conference on Lasers and Electro-Optics\n激光与电光学会
+ 议\nhttps://www.cleoconference.org/\nSource: https://www.optica.org/event
+ s/global_calendar/events/2027/conference_on_lasers_and_electro-optics_(1)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:damop-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270605
+SUMMARY:DAMOP 2027
+LOCATION:Chicago\, United States
+URL:https://www.aps.org/events/2027/damop-2027
+DESCRIPTION:Annual Meeting of the APS Division of Atomic\, Molecular and Op
+ tical Physics\n美国物理学会原子分子与光物理分会年会\nhtt
+ ps://www.aps.org/events/2027/damop-2027\nSource: https://www.aps.org/about
+ /partner/division-molecular-optical-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lattice-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270627
+SUMMARY:Lattice 2027
+LOCATION:European University Cyprus\, Nicosia\, Cyprus
+URL:https://indico.global/event/16853/
+DESCRIPTION:International Symposium on Lattice Field Theory\n国际格点
+ 场论研讨会\nhttps://indico.global/event/16853/\nSource: https://indic
+ o.global/event/16853/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aas-summer-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:AAS Summer Meeting 2027
+LOCATION:Online
+URL:https://aas.org/meetings/future-aas-meetings
+DESCRIPTION:Summer Meeting of the American Astronomical Society\n美国天
+ 文学会夏季会议\nhttps://aas.org/meetings/future-aas-meetings\nSourc
+ e: https://aas.org/meetings/future-aas-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icrc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270730
+SUMMARY:ICRC 2027
+LOCATION:Universidad Católica Argentina\, Buenos Aires\, Argentina
+URL:https://www.icrc2027.ar/
+DESCRIPTION:International Cosmic Ray Conference\n国际宇宙线大会\nhtt
+ ps://www.icrc2027.ar/\nSource: https://www.icrc2027.ar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eps-hep-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270731
+SUMMARY:EPS-HEP 2027
+LOCATION:Bucharest\, Romania
+URL:https://indico.cern.ch/event/1748914/
+DESCRIPTION:European Physical Society Conference on High Energy Physics\n
+ 欧洲物理学会高能物理大会\nhttps://indico.cern.ch/event/1748914
+ /\nSource: https://eps-hepp.web.cern.ch/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dpp-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:APS DPP 2027
+LOCATION:Louisville\, United States
+URL:https://www.aps.org/events/2027/division-plasma-physics-meeting-2027
+DESCRIPTION:Annual Meeting of the APS Division of Plasma Physics\n美国物
+ 理学会等离子体物理分会年会\nhttps://www.aps.org/events/2027/d
+ ivision-plasma-physics-meeting-2027\nSource: https://www.aps.org/events/20
+ 27/division-plasma-physics-meeting-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aas-winter-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280109
+DTEND;VALUE=DATE:20280114
+SUMMARY:AAS Winter Meeting 2028
+LOCATION:America's Center\, St. Louis\, United States
+URL:https://aas.org/meetings/future-aas-meetings
+DESCRIPTION:Winter Meeting of the American Astronomical Society\n美国天
+ 文学会冬季会议\nhttps://aas.org/meetings/future-aas-meetings\nSourc
+ e: https://aas.org/meetings/future-aas-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:damop-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280610
+SUMMARY:DAMOP 2028
+LOCATION:Denver\, United States
+URL:https://www.aps.org/about/partner/division-molecular-optical-2028
+DESCRIPTION:Annual Meeting of the APS Division of Atomic\, Molecular and Op
+ tical Physics\n美国物理学会原子分子与光物理分会年会\nhtt
+ ps://www.aps.org/about/partner/division-molecular-optical-2028\nSource: ht
+ tps://www.aps.org/about/partner/division-molecular-optical-2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aas-summer-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280611
+DTEND;VALUE=DATE:20280616
+SUMMARY:AAS Summer Meeting 2028
+LOCATION:Monona Terrace\, Madison\, United States
+URL:https://aas.org/meetings/future-aas-meetings
+DESCRIPTION:Summer Meeting of the American Astronomical Society\n美国天
+ 文学会夏季会议\nhttps://aas.org/meetings/future-aas-meetings\nSourc
+ e: https://aas.org/meetings/future-aas-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ichep-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280720
+DTEND;VALUE=DATE:20280727
+SUMMARY:ICHEP 2028
+LOCATION:Chulalongkorn University\, Bangkok\, Thailand
+URL:https://indico.cern.ch/event/1751285/
+DESCRIPTION:International Conference on High Energy Physics\n国际高能
+ 物理大会\nhttps://indico.cern.ch/event/1751285/\nSource: https://indic
+ o.cern.ch/event/1751285/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

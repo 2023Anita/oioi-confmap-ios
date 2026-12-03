@@ -1,0 +1,509 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OiOi Academy//OiOi ConfMap//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OiOi ConfMap · General & Clinical Medicine
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:acs-cc-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260930
+SUMMARY:ACS Clinical Congress 2026
+LOCATION:Washington\, D.C.\, United States
+URL:https://www.facs.org/for-medical-professionals/conferences-and-meetings
+ /clinical-congress-2027/
+DESCRIPTION:Clinical Congress of the American College of Surgeons\n美国
+ 外科医师学会临床大会\nhttps://www.facs.org/for-medical-professio
+ nals/conferences-and-meetings/clinical-congress-2027/\nSource: https://www
+ .facs.org/for-medical-professionals/news-publications/news-and-articles/bu
+ lletin/2026/october-november-2026-volume-111-issue-9/clinical-congress-202
+ 6-highlights/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-kidney-week-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261026
+SUMMARY:ASN Kidney Week 2026
+LOCATION:Colorado Convention Center\, Denver\, United States
+URL:https://www.asn-online.org/education/kidneyweek/
+DESCRIPTION:American Society of Nephrology Kidney Week (Annual Meeting)\n
+ 美国肾脏病学会肾脏周年会\nhttps://www.asn-online.org/education
+ /kidneyweek/\nSource: https://www.asn-online.org/education/kidneyweek/2026
+ /important-dates.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-kidney-week-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260513T180000Z
+DTEND:20260513T180000Z
+SUMMARY:⏰ ASN Kidney Week 2026 · Abstract deadline
+DESCRIPTION:Research abstracts & case reports\nhttps://www.asn-online.org/e
+ ducation/kidneyweek/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASN Kidney Week Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-kidney-week-2026-late_breaking-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260902T180000Z
+DTEND:20260902T180000Z
+SUMMARY:⏰ ASN Kidney Week 2026 · Late-breaking deadline
+DESCRIPTION:Late-breaking clinical trials\nhttps://www.asn-online.org/educa
+ tion/kidneyweek/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASN Kidney Week Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:idweek-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261025
+SUMMARY:IDWeek 2026
+LOCATION:Walter E. Washington Convention Center\, Washington\, D.C.\, Unite
+ d States
+URL:https://www.idweek.org/
+DESCRIPTION:IDWeek (IDSA\, SHEA\, HIVMA\, PIDS\, SIDP joint meeting)\n美
+ 国感染病周\nhttps://www.idweek.org/\nSource: https://www.idweek.org/f
+ aqs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idweek-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260501T035900Z
+DTEND:20260501T035900Z
+SUMMARY:⏰ IDWeek 2026 · Abstract deadline
+DESCRIPTION:\nhttps://www.idweek.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IDWeek Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:idweek-2026-late_breaking-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260805T035900Z
+DTEND:20260805T035900Z
+SUMMARY:⏰ IDWeek 2026 · Late-breaking deadline
+DESCRIPTION:\nhttps://www.idweek.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IDWeek Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aaos-annual-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270307
+SUMMARY:AAOS Annual Meeting 2027
+LOCATION:Venetian Convention & Expo Center\, Las Vegas\, United States
+URL:https://www.aaos.org/annual
+DESCRIPTION:Annual Meeting of the American Academy of Orthopaedic Surgeons\
+ n美国骨科医师学会年会\nhttps://www.aaos.org/annual\nSource: http
+ s://www.aaos.org/annual/attend/future-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:escmid-global-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270414
+SUMMARY:ESCMID Global 2027
+LOCATION:Stockholmsmässan (Älvsjö)\, Stockholm\, Sweden
+URL:https://www.escmid.org/congress-events/escmid-global
+DESCRIPTION:ESCMID Global Congress (formerly ECCMID)\n欧洲临床微生物
+ 与感染病大会\nhttps://www.escmid.org/congress-events/escmid-global\n
+ Source: https://www.escmid.org/congress-events/escmid-global/about/yearly-
+ plan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:escmid-global-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261118T160000Z
+DTEND:20261118T160000Z
+SUMMARY:⏰ ESCMID Global 2027 · Abstract deadline
+DESCRIPTION:Regular abstracts (17:00 CET\; closed)\nhttps://www.escmid.org/
+ congress-events/escmid-global
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESCMID Global Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acc-ss-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270413
+SUMMARY:ACC Scientific Session (ACC.27-WCC) 2027
+LOCATION:George R. Brown Convention Center\, Houston\, United States
+URL:https://accscientificsession.acc.org/
+DESCRIPTION:American College of Cardiology Annual Scientific Session & Expo
+  (together with World Congress of Cardiology 2027)\n美国心脏病学会
+ 年会\nhttps://accscientificsession.acc.org/\nSource: https://accscientif
+ icsession.acc.org/Submit-Your-Science
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acc-ss-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261008T170000Z
+DTEND:20261008T170000Z
+SUMMARY:⏰ ACC Scientific Session (ACC.27-WCC) 2027 · Abstract deadline
+DESCRIPTION:Abstracts & cases (extended from Oct 6\; closed)\nhttps://accsc
+ ientificsession.acc.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ACC Scientific Session (ACC.27-WCC) Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acc-ss-2027-late_breaking-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261201T180000Z
+DTEND:20261201T180000Z
+SUMMARY:⏰ ACC Scientific Session (ACC.27-WCC) 2027 · Late-breaking deadl
+ ine
+DESCRIPTION:Late-breaking clinical trials (homepage calendar shows Dec 3\; 
+ earlier listed)\nhttps://accscientificsession.acc.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ACC Scientific Session (ACC.27-WCC) Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acp-imm-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:ACP Internal Medicine Meeting 2027
+LOCATION:Los Angeles Convention Center\, Los Angeles\, United States
+URL:https://annualmeeting.acponline.org/
+DESCRIPTION:American College of Physicians Internal Medicine Meeting\n美
+ 国医师协会内科年会\nhttps://annualmeeting.acponline.org/\nSource:
+  https://annualmeeting.acponline.org/about/internal-medicine-meeting-2027-
+ frequently-asked-questions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acp-imm-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261119T200000Z
+DTEND:20261119T200000Z
+SUMMARY:⏰ ACP Internal Medicine Meeting 2027 · Abstract deadline
+DESCRIPTION:National Abstract Competitions (extended from Nov 12\; closed)\
+ nhttps://annualmeeting.acponline.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ACP Internal Medicine Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acp-imm-2027-early_bird_registration-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270201T045900Z
+DTEND:20270201T045900Z
+SUMMARY:⏰ ACP Internal Medicine Meeting 2027 · Early-bird registration
+DESCRIPTION:Early Bird for ACP members\nhttps://annualmeeting.acponline.org
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ACP Internal Medicine Meeting Early-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aan-annual-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:AAN Annual Meeting 2027
+LOCATION:Walter E. Washington Convention Center\, Washington\, D.C.\, Unite
+ d States
+URL:https://www.aan.com/events/annual-meeting
+DESCRIPTION:Annual Meeting of the American Academy of Neurology\n美国神
+ 经病学学会年会\nhttps://www.aan.com/events/annual-meeting\nSource: 
+ https://www.aan.com/events/annual-meeting/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aan-annual-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261014T045900Z
+DTEND:20261014T045900Z
+SUMMARY:⏰ AAN Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Abstracts (11:59 p.m. CT\; closed)\nhttps://www.aan.com/events/
+ annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AAN Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aan-annual-2027-late_breaking-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270211T055900Z
+DTEND:20270211T055900Z
+SUMMARY:⏰ AAN Annual Meeting 2027 · Late-breaking deadline
+DESCRIPTION:Late-breaking science (opens Dec 1\; 11:59 p.m. CT per secondar
+ y)\nhttps://www.aan.com/events/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AAN Annual Meeting Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:apa-annual-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:APA Annual Meeting 2027
+LOCATION:Javits Center\, New York\, United States
+URL:https://www.psychiatry.org/psychiatrists/meetings/annual-meeting
+DESCRIPTION:American Psychiatric Association Annual Meeting\n美国精神
+ 医学学会年会\nhttps://www.psychiatry.org/psychiatrists/meetings/annu
+ al-meeting\nSource: https://www.psychiatry.org/psychiatrists/education/mee
+ ting-submission-and-guidelines/annual-meeting-submission-guidelines
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apa-annual-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260910T210000Z
+DTEND:20260910T210000Z
+SUMMARY:⏰ APA Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:General submissions (closed)\nhttps://www.psychiatry.org/psychi
+ atrists/meetings/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:APA Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:apa-annual-2027-late_breaking-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T190000Z
+DTEND:20270108T190000Z
+SUMMARY:⏰ APA Annual Meeting 2027 · Late-breaking deadline
+DESCRIPTION:Clinical Trials plenary\nhttps://www.psychiatry.org/psychiatris
+ ts/meetings/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:APA Annual Meeting Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:apa-annual-2027-late_breaking-2@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T220000Z
+DTEND:20270108T220000Z
+SUMMARY:⏰ APA Annual Meeting 2027 · Late-breaking deadline
+DESCRIPTION:New Research posters\nhttps://www.psychiatry.org/psychiatrists/
+ meetings/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:APA Annual Meeting Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esoc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270522
+SUMMARY:ESOC 2027
+LOCATION:Austria Center Vienna\, Vienna\, Austria
+URL:https://eso-stroke.org/esoc2027
+DESCRIPTION:European Stroke Organisation Conference\n欧洲卒中组织大
+ 会\nhttps://eso-stroke.org/esoc2027\nSource: https://eso-stroke.org/esoc2
+ 027/abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esoc-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T160000Z
+DTEND:20270119T160000Z
+SUMMARY:⏰ ESOC 2027 · Abstract deadline
+DESCRIPTION:Regular abstracts (17:00 CET)\nhttps://eso-stroke.org/esoc2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESOC Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eular-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270613
+SUMMARY:EULAR Congress 2027
+LOCATION:Messe Berlin\, Berlin\, Germany
+URL:https://congress.eular.org/
+DESCRIPTION:EULAR European Congress of Rheumatology\n欧洲抗风湿病联
+ 盟年会\nhttps://congress.eular.org/\nSource: https://congress.eular.org
+ /abstractgeneralinfo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eular-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270115T225900Z
+DTEND:20270115T225900Z
+SUMMARY:⏰ EULAR Congress 2027 · Abstract deadline
+DESCRIPTION:Regular abstracts (23:59 CET)\nhttps://congress.eular.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EULAR Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eular-2027-early_bird_registration-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270331T215900Z
+DTEND:20270331T215900Z
+SUMMARY:⏰ EULAR Congress 2027 · Early-bird registration
+DESCRIPTION:\nhttps://congress.eular.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EULAR Congress Early-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:easl-congress-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270620
+SUMMARY:EASL Congress 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://www.easlcongress.eu/
+DESCRIPTION:EASL Congress (European Association for the Study of the Liver)
+ \n欧洲肝病学会年会\nhttps://www.easlcongress.eu/\nSource: https://
+ www.easlcongress.eu/abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idweek-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271010
+SUMMARY:IDWeek 2027
+LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, United 
+ States
+URL:https://www.idweek.org/
+DESCRIPTION:IDWeek (IDSA\, SHEA\, HIVMA\, PIDS\, SIDP joint meeting)\n美
+ 国感染病周\nhttps://www.idweek.org/\nSource: https://www.abstractscor
+ ecard.com/cfp/submit/login.asp?EventKey=LRYXMDGG
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acs-cc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271020
+SUMMARY:ACS Clinical Congress 2027
+LOCATION:San Diego\, United States
+URL:https://www.facs.org/for-medical-professionals/conferences-and-meetings
+ /clinical-congress-2027/
+DESCRIPTION:Clinical Congress of the American College of Surgeons\n美国
+ 外科医师学会临床大会\nhttps://www.facs.org/for-medical-professio
+ nals/conferences-and-meetings/clinical-congress-2027/\nSource: https://www
+ .facs.org/for-medical-professionals/conferences-and-meetings/clinical-cong
+ ress-2026/cc2026-news/mark-your-calendar-with-clinical-congress-2027-dates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-kidney-week-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271101
+SUMMARY:ASN Kidney Week 2027
+LOCATION:San Diego Convention Center\, San Diego\, United States
+URL:https://www.asn-online.org/education/kidneyweek/
+DESCRIPTION:American Society of Nephrology Kidney Week (Annual Meeting)\n
+ 美国肾脏病学会肾脏周年会\nhttps://www.asn-online.org/education
+ /kidneyweek/\nSource: https://www.asn-online.org/education/kidneyweek/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aaos-annual-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280315
+DTEND;VALUE=DATE:20280319
+SUMMARY:AAOS Annual Meeting 2028
+LOCATION:San Diego Convention Center\, San Diego\, United States
+URL:https://www.aaos.org/annual
+DESCRIPTION:Annual Meeting of the American Academy of Orthopaedic Surgeons\
+ n美国骨科医师学会年会\nhttps://www.aaos.org/annual\nSource: http
+ s://www.aaos.org/annual/attend/future-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acp-imm-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280406
+DTEND;VALUE=DATE:20280409
+SUMMARY:ACP Internal Medicine Meeting 2028
+LOCATION:Walter E. Washington Convention Center\, Washington\, United State
+ s
+URL:https://annualmeeting.acponline.org/
+DESCRIPTION:American College of Physicians Internal Medicine Meeting\n美
+ 国医师协会内科年会\nhttps://annualmeeting.acponline.org/\nSource:
+  https://annualmeeting.acponline.org/about/future-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aan-annual-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280422
+DTEND;VALUE=DATE:20280427
+SUMMARY:AAN Annual Meeting 2028
+LOCATION:Los Angeles\, United States
+URL:https://www.aan.com/events/annual-meeting
+DESCRIPTION:Annual Meeting of the American Academy of Neurology\n美国神
+ 经病学学会年会\nhttps://www.aan.com/events/annual-meeting\nSource: 
+ https://www.aan.com/events/upcoming-events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acs-cc-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281021
+DTEND;VALUE=DATE:20281025
+SUMMARY:ACS Clinical Congress 2028
+LOCATION:Boston\, United States
+URL:https://www.facs.org/for-medical-professionals/conferences-and-meetings
+ /clinical-congress-2027/
+DESCRIPTION:Clinical Congress of the American College of Surgeons\n美国
+ 外科医师学会临床大会\nhttps://www.facs.org/for-medical-professio
+ nals/conferences-and-meetings/clinical-congress-2027/\nSource: https://www
+ .facs.org/for-medical-professionals/conferences-and-meetings/future-clinic
+ al-congress/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

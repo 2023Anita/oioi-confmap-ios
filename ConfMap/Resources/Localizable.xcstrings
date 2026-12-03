@@ -534,43 +534,84 @@
         }
       }
     },
-    "App 只会从会议数据网站下载公开的会议列表（与网页版相同的开放 API）。加入日历只请求“仅添加”权限，不会读取你的日程。": {
+    "App 只会下载公开的会议列表（与网页版相同的开放 API，或它在 GitHub 上的公开镜像）。加入日历只请求“仅添加”权限，不会读取你的日程。": {
       "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The app only downloads the public conference list from the data website (the same open API as the web version). Add to Calendar asks for add-only access and never reads your events."
+            "value": "The app only downloads the public conference list (the same open API as the web version, or its public mirror on GitHub). Add to Calendar asks for add-only access and never reads your events."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "La app solo descarga la lista pública de congresos desde el sitio web de datos (la misma API abierta que la versión web). «Añadir al calendario» solo pide permiso para añadir y nunca lee tus eventos."
+            "value": "La app solo descarga la lista pública de congresos (la misma API abierta que la versión web, o su réplica pública en GitHub). «Añadir al calendario» solo pide permiso para añadir y nunca lee tus eventos."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'app télécharge uniquement la liste publique des congrès depuis le site de données (la même API ouverte que la version web). « Ajouter au calendrier » ne demande qu'un accès en ajout et ne lit jamais vos événements."
+            "value": "L'app télécharge uniquement la liste publique des congrès (la même API ouverte que la version web, ou son miroir public sur GitHub). « Ajouter au calendrier » ne demande qu'un accès en ajout et ne lit jamais vos événements."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "アプリはデータ用 Web サイトから公開の学会リスト（Web 版と同じオープン API）をダウンロードするだけです。カレンダーへの追加は「追加のみ」の権限で、予定を読み取ることはありません。"
+            "value": "アプリは公開の学会リスト（Web 版と同じオープン API、またはその GitHub 上の公開ミラー）をダウンロードするだけです。カレンダーへの追加は「追加のみ」の権限で、予定を読み取ることはありません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "앱은 학회 데이터 웹사이트에서 공개된 학회 목록(웹 버전과 같은 공개 API)만 내려받습니다. 캘린더 추가는 ‘추가 전용’ 권한만 요청하며 일정을 읽지 않습니다."
+            "value": "앱은 공개된 학회 목록(웹 버전과 같은 공개 API 또는 GitHub의 공개 미러)만 내려받습니다. 캘린더 추가는 ‘추가 전용’ 권한만 요청하며 일정을 읽지 않습니다."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "App 只会从会议数据网站下载公开的会议列表（与网页版相同的开放 API）。加入日历只请求“仅添加”权限，不会读取你的日程。"
+            "value": "App 只会下载公开的会议列表（与网页版相同的开放 API，或它在 GitHub 上的公开镜像）。加入日历只请求“仅添加”权限，不会读取你的日程。"
+          }
+        }
+      }
+    },
+    "GitHub 镜像": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitHub mirror"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réplica en GitHub"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Miroir GitHub"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitHub ミラー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitHub 미러"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitHub 镜像"
           }
         }
       }
@@ -653,47 +694,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "上一年"
-          }
-        }
-      }
-    },
-    "上次更新失败：%@": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Last update failed: %@"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La última actualización falló: %@"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Échec de la dernière mise à jour : %@"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "前回の更新に失敗しました：%@"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "마지막 업데이트 실패: %@"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "上次更新失败：%@"
           }
         }
       }
@@ -981,6 +981,47 @@
           "stringUnit": {
             "state": "translated",
             "value": "今天"
+          }
+        }
+      }
+    },
+    "优先使用官网接口，不可用时自动改用 GitHub 镜像；都连不上时使用内置数据。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uses the website API first and switches to the GitHub mirror automatically if it's unavailable; when neither can be reached, the built-in data is used."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa primero la API del sitio web y cambia automáticamente a la réplica en GitHub si no está disponible; si no se puede acceder a ninguna, usa los datos integrados."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilise d'abord l'API du site et bascule automatiquement sur le miroir GitHub si elle est indisponible ; si aucune n'est joignable, les données intégrées sont utilisées."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "公式サイト API を優先し、利用できないときは自動で GitHub ミラーに切り替えます。どちらにも接続できない場合は内蔵データを使います。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "공식 웹사이트 API를 먼저 사용하고, 사용할 수 없으면 자동으로 GitHub 미러로 전환합니다. 둘 다 연결되지 않으면 내장 데이터를 사용합니다."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "优先使用官网接口，不可用时自动改用 GitHub 镜像；都连不上时使用内置数据。"
           }
         }
       }
@@ -2338,6 +2379,88 @@
         }
       }
     },
+    "在线数据暂不可用，正在使用内置数据（%@）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Online data isn't available right now. Using the built-in data (%@)."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los datos en línea no están disponibles ahora. Se usan los datos integrados (%@)."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les données en ligne sont momentanément indisponibles. Utilisation des données intégrées (%@)."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オンラインのデータは現在利用できません。内蔵データ（%@）を使用しています。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금은 온라인 데이터를 사용할 수 없어 내장 데이터(%@)를 사용하고 있습니다."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在线数据暂不可用，正在使用内置数据（%@）"
+          }
+        }
+      }
+    },
+    "在线数据暂不可用，正在使用本机缓存（%@）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Online data isn't available right now. Using the data saved on this device (%@)."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los datos en línea no están disponibles ahora. Se usan los datos guardados en el dispositivo (%@)."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les données en ligne sont momentanément indisponibles. Utilisation des données enregistrées sur l'appareil (%@)."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オンラインのデータは現在利用できません。端末に保存したデータ（%@）を使用しています。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금은 온라인 데이터를 사용할 수 없어 기기에 저장된 데이터(%@)를 사용하고 있습니다."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在线数据暂不可用，正在使用本机缓存（%@）"
+          }
+        }
+      }
+    },
     "地点待定": {
       "extractionState": "manual",
       "localizations": {
@@ -2748,6 +2871,47 @@
         }
       }
     },
+    "官网接口": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website API"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API del sitio web"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API du site web"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "公式サイト API"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "공식 웹사이트 API"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "官网接口"
+          }
+        }
+      }
+    },
     "已加入日历": {
       "extractionState": "manual",
       "localizations": {
@@ -2826,47 +2990,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "已取消收藏"
-          }
-        }
-      }
-    },
-    "已在线更新": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Updated online"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Actualizado en línea"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mis à jour en ligne"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "オンラインで更新済み"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "온라인으로 업데이트됨"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已在线更新"
           }
         }
       }
@@ -2990,6 +3113,88 @@
           "stringUnit": {
             "state": "translated",
             "value": "已收藏，截稿前会提醒你"
+          }
+        }
+      }
+    },
+    "已是最新：%@ · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Up to date: %@ · %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Al día: %@ · %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À jour : %@ · %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新です：%@ · %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최신 상태: %@ · %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已是最新：%@ · %@"
+          }
+        }
+      }
+    },
+    "已更新：%@ · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updated: %@ · %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizado: %@ · %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mis à jour : %@ · %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新しました：%@ · %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업데이트됨: %@ · %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已更新：%@ · %@"
           }
         }
       }
@@ -5163,6 +5368,47 @@
           "stringUnit": {
             "state": "translated",
             "value": "欢迎"
+          }
+        }
+      }
+    },
+    "正在更新": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updating"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizando"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mise à jour"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新中"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업데이트 중"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在更新"
           }
         }
       }

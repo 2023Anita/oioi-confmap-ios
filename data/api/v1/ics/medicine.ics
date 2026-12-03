@@ -1,0 +1,3342 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OiOi Academy//OiOi ConfMap//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OiOi ConfMap · Medicine
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:jsicm-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260308
+SUMMARY:JSICM Annual Meeting 2026
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://www.jsicm.org/meeting/annual.html
+DESCRIPTION:Annual Meeting of the Japanese Society of Intensive Care Medici
+ ne\n日本重症医学会年会\nhttps://www.jsicm.org/meeting/annual.html
+ \nSource: https://www.jsicm.org/meeting/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:himss-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260313
+SUMMARY:HIMSS Global Health Conference 2026
+LOCATION:Venetian Convention & Expo Center\, Las Vegas\, United States
+URL:https://www.himssconference.com/
+DESCRIPTION:HIMSS Global Health Conference & Exhibition\n美国医疗信息
+ 与管理系统学会年会\nhttps://www.himssconference.com/\nSource: htt
+ ps://www.himssconference.com/himss26-highlights/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spa-aap-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260316
+SUMMARY:SPA-AAP Pediatric Anesthesiology 2026
+LOCATION:Sheraton Denver Downtown\, Denver\, United States
+URL:https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/
+DESCRIPTION:SPA-AAP Pediatric Anesthesiology Meeting (Society for Pediatric
+  Anesthesia & American Academy of Pediatrics)\n美国小儿麻醉学会冬
+ 季会议\nhttps://pedsanesthesia.org/education-and-meetings/upcoming-meet
+ ings/\nSource: https://pedsanesthesia.org/education-and-meetings/upcoming-
+ meetings2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jcs-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260323
+SUMMARY:JCS Annual Scientific Meeting 2026
+LOCATION:Fukuoka International Congress Center / Fukuoka Sunpalace / Marine
+  Messe Fukuoka\, Fukuoka\, Japan
+URL:https://www.j-circ.or.jp/annual
+DESCRIPTION:Annual Scientific Meeting of the Japanese Circulation Society\n
+ 日本循环器学会学术年会\nhttps://www.j-circ.or.jp/annual\nSource
+ : https://www.j-circ.or.jp/annual
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sccm-congress-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260325
+SUMMARY:SCCM Critical Care Congress 2026
+LOCATION:Chicago\, United States
+URL:https://sccm.org/annual-congress
+DESCRIPTION:Critical Care Congress of the Society of Critical Care Medicine
+ \n美国重症医学会年会\nhttps://sccm.org/annual-congress\nSource: h
+ ttps://sccm.org/annual-congress/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isbi-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260412
+SUMMARY:IEEE ISBI 2026
+LOCATION:London\, United Kingdom
+URL:https://biomedicalimaging.org/2027
+DESCRIPTION:IEEE International Symposium on Biomedical Imaging\nIEEE国际
+ 生物医学成像研讨会\nhttps://biomedicalimaging.org/2027\nSource: h
+ ttps://biomedicalimaging.org/2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-cmda-anesthesiology-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260413
+SUMMARY:CAA Annual Meeting (中国医师协会麻醉学医师分会年会) 
+ 2026
+LOCATION:Hangzhou International Expo Center (杭州国际博览中心)\, Ha
+ ngzhou\, China
+URL:https://caa2026.cnconf.com/msite/main/cn
+DESCRIPTION:Annual Meeting of the Chinese Association of Anesthesiologists\
+ , Chinese Medical Doctor Association\n中国医师协会麻醉学医师分
+ 会年会\nhttps://caa2026.cnconf.com/msite/main/cn\nSource: https://caa20
+ 26.cnconf.com/msite/main/cn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-cmda-anesthesiology-2026-early_bird_registration-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260310T155900Z
+DTEND:20260310T155900Z
+SUMMARY:⏰ CAA Annual Meeting (中国医师协会麻醉学医师分会年
+ 会) 2026 · Early-bird registration
+DESCRIPTION:优惠注册截止 (from official notice PDF)\nhttps://caa2026.
+ cnconf.com/msite/main/cn
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CAA Annual Meeting (中国医师协会麻醉学医师分会年
+ 会) Early-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wca-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260420
+SUMMARY:WCA (World Congress of Anaesthesiologists) 2026
+LOCATION:Palais des Congrès de Marrakech\, Marrakech\, Morocco
+URL:https://wfsahq.org/our-work/world-congress
+DESCRIPTION:World Congress of Anaesthesiologists\n世界麻醉医师大会\
+ nhttps://wfsahq.org/our-work/world-congress\nSource: https://wfsahq.org/wp
+ -content/uploads/8.2_WCA2026-update-Jun-2025-GA-v1.0.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aacr-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260423
+SUMMARY:AACR Annual Meeting 2026
+LOCATION:San Diego\, United States
+URL:https://www.aacr.org/meeting/aacr-annual-meeting-2026/
+DESCRIPTION:American Association for Cancer Research Annual Meeting\n美国
+ 癌症研究协会年会\nhttps://www.aacr.org/meeting/aacr-annual-meeting
+ -2026/\nSource: https://www.aacr.org/meeting/aacr-annual-meeting-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aacr-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20251119T045900Z
+DTEND:20251119T045900Z
+SUMMARY:⏰ AACR Annual Meeting 2026 · Abstract deadline
+DESCRIPTION:Regular abstracts\nhttps://www.aacr.org/meeting/aacr-annual-mee
+ ting-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AACR Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soap-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260504
+SUMMARY:SOAP Annual Meeting 2026
+LOCATION:Quebec City\, Canada
+URL:https://www.soap.org/
+DESCRIPTION:Annual Meeting of the Society for Obstetric Anesthesia and Peri
+ natology\n美国产科麻醉与围产医学会年会\nhttps://www.soap.org
+ /\nSource: https://anesfacdev.massgeneralbrigham.org/national-meetings-and
+ -presentations/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:soap-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260129T045900Z
+DTEND:20260129T045900Z
+SUMMARY:⏰ SOAP Annual Meeting 2026 · Abstract deadline
+DESCRIPTION:Abstracts (11:59pm Eastern)\nhttps://www.soap.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SOAP Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anzca-asm-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260506
+SUMMARY:ANZCA ASM 2026
+LOCATION:New Zealand International Convention Centre (NZICC)\, Auckland\, N
+ ew Zealand
+URL:https://asm.anzca.edu.au/
+DESCRIPTION:Annual Scientific Meeting of the Australian and New Zealand Col
+ lege of Anaesthetists and Faculty of Pain Medicine\n澳新麻醉医师学
+ 院年度学术会议\nhttps://asm.anzca.edu.au/\nSource: https://www.anzc
+ a.edu.au/events-and-courses/2026-anzca-annual-scientific-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:anzca-asm-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260118T125900Z
+DTEND:20260118T125900Z
+SUMMARY:⏰ ANZCA ASM 2026 · Abstract deadline
+DESCRIPTION:Abstract submission (11.59pm AEDT)\nhttps://asm.anzca.edu.au/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ANZCA ASM Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iars-socca-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260504
+SUMMARY:IARS & SOCCA Annual Meeting 2026
+LOCATION:Montreal\, Canada
+URL:https://meetings.iars.org/
+DESCRIPTION:Annual Meeting presented by the International Anesthesia Resear
+ ch Society and the Society of Critical Care Anesthesiologists\n国际麻
+ 醉研究学会年会\nhttps://meetings.iars.org/\nSource: https://meeting
+ s.iars.org/past-future-meetings/past/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ddw-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260506
+SUMMARY:DDW 2026
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://ddw.org/
+DESCRIPTION:Digestive Disease Week\n美国消化疾病周\nhttps://ddw.org/
+ \nSource: https://news.ddw.org/news/mark-your-calendar-dates-for-ddw-2026-
+ you-need-to-know/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:samba-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260517
+SUMMARY:SAMBA Annual Meeting 2026
+LOCATION:Gaylord National\, National Harbor\, United States
+URL:https://www.sambahq.org/
+DESCRIPTION:Annual Meeting of the Society for Ambulatory Anesthesia\n美国
+ 门诊麻醉学会年会\nhttps://www.sambahq.org/\nSource: https://www.sa
+ mbahq.org/upcoming-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ats-ic-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260521
+SUMMARY:ATS International Conference 2026
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://site.thoracic.org/events/ats-international-conference
+DESCRIPTION:American Thoracic Society International Conference\n美国胸
+ 科学会国际会议\nhttps://site.thoracic.org/events/ats-international-
+ conference\nSource: https://site.thoracic.org/events/ats-2026-internationa
+ l-conference
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amia-amplify-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260522
+SUMMARY:AMIA Amplify Informatics Conference (incl. Informatics Summit) 2026
+LOCATION:Grand Hyatt Denver\, Denver\, United States
+URL:https://amia.org/education-events/2027-amplify-informatics-conference
+DESCRIPTION:AMIA Amplify Informatics Conference (co-locating the Informatic
+ s Summit and Clinical Informatics Conference)\nAMIA信息学峰会\nhttps:
+ //amia.org/education-events/2027-amplify-informatics-conference\nSource: h
+ ttps://amia.org/education-events/informatics-summit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jsa-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260524
+SUMMARY:JSA Annual Meeting 2026
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://anesth.or.jp/users/english/meetings_activities/annual_meeting
+DESCRIPTION:Annual Meeting of the Japanese Society of Anesthesiologists\n
+ 日本麻醉科学会学术年会\nhttps://anesth.or.jp/users/english/meet
+ ings_activities/annual_meeting\nSource: https://anesth.or.jp/users/english
+ /meetings_activities/annual_meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csccm-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260601
+SUMMARY:CSCCM 全国重症医学大会 2026
+LOCATION:Xi'an International Expo Center (西安国际会展中心)\, Xi'an
+ \, China
+URL:https://csccm.cma.org.cn/
+DESCRIPTION:National Congress of the Chinese Society of Critical Care Medic
+ ine (CMA)\n中华医学会重症医学大会\nhttps://csccm.cma.org.cn/\nS
+ ource: https://csccm2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csccm-cma-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260415T040000Z
+DTEND:20260415T040000Z
+SUMMARY:⏰ CSCCM 全国重症医学大会 2026 · Abstract deadline
+DESCRIPTION:征文截止 (noon\; site banner shows 04-24\, later)\; two off
+ icial dates\; earlier one listed\nhttps://csccm.cma.org.cn/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CSCCM 全国重症医学大会 Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cmacra-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260531
+SUMMARY:中华医学会风湿病学学术会议 (CMA Rheumatology) 2026
+LOCATION:Hangzhou\, China
+URL:https://cmacra2026.sciconf.cn/
+DESCRIPTION:National Congress of the Chinese Rheumatology Association\, CMA
+ \n中华医学会风湿病学学术会议 (CMA Rheumatology)\nhttps://cmac
+ ra2026.sciconf.cn/\nSource: https://cmacra2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asco-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260603
+SUMMARY:ASCO Annual Meeting 2026
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://www.asco.org/annual-meeting
+DESCRIPTION:American Society of Clinical Oncology Annual Meeting\n美国临
+ 床肿瘤学会年会\nhttps://www.asco.org/annual-meeting\nSource: https:
+ //www.asco.org/about-asco/press-center/news-releases/new-research-highligh
+ ts-lifestyle-treatment-strategies-2026-annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asco-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260128T045900Z
+DTEND:20260128T045900Z
+SUMMARY:⏰ ASCO Annual Meeting 2026 · Abstract deadline
+DESCRIPTION:Abstract submission\nhttps://www.asco.org/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASCO Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ada-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260609
+SUMMARY:ADA Scientific Sessions 2026
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, United States
+URL:https://professional.diabetes.org/scientific-sessions
+DESCRIPTION:American Diabetes Association Scientific Sessions\n美国糖尿
+ 病协会科学年会\nhttps://professional.diabetes.org/scientific-sessio
+ ns\nSource: https://professional.diabetes.org/sites/dpro/files/2025-09/202
+ 6-Abstract-Submission-Guidelines-09-25.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ada-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260105T220000Z
+DTEND:20260105T220000Z
+SUMMARY:⏰ ADA Scientific Sessions 2026 · Abstract deadline
+DESCRIPTION:Abstract submission\nhttps://professional.diabetes.org/scientif
+ ic-sessions
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ADA Scientific Sessions Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cas-annual-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260608
+SUMMARY:CAS Annual Meeting 2026
+LOCATION:The Westin Ottawa\, Ottawa\, Canada
+URL:https://www.cas.ca/en/annual-meeting
+DESCRIPTION:Canadian Anesthesiologists' Society Annual Meeting\n加拿大
+ 麻醉医师协会年会\nhttps://www.cas.ca/en/annual-meeting\nSource: ht
+ tps://congressagenda.com/series/cas-annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:euroanaesthesia-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260609
+SUMMARY:Euroanaesthesia 2026
+LOCATION:Rotterdam Ahoy Convention Centre\, Rotterdam\, Netherlands
+URL:https://euroanaesthesia.org/
+DESCRIPTION:Euroanaesthesia — Annual Congress of the European Society of 
+ Anaesthesiology and Intensive Care\n欧洲麻醉与重症医学会年会\n
+ https://euroanaesthesia.org/\nSource: https://euroanaesthesia.org/2026/con
+ gress-information
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:euroanaesthesia-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20251205T225900Z
+DTEND:20251205T225900Z
+SUMMARY:⏰ Euroanaesthesia 2026 · Abstract deadline
+DESCRIPTION:Abstract submission (23:59 CET)\nhttps://euroanaesthesia.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Euroanaesthesia Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:csem-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260629
+SUMMARY:中华医学会急诊医学学术年会 (CMA Emergency Medicine) 20
+ 26
+LOCATION:Chongqing\, China
+URL:https://csem2026.sciconf.cn/
+DESCRIPTION:Annual Congress of the Chinese Society of Emergency Medicine\, 
+ CMA\n中华医学会急诊医学学术年会 (CMA Emergency Medicine)\nhtt
+ ps://csem2026.sciconf.cn/\nSource: https://csem2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cse-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260823
+SUMMARY:中华医学会内分泌学学术会议 (CMA Endocrinology) 2026
+LOCATION:长沙国际会议中心\, Changsha\, China
+URL:https://cse2026.sciconf.cn/
+DESCRIPTION:National Congress of the Chinese Society of Endocrinology\, CMA
+ \n中华医学会内分泌学学术会议 (CMA Endocrinology)\nhttps://cse
+ 2026.sciconf.cn/\nSource: https://cse2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esc-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260901
+SUMMARY:ESC Congress 2026
+LOCATION:Messe München\, Munich\, Germany
+URL:https://www.escardio.org/events/congresses/past-congresses/esc-congress
+ -2026/
+DESCRIPTION:European Society of Cardiology Congress\n欧洲心脏病学会
+ 年会\nhttps://www.escardio.org/events/congresses/past-congresses/esc-con
+ gress-2026/\nSource: https://www.escardio.org/events/congresses/esc-congre
+ ss/call-for-science/abstracts/rules/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esc-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260301T110000Z
+DTEND:20260301T110000Z
+SUMMARY:⏰ ESC Congress 2026 · Abstract deadline
+DESCRIPTION:Abstract submission\nhttps://www.escardio.org/events/congresses
+ /past-congresses/esc-congress-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESC Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:casp-cma-pain-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260907
+SUMMARY:CASP 中华医学会疼痛学分会学术年会 2026
+LOCATION:杭州开元名都大酒店 (Hangzhou New Century Grand Hotel)\, H
+ angzhou\, China
+URL:http://casp.ijournals.cn/
+DESCRIPTION:Annual Meeting of the Chinese Association for the Study of Pain
+  (CMA Pain Branch)\n中华医学会疼痛学分会学术年会\nhttp://cas
+ p.ijournals.cn/\nSource: http://casp.ijournals.cn/zgttyx/news/view/2026082
+ 4155238001
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ers-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260910
+SUMMARY:ERS Congress 2026
+LOCATION:Fira Gran Via\, Barcelona\, Spain
+URL:https://www.ersnet.org/congress-and-events/congress/
+DESCRIPTION:European Respiratory Society International Congress\n欧洲呼
+ 吸学会年会\nhttps://www.ersnet.org/congress-and-events/congress/\nSou
+ rce: https://www.ersnet.org/news-and-features/news/registration-opens-for-
+ ers-congress-2026-barcelona/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ers-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260212T225900Z
+DTEND:20260212T225900Z
+SUMMARY:⏰ ERS Congress 2026 · Abstract deadline
+DESCRIPTION:Abstract and clinical case submission\nhttps://www.ersnet.org/c
+ ongress-and-events/congress/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ERS Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esra-congress-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260913
+SUMMARY:ESRA Congress 2026
+LOCATION:Lisbon Congress Centre\, Lisbon\, Portugal
+URL:https://esraeurope.org/
+DESCRIPTION:Annual Congress of the European Society of Regional Anaesthesia
+  & Pain Therapy\n欧洲区域麻醉与疼痛治疗学会年会\nhttps://es
+ raeurope.org/\nSource: https://esracongress.com/call-for-abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esra-congress-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260519T215900Z
+DTEND:20260519T215900Z
+SUMMARY:⏰ ESRA Congress 2026 · Abstract deadline
+DESCRIPTION:General abstracts (postponed\; midnight CET)\nhttps://esraeurop
+ e.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESRA Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esra-congress-2026-early_bird_registration-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260701T215900Z
+DTEND:20260701T215900Z
+SUMMARY:⏰ ESRA Congress 2026 · Early-bird registration
+DESCRIPTION:\nhttps://esraeurope.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESRA Congress Early-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esra-congress-2026-late_breaking-2@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260727T215900Z
+DTEND:20260727T215900Z
+SUMMARY:⏰ ESRA Congress 2026 · Late-breaking deadline
+DESCRIPTION:Late-breakers phase 2\nhttps://esraeurope.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESRA Congress Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ccos-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260913
+SUMMARY:中华医学会眼科学术大会 (CMA Ophthalmology) 2026
+LOCATION:Tianjin\, China
+URL:https://ccos2026.sciconf.cn/
+DESCRIPTION:Chinese Congress of Ophthalmological Society\, CMA\n中华医
+ 学会眼科学术大会 (CMA Ophthalmology)\nhttps://ccos2026.sciconf.cn/
+ \nSource: https://ccos2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:snacc-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260913
+SUMMARY:SNACC Annual Meeting 2026
+LOCATION:Raleigh Marriott Crabtree Valley\, Raleigh\, United States
+URL:https://snacc.org/meetings/annual-meeting
+DESCRIPTION:Annual Meeting of the Society for Neuroscience in Anesthesiolog
+ y and Critical Care\n美国神经麻醉与重症学会年会\nhttps://snac
+ c.org/meetings/annual-meeting\nSource: https://snacc.org/meetings/future-m
+ eetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:css-cma-surgery-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260914
+SUMMARY:中华医学会外科学分会学术年会 (CMA Surgery) 2026
+LOCATION:北京首都国际会议中心\, Beijing\, China
+URL:https://cmacss2026.tiemeeting.com/CN/Contents/47845.html
+DESCRIPTION:Annual Meeting of the Chinese Society of Surgery\, CMA\n中华
+ 医学会外科学分会学术年会 (CMA Surgery)\nhttps://cmacss2026.tie
+ meeting.com/CN/Contents/47845.html\nSource: https://cmacss2026.tiemeeting.
+ com/CN/Contents/47845.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cmancn-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260914
+SUMMARY:中华医学会神经病学学术会议 (CMA Neurology) 2026
+LOCATION:Xi'an\, China
+URL:https://cmancn2026.sciconf.cn/
+DESCRIPTION:National Congress of the Chinese Society of Neurology\, CMA\n
+ 中华医学会神经病学学术会议 (CMA Neurology)\nhttps://cmancn202
+ 6.sciconf.cn/\nSource: https://cmancn2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cns-cma-neurosurgery-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260914
+SUMMARY:中华医学会神经外科学分会学术会议 (CMA Neurosurgery)
+  2026
+LOCATION:Dalian\, China
+URL:https://cns2026.sciconf.cn/
+DESCRIPTION:Annual Meeting of the Chinese Neurosurgical Society\, CMA\n中
+ 华医学会神经外科学分会学术会议 (CMA Neurosurgery)\nhttps://
+ cns2026.sciconf.cn/\nSource: https://cns2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aoa-gasfest-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260919
+SUMMARY:GasFest (Association of Anaesthetists) 2026
+LOCATION:LEX Convention Centre\, Liverpool\, United Kingdom
+URL:https://anaesthetists.org/CPD-and-events/Conferences
+DESCRIPTION:GasFest — Festival of Learning (Association of Anaesthetists\
+ ; replaces the Annual Congress from 2027)\n英国麻醉医师协会 GasFes
+ t 学术节\nhttps://anaesthetists.org/CPD-and-events/Conferences\nSource:
+  https://anaesthetists.org/Home/Education-events/Annual-Congress
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cts-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260921
+SUMMARY:中华医学会呼吸病学年会 (CTS) 2026
+LOCATION:Guangzhou\, China
+URL:https://cts2026.sciconf.cn/
+DESCRIPTION:Annual Congress of the Chinese Thoracic Society\, CMA\n中华
+ 医学会呼吸病学年会 (CTS)\nhttps://cts2026.sciconf.cn/\nSource: ht
+ tps://cts2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csa-cma-anesthesiology-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260921
+SUMMARY:CSA Annual Meeting (中华医学会全国麻醉学术年会) 2026
+LOCATION:China National Convention Center (国家会议中心一期)\, Beij
+ ing\, China
+URL:http://www.cmacsa.org/
+DESCRIPTION:Annual Meeting of the Chinese Society of Anesthesiology\, Chine
+ se Medical Association\n中华医学会麻醉学术年会\nhttp://www.cmac
+ sa.org/\nSource: https://cmacsa2026.sciconf.cn/cn/web/index/35623
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csa-cma-anesthesiology-2026-early_bird_registration-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260831T155900Z
+DTEND:20260831T155900Z
+SUMMARY:⏰ CSA Annual Meeting (中华医学会全国麻醉学术年会) 20
+ 26 · Early-bird registration
+DESCRIPTION:注册优惠截止 (24:00)\nhttp://www.cmacsa.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CSA Annual Meeting (中华医学会全国麻醉学术年会) Ea
+ rly-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:csgd-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260920
+SUMMARY:中华医学会消化系病学术会议 (CMA Gastroenterology) 2026
+LOCATION:Beijing\, China
+URL:https://csgd2026.sciconf.cn/
+DESCRIPTION:National Congress of the Chinese Society of Gastroenterology\, 
+ CMA\n中华医学会消化系病学术会议 (CMA Gastroenterology)\nhttps
+ ://csgd2026.sciconf.cn/\nSource: https://csgd2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acs-cc-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260930
+SUMMARY:ACS Clinical Congress 2026
+LOCATION:Washington\, D.C.\, United States
+URL:https://www.facs.org/for-medical-professionals/conferences-and-meetings
+ /clinical-congress-2027/
+DESCRIPTION:Clinical Congress of the American College of Surgeons\n美国
+ 外科医师学会临床大会\nhttps://www.facs.org/for-medical-professio
+ nals/conferences-and-meetings/clinical-congress-2027/\nSource: https://www
+ .facs.org/for-medical-professionals/news-publications/news-and-articles/bu
+ lletin/2026/october-november-2026-volume-111-issue-9/clinical-congress-202
+ 6-highlights/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20261002
+SUMMARY:MICCAI 2026
+LOCATION:Strasbourg Convention Center\, Strasbourg\, France
+URL:https://miccai.org/upcoming-conferences
+DESCRIPTION:International Conference on Medical Image Computing and Compute
+ r Assisted Intervention\n医学图像计算与计算机辅助介入国际
+ 会议\nhttps://miccai.org/upcoming-conferences\nSource: https://conferenc
+ es.miccai.org/2026/en/IMPORTANT-DATES.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260213T075900Z
+DTEND:20260213T075900Z
+SUMMARY:⏰ MICCAI 2026 · Abstract deadline
+DESCRIPTION:Paper abstract registration\nhttps://miccai.org/upcoming-confer
+ ences
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MICCAI Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2026-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260227T075900Z
+DTEND:20260227T075900Z
+SUMMARY:⏰ MICCAI 2026 · Paper deadline
+DESCRIPTION:Full paper incl. supplementary\nhttps://miccai.org/upcoming-con
+ ferences
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MICCAI Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:easd-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20261003
+SUMMARY:EASD Annual Meeting 2026
+LOCATION:Allianz MiCo\, Milan\, Italy
+URL:https://www.easd.org/annual-meeting/easd-2026/
+DESCRIPTION:Annual Meeting of the European Association for the Study of Dia
+ betes\n欧洲糖尿病研究协会年会\nhttps://www.easd.org/annual-meet
+ ing/easd-2026/\nSource: https://www.easd.org/annual-meeting/easd-2026/scie
+ ntific-submissions/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:easd-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260401T160000Z
+DTEND:20260401T160000Z
+SUMMARY:⏰ EASD Annual Meeting 2026 · Abstract deadline
+DESCRIPTION:General abstract submission\nhttps://www.easd.org/annual-meetin
+ g/easd-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EASD Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esicm-lives-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261015
+SUMMARY:ESICM LIVES 2026
+LOCATION:CCL Lisboa Congress Centre\, Lisbon\, Portugal
+URL:https://www.esicm.org/congresses-events/
+DESCRIPTION:Annual Congress of the European Society of Intensive Care Medic
+ ine\n欧洲重症医学会年会\nhttps://www.esicm.org/congresses-events/
+ \nSource: https://www.esicm.org/events/39th-annual-congress-lisbon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asa-anesthesiology-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261021
+SUMMARY:ANESTHESIOLOGY (ASA) 2026
+LOCATION:San Diego Convention Center\, San Diego\, United States
+URL:https://www.asahq.org/annualmeeting
+DESCRIPTION:ANESTHESIOLOGY Annual Meeting of the American Society of Anesth
+ esiologists\n美国麻醉医师协会年会\nhttps://www.asahq.org/annualm
+ eeting\nSource: https://www.asahq.org/meetings/anesthesiology-annual-meeti
+ ng
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spa-annual-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:SPA Annual Meeting 2026
+LOCATION:Hilton San Diego Bayfront\, San Diego\, United States
+URL:https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/
+DESCRIPTION:Society for Pediatric Anesthesia Annual Meeting (held before AS
+ A)\n美国小儿麻醉学会年会（秋季）\nhttps://pedsanesthesia.org
+ /education-and-meetings/upcoming-meetings/\nSource: https://pedsanesthesia
+ .org/education-and-meetings/past-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csp-cma-pediatrics-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261019
+SUMMARY:中华医学会儿科学术大会 (CMA Pediatrics) 2026
+LOCATION:Changsha\, China
+URL:https://www.cma.org.cn/art/2026/1/8/art_31_60405.html
+DESCRIPTION:National Pediatric Congress of the Chinese Pediatric Society\, 
+ CMA\n中华医学会儿科学术大会 (CMA Pediatrics)\nhttps://www.cma.o
+ rg.cn/art/2026/1/8/art_31_60405.html\nSource: https://www.cma.org.cn/art/2
+ 026/1/8/art_31_60405.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ueg-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261021
+SUMMARY:UEG Week 2026
+LOCATION:Barcelona\, Spain
+URL:https://ueg.eu/week
+DESCRIPTION:United European Gastroenterology Week\n欧洲消化疾病周\nh
+ ttps://ueg.eu/week\nSource: https://web.archive.org/web/20260922175849/htt
+ ps://ueg.eu/week
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chest-annual-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261022
+SUMMARY:CHEST Annual Meeting 2026
+LOCATION:Phoenix\, United States
+URL:https://www.chestnet.org/learning-and-events/events/chest-annual-meetin
+ g
+DESCRIPTION:CHEST Annual Meeting of the American College of Chest Physician
+ s\n美国胸科医师学会年会\nhttps://www.chestnet.org/learning-and-e
+ vents/events/chest-annual-meeting\nSource: https://info.chestnet.org/chest
+ -call-for-abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chest-annual-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260226T200000Z
+DTEND:20260226T200000Z
+SUMMARY:⏰ CHEST Annual Meeting 2026 · Abstract deadline
+DESCRIPTION:Abstracts & case reports (2 pm CT)\nhttps://www.chestnet.org/le
+ arning-and-events/events/chest-annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CHEST Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chest-annual-2026-late_breaking-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260812T190000Z
+DTEND:20260812T190000Z
+SUMMARY:⏰ CHEST Annual Meeting 2026 · Late-breaking deadline
+DESCRIPTION:\nhttps://www.chestnet.org/learning-and-events/events/chest-ann
+ ual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CHEST Annual Meeting Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-kidney-week-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261026
+SUMMARY:ASN Kidney Week 2026
+LOCATION:Colorado Convention Center\, Denver\, United States
+URL:https://www.asn-online.org/education/kidneyweek/
+DESCRIPTION:American Society of Nephrology Kidney Week (Annual Meeting)\n
+ 美国肾脏病学会肾脏周年会\nhttps://www.asn-online.org/education
+ /kidneyweek/\nSource: https://www.asn-online.org/education/kidneyweek/2026
+ /important-dates.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-kidney-week-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260513T180000Z
+DTEND:20260513T180000Z
+SUMMARY:⏰ ASN Kidney Week 2026 · Abstract deadline
+DESCRIPTION:Research abstracts & case reports\nhttps://www.asn-online.org/e
+ ducation/kidneyweek/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASN Kidney Week Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-kidney-week-2026-late_breaking-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260902T180000Z
+DTEND:20260902T180000Z
+SUMMARY:⏰ ASN Kidney Week 2026 · Late-breaking deadline
+DESCRIPTION:Late-breaking clinical trials\nhttps://www.asn-online.org/educa
+ tion/kidneyweek/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASN Kidney Week Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:idweek-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261025
+SUMMARY:IDWeek 2026
+LOCATION:Walter E. Washington Convention Center\, Washington\, D.C.\, Unite
+ d States
+URL:https://www.idweek.org/
+DESCRIPTION:IDWeek (IDSA\, SHEA\, HIVMA\, PIDS\, SIDP joint meeting)\n美
+ 国感染病周\nhttps://www.idweek.org/\nSource: https://www.idweek.org/f
+ aqs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idweek-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260501T035900Z
+DTEND:20260501T035900Z
+SUMMARY:⏰ IDWeek 2026 · Abstract deadline
+DESCRIPTION:\nhttps://www.idweek.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IDWeek Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:idweek-2026-late_breaking-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260805T035900Z
+DTEND:20260805T035900Z
+SUMMARY:⏰ IDWeek 2026 · Late-breaking deadline
+DESCRIPTION:\nhttps://www.idweek.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IDWeek Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esmo-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261028
+SUMMARY:ESMO Congress 2026
+LOCATION:Madrid\, Spain
+URL:https://www.esmo.org/meeting-calendar/esmo-congress-2026
+DESCRIPTION:European Society for Medical Oncology Congress\n欧洲肿瘤内
+ 科学会年会\nhttps://www.esmo.org/meeting-calendar/esmo-congress-2026\
+ nSource: https://www.esmo.org/meeting-calendar/esmo-congress-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iasp-wcp-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261031
+SUMMARY:IASP World Congress on Pain 2026
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok\
+ , Thailand
+URL:https://www.iasp-pain.org/world-congress-on-pain
+DESCRIPTION:World Congress on Pain of the International Association for the
+  Study of Pain\n国际疼痛研究协会世界疼痛大会\nhttps://www.ia
+ sp-pain.org/world-congress-on-pain\nSource: https://www.iasp-pain.org/even
+ t/iasp-2026-world-congress-on-pain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cmacsh-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261102
+SUMMARY:中华医学会血液学学术会议 (CMA Hematology) 2026
+LOCATION:Chongqing\, China
+URL:https://cmacsh2026.sciconf.cn/
+DESCRIPTION:National Congress of the Chinese Society of Hematology\, CMA\n
+ 中华医学会血液学学术会议 (CMA Hematology)\nhttps://cmacsh2026.
+ sciconf.cn/\nSource: https://cmacsh2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-pain-meeting-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261108
+SUMMARY:ASRA Pain Medicine Meeting (Fall) 2026
+LOCATION:JW Marriott Tampa Water Street\, Tampa\, United States
+URL:https://asra.com/events-education/pain-medicine-meeting
+DESCRIPTION:Annual Pain Medicine Meeting of ASRA Pain Medicine\n美国区
+ 域麻醉与疼痛医学会疼痛医学年会（秋季）\nhttps://asra.co
+ m/events-education/pain-medicine-meeting\nSource: https://asra.com/events-
+ education/pain-medicine-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-pain-meeting-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260811T035900Z
+DTEND:20260811T035900Z
+SUMMARY:⏰ ASRA Pain Medicine Meeting (Fall) 2026 · Abstract deadline
+DESCRIPTION:Abstracts (11:59 pm ET)\nhttps://asra.com/events-education/pain
+ -medicine-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASRA Pain Medicine Meeting (Fall) Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-pain-meeting-2026-early_bird_registration-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260918T035900Z
+DTEND:20260918T035900Z
+SUMMARY:⏰ ASRA Pain Medicine Meeting (Fall) 2026 · Early-bird registrati
+ on
+DESCRIPTION:\nhttps://asra.com/events-education/pain-medicine-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASRA Pain Medicine Meeting (Fall) Early-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:koreanesthesia-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261108
+SUMMARY:KoreAnesthesia 2026
+LOCATION:Paradise City & Hyatt Regency Incheon\, Incheon\, South Korea
+URL:https://www.koreanesthesia.org/
+DESCRIPTION:Annual Scientific Meeting of the Korean Society of Anesthesiolo
+ gists\n韩国麻醉医师学会年会\nhttps://www.koreanesthesia.org/\nSo
+ urce: https://www.koreanesthesia.org/about/02.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:koreanesthesia-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260831T145900Z
+DTEND:20260831T145900Z
+SUMMARY:⏰ KoreAnesthesia 2026 · Abstract deadline
+DESCRIPTION:Abstract submission (time not stated)\nhttps://www.koreanesthes
+ ia.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:KoreAnesthesia Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:csog-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261109
+SUMMARY:中华医学会妇产科学学术会议 (CMA Obstetrics & Gynecolog
+ y) 2026
+LOCATION:Wuhan\, China
+URL:https://csog2026.sciconf.cn/
+DESCRIPTION:National Congress of the Chinese Society of Obstetrics and Gyne
+ cology\, CMA\n中华医学会妇产科学学术会议 (CMA Obstetrics & Gy
+ necology)\nhttps://csog2026.sciconf.cn/\nSource: https://csog2026.sciconf.
+ cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aha-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261110
+SUMMARY:AHA Scientific Sessions 2026
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://professional.heart.org/en/meetings/scientific-sessions
+DESCRIPTION:American Heart Association Scientific Sessions\n美国心脏协
+ 会科学年会\nhttps://professional.heart.org/en/meetings/scientific-ses
+ sions\nSource: https://professional.heart.org/en/-/media/PHD-Files/Meeting
+ s/Scientific-Sessions/2026/Abstract-docs/AHA26-General-Abstract-Submission
+ -Guidelines-2026.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aha-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260608T230000Z
+DTEND:20260608T230000Z
+SUMMARY:⏰ AHA Scientific Sessions 2026 · Abstract deadline
+DESCRIPTION:Abstract submission (extended deadline)\nhttps://professional.h
+ eart.org/en/meetings/scientific-sessions
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AHA Scientific Sessions Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amia-annual-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261112
+SUMMARY:AMIA Annual Symposium 2026
+LOCATION:Hilton Anatole\, Dallas\, United States
+URL:https://amia.org/education-events/annual-symposium
+DESCRIPTION:AMIA Annual Symposium\n美国医学信息学会年会\nhttps://
+ amia.org/education-events/annual-symposium\nSource: https://amia.org/about
+ -amia/leadership-and-governance/bylaws-and-policies/amia-conference-oversi
+ ght
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coa-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261116
+SUMMARY:中华医学会骨科学术会议暨COA学术大会 2026
+LOCATION:中国进出口商品交易会展馆D馆 (Canton Fair Complex Hall
+  D)\, Guangzhou\, China
+URL:https://coa2026.sciconf.cn/cn/web/index/37163_3235728
+DESCRIPTION:Annual Congress of the Chinese Orthopaedic Association (COA)\, 
+ CMA\n中华医学会骨科学术会议暨COA学术大会\nhttps://coa2026.
+ sciconf.cn/cn/web/index/37163_3235728\nSource: https://coa2026.sciconf.cn/
+ cn/web/index/37163_3235728
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csc-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261116
+SUMMARY:中华医学会心血管年会 (CSC) 2026
+LOCATION:广州白云国际会议中心国际会堂\, Guangzhou\, China
+URL:http://csc2026.cnconf.com/msite/channel/cn/19494.html
+DESCRIPTION:Annual Congress of the Chinese Society of Cardiology\, CMA\n中
+ 华医学会心血管年会 (CSC)\nhttp://csc2026.cnconf.com/msite/channel
+ /cn/19494.html\nSource: http://csc2026.cnconf.com/msite/channel/cn/19494.h
+ tml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ccsn-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261122
+SUMMARY:中华医学会肾脏病学分会学术年会 (CMA Nephrology) 2026
+LOCATION:Shanghai\, China
+URL:https://ccsn2026.sciconf.cn/
+DESCRIPTION:Annual Meeting of the Chinese Society of Nephrology\, CMA\n中
+ 华医学会肾脏病学分会学术年会 (CMA Nephrology)\nhttps://ccsn2
+ 026.sciconf.cn/\nSource: https://ccsn2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ccr-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261123
+SUMMARY:中华医学会放射学学术大会 (CCR) 2026
+LOCATION:Beijing\, China
+URL:https://ccr2026.sciconf.cn/
+DESCRIPTION:Chinese Congress of Radiology\, CMA\n中华医学会放射学
+ 学术大会 (CCR)\nhttps://ccr2026.sciconf.cn/\nSource: https://ccr2026.s
+ ciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rsna-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261204
+SUMMARY:RSNA Annual Meeting 2026
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://www.rsna.org/annual-meeting
+DESCRIPTION:Scientific Assembly and Annual Meeting of the Radiological Soci
+ ety of North America\n北美放射学会年会\nhttps://www.rsna.org/annua
+ l-meeting\nSource: https://www.rsna.org/annual-meeting/future-and-past-mee
+ tings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rsna-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260506T170000Z
+DTEND:20260506T170000Z
+SUMMARY:⏰ RSNA Annual Meeting 2026 · Abstract deadline
+DESCRIPTION:\nhttps://www.rsna.org/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:RSNA Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:csim-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261207
+SUMMARY:中华医学会内科学学术会议 (CMA Internal Medicine) 2026
+LOCATION:Shenzhen\, China
+URL:https://csim2026.sciconf.cn/
+DESCRIPTION:National Congress of Internal Medicine\, Chinese Society of Int
+ ernal Medicine (CMA)\n中华医学会内科学学术会议 (CMA Internal M
+ edicine)\nhttps://csim2026.sciconf.cn/\nSource: https://csim2026.sciconf.c
+ n/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ml4h-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261208
+SUMMARY:ML4H Symposium 2026
+LOCATION:SMC Conference & Function Centre\, Sydney\, Australia
+URL:https://ml4h.ahli.cc/
+DESCRIPTION:Machine Learning for Health Symposium\n健康机器学习研讨
+ 会\nhttps://ml4h.ahli.cc/\nSource: https://ml4h.ahli.cc/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ml4h-2026-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260911T115900Z
+DTEND:20260911T115900Z
+SUMMARY:⏰ ML4H Symposium 2026 · Paper deadline
+DESCRIPTION:\nhttps://ml4h.ahli.cc/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ML4H Symposium Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pga-nyssa-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261215
+SUMMARY:PGA (PostGraduate Assembly in Anesthesiology) 2026
+LOCATION:New York Marriott Marquis\, New York\, United States
+URL:https://www.pga.nyc/
+DESCRIPTION:PostGraduate Assembly in Anesthesiology of the New York State S
+ ociety of Anesthesiologists\n纽约州麻醉医师协会研究生大会\nh
+ ttps://www.pga.nyc/\nSource: https://www.nyssa-pga.org/events/80th-postgra
+ duate-assembly-in-anesthesiology-pga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pga-nyssa-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260716T035900Z
+DTEND:20260716T035900Z
+SUMMARY:⏰ PGA (PostGraduate Assembly in Anesthesiology) 2026 · Abstract 
+ deadline
+DESCRIPTION:PGA80 poster abstracts (11:59 PM EST)\nhttps://www.pga.nyc/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:PGA (PostGraduate Assembly in Anesthesiology) Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ash-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261216
+SUMMARY:ASH Annual Meeting 2026
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, United States
+URL:https://www.hematology.org/meetings/annual-meeting
+DESCRIPTION:American Society of Hematology Annual Meeting and Exposition\n
+ 美国血液学会年会\nhttps://www.hematology.org/meetings/annual-meeti
+ ng\nSource: https://www.hematology.org/meetings/annual-meeting/abstracts/c
+ all-for-abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ash-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260805T065900Z
+DTEND:20260805T065900Z
+SUMMARY:⏰ ASH Annual Meeting 2026 · Abstract deadline
+DESCRIPTION:Abstract submission\nhttps://www.hematology.org/meetings/annual
+ -meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASH Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sta-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:STA Annual Meeting 2027
+LOCATION:The W Scottsdale\, Scottsdale\, United States
+URL:https://www.stahq.org/events/annual-meeting
+DESCRIPTION:Annual Meeting of the Society for Technology in Anesthesia\n美
+ 国麻醉技术学会年会\nhttps://www.stahq.org/events/annual-meeting\n
+ Source: https://www.stahq.org/events/annual-meeting/call-for-abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aoa-wsm-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270116
+SUMMARY:WSM (Association of Anaesthetists Winter Scientific Meeting) 2027
+LOCATION:The ICC\, Olympia London\, London\, United Kingdom
+URL:https://anaesthetists.org/Home/Education-events/Winter-Scientific-Meeti
+ ng
+DESCRIPTION:Winter Scientific Meeting of the Association of Anaesthetists\n
+ 英国麻醉医师协会冬季学术会议\nhttps://anaesthetists.org/Home
+ /Education-events/Winter-Scientific-Meeting\nSource: https://anaesthetists
+ .org/CPD-and-events/Conferences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aoa-wsm-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260902T225900Z
+DTEND:20260902T225900Z
+SUMMARY:⏰ WSM (Association of Anaesthetists Winter Scientific Meeting) 20
+ 27 · Abstract deadline
+DESCRIPTION:Abstract submission (23:59)\nhttps://anaesthetists.org/Home/Edu
+ cation-events/Winter-Scientific-Meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:WSM (Association of Anaesthetists Winter Scientific Meeting) Ab
+ stract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aoa-wsm-2027-early_bird_registration-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261203T235900Z
+DTEND:20261203T235900Z
+SUMMARY:⏰ WSM (Association of Anaesthetists Winter Scientific Meeting) 20
+ 27 · Early-bird registration
+DESCRIPTION:Early booking closes (23:59)\nhttps://anaesthetists.org/Home/Ed
+ ucation-events/Winter-Scientific-Meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:WSM (Association of Anaesthetists Winter Scientific Meeting) Ea
+ rly-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spie-mi-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270219
+SUMMARY:SPIE Medical Imaging 2027
+LOCATION:Vancouver Convention Centre (East)\, Vancouver\, Canada
+URL:https://spie.org/conferences-and-exhibitions/medical-imaging
+DESCRIPTION:SPIE Medical Imaging\nSPIE医学成像会议\nhttps://spie.org/
+ conferences-and-exhibitions/medical-imaging\nSource: https://spie.org/conf
+ erences-and-exhibitions/medical-imaging/presenters/abstract-submission-gui
+ delines
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:periop-summit-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270228
+SUMMARY:Perioperative Medicine Summit (SPAQI) 2027
+LOCATION:Grand Hyatt Atlanta (Buckhead)\, Atlanta\, United States
+URL:https://www.spaqi.org/
+DESCRIPTION:Annual Perioperative Medicine Summit of the Society for Periope
+ rative Assessment and Quality Improvement\n围术期医学峰会\nhttps://
+ www.spaqi.org/\nSource: https://www.spaqi.org/2027/abstracts.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aaos-annual-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270307
+SUMMARY:AAOS Annual Meeting 2027
+LOCATION:Venetian Convention & Expo Center\, Las Vegas\, United States
+URL:https://www.aaos.org/annual
+DESCRIPTION:Annual Meeting of the American Academy of Orthopaedic Surgeons\
+ n美国骨科医师学会年会\nhttps://www.aaos.org/annual\nSource: http
+ s://www.aaos.org/annual/attend/future-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spa-aap-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:SPA-AAP Pediatric Anesthesiology 2027
+LOCATION:Atlantis Paradise Island\, Nassau\, Bahamas
+URL:https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/
+DESCRIPTION:SPA-AAP Pediatric Anesthesiology Meeting (Society for Pediatric
+  Anesthesia & American Academy of Pediatrics)\n美国小儿麻醉学会冬
+ 季会议\nhttps://pedsanesthesia.org/education-and-meetings/upcoming-meet
+ ings/\nSource: https://www2.pedsanesthesia.org/meetings/2027winter/abstrac
+ ts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spa-aap-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261026T155900Z
+DTEND:20261026T155900Z
+SUMMARY:⏰ SPA-AAP Pediatric Anesthesiology 2027 · Abstract deadline
+DESCRIPTION:Abstracts (11:59:59 AM EDT\; also CCAS & SPPM)\nhttps://pedsane
+ sthesia.org/education-and-meetings/upcoming-meetings/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SPA-AAP Pediatric Anesthesiology Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isicem-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:ISICEM Brussels 2027
+LOCATION:SQUARE – Brussels Meeting Centre\, Brussels\, Belgium
+URL:https://www.isicem.org/
+DESCRIPTION:International Symposium on Intensive Care and Emergency Medicin
+ e\n布鲁塞尔国际重症与急诊医学研讨会\nhttps://www.isicem.or
+ g/\nSource: https://www.isicem.org/practical-info
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isicem-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261215T120000Z
+DTEND:20261215T120000Z
+SUMMARY:⏰ ISICEM Brussels 2027 · Abstract deadline
+DESCRIPTION:Abstracts (exceptionally extended from 1 Dec 23:59 CET)\nhttps:
+ //www.isicem.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ISICEM Brussels Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isicem-2027-early_bird_registration-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T225900Z
+DTEND:20270106T225900Z
+SUMMARY:⏰ ISICEM Brussels 2027 · Early-bird registration
+DESCRIPTION:Early-bird registration\nhttps://www.isicem.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ISICEM Brussels Early-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wcrapm-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270314
+SUMMARY:WCRAPM (World Congress of Regional Anesthesia & Pain Medicine) 2027
+LOCATION:Santiago\, Chile
+URL:https://lasraworld2027.com/
+DESCRIPTION:World Congress of Regional Anesthesia and Pain Medicine (AFSRA\
+ , AOSRA\, ASRA\, ESRA\, LASRA)\n世界区域麻醉与疼痛医学大会\nh
+ ttps://lasraworld2027.com/\nSource: https://lasraworld2027.com/poster-sess
+ ions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sccm-congress-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270317
+SUMMARY:SCCM Critical Care Congress 2027
+LOCATION:San Diego Convention Center\, San Diego\, United States
+URL:https://sccm.org/annual-congress
+DESCRIPTION:Critical Care Congress of the Society of Critical Care Medicine
+ \n美国重症医学会年会\nhttps://sccm.org/annual-congress\nSource: h
+ ttps://sccm.org/annual-congress/future-congress-dates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sccm-congress-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260904T045900Z
+DTEND:20260904T045900Z
+SUMMARY:⏰ SCCM Critical Care Congress 2027 · Abstract deadline
+DESCRIPTION:Abstracts & case reports (11:59 pm CT\; closed)\; official page
+  only says 'now closed'\; date/time from secondary (abstractsdue.ie quotin
+ g SCCM)\nhttps://sccm.org/annual-congress
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SCCM Critical Care Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aapm-painconnect-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:AAPM PainConnect 2027
+LOCATION:Hyatt Regency Grand Cypress Resort\, Orlando\, United States
+URL:https://painconnect.org/
+DESCRIPTION:PainConnect — Annual Meeting of the American Academy of Pain 
+ Medicine\n美国疼痛医学会年会\nhttps://painconnect.org/\nSource: h
+ ttps://painconnect.org/call-for-poster-abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aapm-painconnect-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261112T045900Z
+DTEND:20261112T045900Z
+SUMMARY:⏰ AAPM PainConnect 2027 · Abstract deadline
+DESCRIPTION:Poster abstracts (11:59 PM Eastern\; closed)\nhttps://painconne
+ ct.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AAPM PainConnect Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jcs-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:JCS Annual Scientific Meeting 2027
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://www.j-circ.or.jp/annual
+DESCRIPTION:Annual Scientific Meeting of the Japanese Circulation Society\n
+ 日本循环器学会学术年会\nhttps://www.j-circ.or.jp/annual\nSource
+ : https://www.congre.co.jp/jcs2027/outline/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aacr-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270408
+SUMMARY:AACR Annual Meeting 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://www.aacr.org/meeting/aacr-annual-meeting-2027/
+DESCRIPTION:American Association for Cancer Research Annual Meeting\n美国
+ 癌症研究协会年会\nhttps://www.aacr.org/meeting/aacr-annual-meeting
+ -2027/\nSource: https://www.aacr.org/meeting/aacr-annual-meeting-2027/key-
+ dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aacr-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261111T045900Z
+DTEND:20261111T045900Z
+SUMMARY:⏰ AACR Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Regular abstracts\nhttps://www.aacr.org/meeting/aacr-annual-mee
+ ting-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AACR Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:himss-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:HIMSS Global Health Conference 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://www.himssconference.com/
+DESCRIPTION:HIMSS Global Health Conference & Exhibition\n美国医疗信息
+ 与管理系统学会年会\nhttps://www.himssconference.com/\nSource: htt
+ ps://www.himssconference.com/FAQs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sca-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:SCA Annual Meeting & Workshops 2027
+LOCATION:Bellagio Las Vegas\, Las Vegas\, United States
+URL:https://scahq.org/meetings-and-events
+DESCRIPTION:Annual Meeting and Workshops of the Society of Cardiovascular A
+ nesthesiologists\n美国心血管麻醉医师协会年会\nhttps://scahq.o
+ rg/meetings-and-events\nSource: https://scahq.org/upcoming-event/sca-annua
+ l-meeting-and-workshops-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sca-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261202T045900Z
+DTEND:20261202T045900Z
+SUMMARY:⏰ SCA Annual Meeting & Workshops 2027 · Abstract deadline
+DESCRIPTION:Abstracts (11:59 PM EST)\nhttps://scahq.org/meetings-and-events
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SCA Annual Meeting & Workshops Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jss-geka-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:日本外科学会定期学術集会 (JSS) 2027
+LOCATION:Tokyo International Forum\, Tokyo\, Japan
+URL:https://www.jssoc.or.jp/modules/meeting/index.php?content_id=3
+DESCRIPTION:Annual Congress of the Japan Surgical Society\n日本外科学
+ 会年会\nhttps://www.jssoc.or.jp/modules/meeting/index.php?content_id=3\
+ nSource: https://www.jssoc.or.jp/jss127/outline.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:escmid-global-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270414
+SUMMARY:ESCMID Global 2027
+LOCATION:Stockholmsmässan (Älvsjö)\, Stockholm\, Sweden
+URL:https://www.escmid.org/congress-events/escmid-global
+DESCRIPTION:ESCMID Global Congress (formerly ECCMID)\n欧洲临床微生物
+ 与感染病大会\nhttps://www.escmid.org/congress-events/escmid-global\n
+ Source: https://www.escmid.org/congress-events/escmid-global/about/yearly-
+ plan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:escmid-global-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261118T160000Z
+DTEND:20261118T160000Z
+SUMMARY:⏰ ESCMID Global 2027 · Abstract deadline
+DESCRIPTION:Regular abstracts (17:00 CET\; closed)\nhttps://www.escmid.org/
+ congress-events/escmid-global
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESCMID Global Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jsim-naika-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:日本内科学会講演会 (JSIM) 2027
+LOCATION:Osaka International Convention Center\, Osaka\, Japan
+URL:https://www.naika.or.jp/info/next_lecture
+DESCRIPTION:Annual Meeting of the Japanese Society of Internal Medicine\n
+ 日本内科学会年会\nhttps://www.naika.or.jp/info/next_lecture\nSourc
+ e: https://www.naika.or.jp/info/next_lecture
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acc-ss-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270413
+SUMMARY:ACC Scientific Session (ACC.27-WCC) 2027
+LOCATION:George R. Brown Convention Center\, Houston\, United States
+URL:https://accscientificsession.acc.org/
+DESCRIPTION:American College of Cardiology Annual Scientific Session & Expo
+  (together with World Congress of Cardiology 2027)\n美国心脏病学会
+ 年会\nhttps://accscientificsession.acc.org/\nSource: https://accscientif
+ icsession.acc.org/Submit-Your-Science
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acc-ss-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261008T170000Z
+DTEND:20261008T170000Z
+SUMMARY:⏰ ACC Scientific Session (ACC.27-WCC) 2027 · Abstract deadline
+DESCRIPTION:Abstracts & cases (extended from Oct 6\; closed)\nhttps://accsc
+ ientificsession.acc.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ACC Scientific Session (ACC.27-WCC) Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acc-ss-2027-late_breaking-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261201T180000Z
+DTEND:20261201T180000Z
+SUMMARY:⏰ ACC Scientific Session (ACC.27-WCC) 2027 · Late-breaking deadl
+ ine
+DESCRIPTION:Late-breaking clinical trials (homepage calendar shows Dec 3\; 
+ earlier listed)\nhttps://accscientificsession.acc.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ACC Scientific Session (ACC.27-WCC) Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amia-amplify-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:AMIA Amplify Informatics Conference (incl. Informatics Summit) 2027
+LOCATION:Hyatt Regency Atlanta\, Atlanta\, United States
+URL:https://amia.org/education-events/2027-amplify-informatics-conference
+DESCRIPTION:AMIA Amplify Informatics Conference (co-locating the Informatic
+ s Summit and Clinical Informatics Conference)\nAMIA信息学峰会\nhttps:
+ //amia.org/education-events/2027-amplify-informatics-conference\nSource: h
+ ttps://amia.secure-platform.com/amplify
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amia-amplify-2027-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260904T035900Z
+DTEND:20260904T035900Z
+SUMMARY:⏰ AMIA Amplify Informatics Conference (incl. Informatics Summit) 
+ 2027 · Paper deadline
+DESCRIPTION:All submissions (11:59 p.m. EDT\; closed)\nhttps://amia.org/edu
+ cation-events/2027-amplify-informatics-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AMIA Amplify Informatics Conference (incl. Informatics Summit) 
+ Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acp-imm-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:ACP Internal Medicine Meeting 2027
+LOCATION:Los Angeles Convention Center\, Los Angeles\, United States
+URL:https://annualmeeting.acponline.org/
+DESCRIPTION:American College of Physicians Internal Medicine Meeting\n美
+ 国医师协会内科年会\nhttps://annualmeeting.acponline.org/\nSource:
+  https://annualmeeting.acponline.org/about/internal-medicine-meeting-2027-
+ frequently-asked-questions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acp-imm-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261119T200000Z
+DTEND:20261119T200000Z
+SUMMARY:⏰ ACP Internal Medicine Meeting 2027 · Abstract deadline
+DESCRIPTION:National Abstract Competitions (extended from Nov 12\; closed)\
+ nhttps://annualmeeting.acponline.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ACP Internal Medicine Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acp-imm-2027-early_bird_registration-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270201T045900Z
+DTEND:20270201T045900Z
+SUMMARY:⏰ ACP Internal Medicine Meeting 2027 · Early-bird registration
+DESCRIPTION:Early Bird for ACP members\nhttps://annualmeeting.acponline.org
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ACP Internal Medicine Meeting Early-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efic-congress-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:EFIC Congress (Pain in Europe) 2027
+LOCATION:Scottish Event Campus (SEC)\, Glasgow\, United Kingdom
+URL:https://europeanpainfederation.eu/efic2027
+DESCRIPTION:Congress of the European Pain Federation EFIC — Pain in Europ
+ e\n欧洲疼痛联合会大会\nhttps://europeanpainfederation.eu/efic2027
+ \nSource: https://europeanpainfederation.eu/efic2027/efic2027-abstract-sub
+ mission
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:efic-congress-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260930T215900Z
+DTEND:20260930T215900Z
+SUMMARY:⏰ EFIC Congress (Pain in Europe) 2027 · Abstract deadline
+DESCRIPTION:Abstracts round 1 (23:59 CET\; closed)\nhttps://europeanpainfed
+ eration.eu/efic2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EFIC Congress (Pain in Europe) Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efic-congress-2027-early_bird_registration-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261214T225900Z
+DTEND:20261214T225900Z
+SUMMARY:⏰ EFIC Congress (Pain in Europe) 2027 · Early-bird registration
+DESCRIPTION:Early registration (23:59 CET)\nhttps://europeanpainfederation.
+ eu/efic2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EFIC Congress (Pain in Europe) Early-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anzca-asm-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270505
+SUMMARY:ANZCA ASM 2027
+LOCATION:Adelaide Convention Centre\, Adelaide\, Australia
+URL:https://asm.anzca.edu.au/
+DESCRIPTION:Annual Scientific Meeting of the Australian and New Zealand Col
+ lege of Anaesthetists and Faculty of Pain Medicine\n澳新麻醉医师学
+ 院年度学术会议\nhttps://asm.anzca.edu.au/\nSource: https://asm.anzc
+ a.edu.au/wp-content/uploads/2026/09/2027-ASM-call-for-abstracts-guidelines
+ -v2.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:anzca-asm-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270117T125900Z
+DTEND:20270117T125900Z
+SUMMARY:⏰ ANZCA ASM 2027 · Abstract deadline
+DESCRIPTION:Abstract submission (11.59pm AEDT)\nhttps://asm.anzca.edu.au/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ANZCA ASM Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anzca-asm-2027-early_bird_registration-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270309T132900Z
+DTEND:20270309T132900Z
+SUMMARY:⏰ ANZCA ASM 2027 · Early-bird registration
+DESCRIPTION:Early-bird registration closes (time not stated)\nhttps://asm.a
+ nzca.edu.au/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ANZCA ASM Early-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iars-socca-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:IARS & SOCCA Annual Meeting 2027
+LOCATION:Hilton Chicago\, Chicago\, United States
+URL:https://meetings.iars.org/
+DESCRIPTION:Annual Meeting presented by the International Anesthesia Resear
+ ch Society and the Society of Critical Care Anesthesiologists\n国际麻
+ 醉研究学会年会\nhttps://meetings.iars.org/\nSource: https://meeting
+ s.iars.org/abstracts/submissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iars-socca-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261207T075900Z
+DTEND:20261207T075900Z
+SUMMARY:⏰ IARS & SOCCA Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:General abstracts & case reports (11:59 pm PST)\nhttps://meetin
+ gs.iars.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IARS & SOCCA Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aan-annual-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:AAN Annual Meeting 2027
+LOCATION:Walter E. Washington Convention Center\, Washington\, D.C.\, Unite
+ d States
+URL:https://www.aan.com/events/annual-meeting
+DESCRIPTION:Annual Meeting of the American Academy of Neurology\n美国神
+ 经病学学会年会\nhttps://www.aan.com/events/annual-meeting\nSource: 
+ https://www.aan.com/events/annual-meeting/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aan-annual-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261014T045900Z
+DTEND:20261014T045900Z
+SUMMARY:⏰ AAN Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Abstracts (11:59 p.m. CT\; closed)\nhttps://www.aan.com/events/
+ annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AAN Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aan-annual-2027-late_breaking-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270211T055900Z
+DTEND:20270211T055900Z
+SUMMARY:⏰ AAN Annual Meeting 2027 · Late-breaking deadline
+DESCRIPTION:Late-breaking science (opens Dec 1\; 11:59 p.m. CT per secondar
+ y)\nhttps://www.aan.com/events/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AAN Annual Meeting Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:apa-annual-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:APA Annual Meeting 2027
+LOCATION:Javits Center\, New York\, United States
+URL:https://www.psychiatry.org/psychiatrists/meetings/annual-meeting
+DESCRIPTION:American Psychiatric Association Annual Meeting\n美国精神
+ 医学学会年会\nhttps://www.psychiatry.org/psychiatrists/meetings/annu
+ al-meeting\nSource: https://www.psychiatry.org/psychiatrists/education/mee
+ ting-submission-and-guidelines/annual-meeting-submission-guidelines
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apa-annual-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260910T210000Z
+DTEND:20260910T210000Z
+SUMMARY:⏰ APA Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:General submissions (closed)\nhttps://www.psychiatry.org/psychi
+ atrists/meetings/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:APA Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:apa-annual-2027-late_breaking-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T190000Z
+DTEND:20270108T190000Z
+SUMMARY:⏰ APA Annual Meeting 2027 · Late-breaking deadline
+DESCRIPTION:Clinical Trials plenary\nhttps://www.psychiatry.org/psychiatris
+ ts/meetings/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:APA Annual Meeting Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:apa-annual-2027-late_breaking-2@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T220000Z
+DTEND:20270108T220000Z
+SUMMARY:⏰ APA Annual Meeting 2027 · Late-breaking deadline
+DESCRIPTION:New Research posters\nhttps://www.psychiatry.org/psychiatrists/
+ meetings/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:APA Annual Meeting Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:samba-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:SAMBA Annual Meeting 2027
+LOCATION:Hyatt Regency Savannah\, Savannah\, United States
+URL:https://www.sambahq.org/
+DESCRIPTION:Annual Meeting of the Society for Ambulatory Anesthesia\n美国
+ 门诊麻醉学会年会\nhttps://www.sambahq.org/\nSource: https://www.sa
+ mbahq.org/events/samba-2027-annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jsicm-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:JSICM Annual Meeting 2027
+LOCATION:Kyoto International Conference Center / The Prince Kyoto Takaragai
+ ke\, Kyoto\, Japan
+URL:https://www.jsicm.org/meeting/annual.html
+DESCRIPTION:Annual Meeting of the Japanese Society of Intensive Care Medici
+ ne\n日本重症医学会年会\nhttps://www.jsicm.org/meeting/annual.html
+ \nSource: https://www.jsicm.org/meeting/jsicm54
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jsicm-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261020T030000Z
+DTEND:20261020T030000Z
+SUMMARY:⏰ JSICM Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:公募・一般演題 (noon JST\; closed)\nhttps://www.jsicm.or
+ g/meeting/annual.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:JSICM Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-raapm-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270516
+SUMMARY:ASRA Spring Meeting (RAAPM) 2027
+LOCATION:Marriott Marquis Houston\, Houston\, United States
+URL:https://asra.com/events-education/ra-acute-meeting
+DESCRIPTION:Annual Regional Anesthesiology and Acute Pain Medicine Meeting 
+ (ASRA Pain Medicine)\n美国区域麻醉与急性疼痛医学年会（春
+ 季）\nhttps://asra.com/events-education/ra-acute-meeting\nSource: https:
+ //asra.com/events-education/ra-acute-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-raapm-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270204T045900Z
+DTEND:20270204T045900Z
+SUMMARY:⏰ ASRA Spring Meeting (RAAPM) 2027 · Abstract deadline
+DESCRIPTION:Abstracts & medically challenging cases (11:59 pm ET)\nhttps://
+ asra.com/events-education/ra-acute-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASRA Spring Meeting (RAAPM) Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-raapm-2027-early_bird_registration-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270319T035900Z
+DTEND:20270319T035900Z
+SUMMARY:⏰ ASRA Spring Meeting (RAAPM) 2027 · Early-bird registration
+DESCRIPTION:Early-bird registration\nhttps://asra.com/events-education/ra-a
+ cute-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASRA Spring Meeting (RAAPM) Early-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ats-ic-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270520
+SUMMARY:ATS International Conference 2027
+LOCATION:New Orleans\, United States
+URL:https://site.thoracic.org/events/ats-international-conference
+DESCRIPTION:American Thoracic Society International Conference\n美国胸
+ 科学会国际会议\nhttps://site.thoracic.org/events/ats-international-
+ conference\nSource: https://site.thoracic.org/conference/program/call-for-
+ scientific-abstracts-and-case-reports
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ats-ic-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261104T220000Z
+DTEND:20261104T220000Z
+SUMMARY:⏰ ATS International Conference 2027 · Abstract deadline
+DESCRIPTION:Scientific abstracts & case reports\nhttps://site.thoracic.org/
+ events/ats-international-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ATS International Conference Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ddw-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270519
+SUMMARY:DDW 2027
+LOCATION:Washington DC\, United States
+URL:https://ddw.org/
+DESCRIPTION:Digestive Disease Week\n美国消化疾病周\nhttps://ddw.org/
+ \nSource: https://news.ddw.org/news/save-the-date-for-ddw-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ddw-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261203T020000Z
+DTEND:20261203T020000Z
+SUMMARY:⏰ DDW 2027 · Abstract deadline
+DESCRIPTION:General abstract submission\nhttps://ddw.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:DDW Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esoc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270522
+SUMMARY:ESOC 2027
+LOCATION:Austria Center Vienna\, Vienna\, Austria
+URL:https://eso-stroke.org/esoc2027
+DESCRIPTION:European Stroke Organisation Conference\n欧洲卒中组织大
+ 会\nhttps://eso-stroke.org/esoc2027\nSource: https://eso-stroke.org/esoc2
+ 027/abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esoc-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T160000Z
+DTEND:20270119T160000Z
+SUMMARY:⏰ ESOC 2027 · Abstract deadline
+DESCRIPTION:Regular abstracts (17:00 CET)\nhttps://eso-stroke.org/esoc2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESOC Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soap-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270524
+SUMMARY:SOAP Annual Meeting 2027
+LOCATION:The Westin Rancho Mirage Golf Resort & Spa (Palm Springs area)\, R
+ ancho Mirage\, United States
+URL:https://www.soap.org/
+DESCRIPTION:Annual Meeting of the Society for Obstetric Anesthesia and Peri
+ natology\n美国产科麻醉与围产医学会年会\nhttps://www.soap.org
+ /\nSource: https://www.soap.org/2027-annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isbi-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:IEEE ISBI 2027
+LOCATION:SwissTech Convention Center\, EPFL\, Lausanne\, Switzerland
+URL:https://biomedicalimaging.org/2027
+DESCRIPTION:IEEE International Symposium on Biomedical Imaging\nIEEE国际
+ 生物医学成像研讨会\nhttps://biomedicalimaging.org/2027\nSource: h
+ ttps://biomedicalimaging.org/2027/papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isbi-2027-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261103T045900Z
+DTEND:20261103T045900Z
+SUMMARY:⏰ IEEE ISBI 2027 · Paper deadline
+DESCRIPTION:4-page papers (11:59pm US Eastern\; moved from Oct 26\; closed)
+ \nhttps://biomedicalimaging.org/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IEEE ISBI Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:euroanaesthesia-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270601
+SUMMARY:Euroanaesthesia 2027
+LOCATION:Bella Center Copenhagen\, Copenhagen\, Denmark
+URL:https://euroanaesthesia.org/
+DESCRIPTION:Euroanaesthesia — Annual Congress of the European Society of 
+ Anaesthesiology and Intensive Care\n欧洲麻醉与重症医学会年会\n
+ https://euroanaesthesia.org/\nSource: https://euroanaesthesia.org/2027/abs
+ tracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:euroanaesthesia-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261210T225900Z
+DTEND:20261210T225900Z
+SUMMARY:⏰ Euroanaesthesia 2027 · Abstract deadline
+DESCRIPTION:Abstract submission (opens 1 Nov 2026\; 23:59 CET)\nhttps://eur
+ oanaesthesia.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Euroanaesthesia Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jsa-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270606
+SUMMARY:JSA Annual Meeting 2027
+LOCATION:Kobe Portopia Hotel / Kobe International Exhibition Hall / Kobe In
+ ternational Conference Center\, Kobe\, Japan
+URL:https://anesth.or.jp/users/english/meetings_activities/annual_meeting
+DESCRIPTION:Annual Meeting of the Japanese Society of Anesthesiologists\n
+ 日本麻醉科学会学术年会\nhttps://anesth.or.jp/users/english/meet
+ ings_activities/annual_meeting\nSource: https://anesth-74thmeeting.org/fil
+ es/pdf/74_poster.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jsa-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261201T030000Z
+DTEND:20261201T030000Z
+SUMMARY:⏰ JSA Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:一般演題 (window 2026-11-01 to 12-01 noon JST)\nhttps://ane
+ sth.or.jp/users/english/meetings_activities/annual_meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:JSA Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asco-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270609
+SUMMARY:ASCO Annual Meeting 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://www.asco.org/annual-meeting
+DESCRIPTION:American Society of Clinical Oncology Annual Meeting\n美国临
+ 床肿瘤学会年会\nhttps://www.asco.org/annual-meeting\nSource: https:
+ //asco.confex.com/asco/2027/cfp.cgi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asco-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270126T235900Z
+DTEND:20270126T235900Z
+SUMMARY:⏰ ASCO Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Abstract submission. The submission system says 11:59 PM UTC\, 
+ the asco.org overview 11:59 PM ET\; the earlier time is listed.\nhttps://w
+ ww.asco.org/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASCO Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eular-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270613
+SUMMARY:EULAR Congress 2027
+LOCATION:Messe Berlin\, Berlin\, Germany
+URL:https://congress.eular.org/
+DESCRIPTION:EULAR European Congress of Rheumatology\n欧洲抗风湿病联
+ 盟年会\nhttps://congress.eular.org/\nSource: https://congress.eular.org
+ /abstractgeneralinfo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eular-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270115T225900Z
+DTEND:20270115T225900Z
+SUMMARY:⏰ EULAR Congress 2027 · Abstract deadline
+DESCRIPTION:Regular abstracts (23:59 CET)\nhttps://congress.eular.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EULAR Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eular-2027-early_bird_registration-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270331T215900Z
+DTEND:20270331T215900Z
+SUMMARY:⏰ EULAR Congress 2027 · Early-bird registration
+DESCRIPTION:\nhttps://congress.eular.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EULAR Congress Early-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cas-annual-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:CAS Annual Meeting 2027
+LOCATION:RBC Convention Centre Winnipeg\, Winnipeg\, Canada
+URL:https://www.cas.ca/en/annual-meeting
+DESCRIPTION:Canadian Anesthesiologists' Society Annual Meeting\n加拿大
+ 麻醉医师协会年会\nhttps://www.cas.ca/en/annual-meeting\nSource: ht
+ tps://www.cas.ca/en/Annual-Meeting/CAS-Annual-Meeting/Venues
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:easl-congress-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270620
+SUMMARY:EASL Congress 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://www.easlcongress.eu/
+DESCRIPTION:EASL Congress (European Association for the Study of the Liver)
+ \n欧洲肝病学会年会\nhttps://www.easlcongress.eu/\nSource: https://
+ www.easlcongress.eu/abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ada-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270622
+SUMMARY:ADA Scientific Sessions 2027
+LOCATION:Washington DC\, United States
+URL:https://professional.diabetes.org/scientific-sessions
+DESCRIPTION:American Diabetes Association Scientific Sessions\n美国糖尿
+ 病协会科学年会\nhttps://professional.diabetes.org/scientific-sessio
+ ns\nSource: https://professional.diabetes.org/sites/dpro/files/2026-09/202
+ 7-Abstract-Submission-Guidelines.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ada-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T220000Z
+DTEND:20270105T220000Z
+SUMMARY:⏰ ADA Scientific Sessions 2027 · Abstract deadline
+DESCRIPTION:Abstract submission\nhttps://professional.diabetes.org/scientif
+ ic-sessions
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ADA Scientific Sessions Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chil-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270701
+SUMMARY:CHIL 2027
+LOCATION:Chicago\, United States
+URL:https://chil.ahli.cc/
+DESCRIPTION:AHLI Conference on Health\, Inference\, and Learning\n健康推
+ 断与学习会议\nhttps://chil.ahli.cc/\nSource: https://chil.ahli.cc/su
+ bmit/call-for-papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:midl-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:MIDL 2027
+LOCATION:Faculdade de Engenharia da Universidade do Porto (FEUP)\, Porto\, 
+ Portugal
+URL:https://2027.midl.io/
+DESCRIPTION:Medical Imaging with Deep Learning\n医学影像深度学习会
+ 议\nhttps://2027.midl.io/\nSource: https://2027.midl.io/important-dates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:midl-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261201T115900Z
+DTEND:20261201T115900Z
+SUMMARY:⏰ MIDL 2027 · Abstract deadline
+DESCRIPTION:Abstract registration (mandatory)\nhttps://2027.midl.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MIDL Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:midl-2027-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261212T115900Z
+DTEND:20261212T115900Z
+SUMMARY:⏰ MIDL 2027 · Paper deadline
+DESCRIPTION:Full papers (extended from Dec 4)\nhttps://2027.midl.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MIDL Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270831
+SUMMARY:ESC Congress 2027
+LOCATION:Milan\, Italy
+URL:https://www.escardio.org/events/congresses/esc-congress/
+DESCRIPTION:European Society of Cardiology Congress\n欧洲心脏病学会
+ 年会\nhttps://www.escardio.org/events/congresses/esc-congress/\nSource: 
+ https://www.escardio.org/events/congresses/esc-congress/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esc-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270301T110000Z
+DTEND:20270301T110000Z
+SUMMARY:⏰ ESC Congress 2027 · Abstract deadline
+DESCRIPTION:Abstract submission. ESC gives only the date for 2027\; in 2026
+  submission closed at 12:00 noon CET\, so that time is listed until ESC pu
+ blishes the 2027 one.\nhttps://www.escardio.org/events/congresses/esc-cong
+ ress/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESC Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:medinfo-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270903
+SUMMARY:MEDINFO 2027
+LOCATION:Dubai\, United Arab Emirates
+URL:https://www.medinfo-2027.org/
+DESCRIPTION:World Congress on Medical and Health Informatics (IMIA)\n世界
+ 医学与健康信息学大会\nhttps://www.medinfo-2027.org/\nSource: htt
+ ps://submissions.medinfo-2027.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medinfo-2027-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270131T195900Z
+DTEND:20270131T195900Z
+SUMMARY:⏰ MEDINFO 2027 · Paper deadline
+DESCRIPTION:Full papers\, posters\, workshops\, panels (14:59 GMT-5)\nhttps
+ ://www.medinfo-2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MEDINFO Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esra-congress-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270905
+SUMMARY:ESRA Congress 2027
+LOCATION:Bologna Congress Center\, Bologna\, Italy
+URL:https://esraeurope.org/
+DESCRIPTION:Annual Congress of the European Society of Regional Anaesthesia
+  & Pain Therapy\n欧洲区域麻醉与疼痛治疗学会年会\nhttps://es
+ raeurope.org/\nSource: https://esraeurope.org/newsletter/article-posts/lis
+ bon-2026-a-congress-in-full-flight/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:snacc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270912
+SUMMARY:SNACC Annual Meeting 2027
+LOCATION:Paradise Point Resort & Spa\, San Diego\, United States
+URL:https://snacc.org/meetings/annual-meeting
+DESCRIPTION:Annual Meeting of the Society for Neuroscience in Anesthesiolog
+ y and Critical Care\n美国神经麻醉与重症学会年会\nhttps://snac
+ c.org/meetings/annual-meeting\nSource: https://snacc.org/meetings/future-m
+ eetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ers-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270915
+SUMMARY:ERS Congress 2027
+LOCATION:Allianz MiCo\, Milan\, Italy
+URL:https://www.ersnet.org/congress-and-events/congress/
+DESCRIPTION:European Respiratory Society International Congress\n欧洲呼
+ 吸学会年会\nhttps://www.ersnet.org/congress-and-events/congress/\nSou
+ rce: https://www.ersnet.org/congress-and-events/congress/abstract-and-clin
+ ical-case-submission/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ers-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270204T225900Z
+DTEND:20270204T225900Z
+SUMMARY:⏰ ERS Congress 2027 · Abstract deadline
+DESCRIPTION:Abstract and clinical case submission\nhttps://www.ersnet.org/c
+ ongress-and-events/congress/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ERS Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esmo-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270922
+SUMMARY:ESMO Congress 2027
+LOCATION:Barcelona\, Spain
+URL:https://www.esmo.org/meeting-calendar/esmo-congress-2027
+DESCRIPTION:European Society for Medical Oncology Congress\n欧洲肿瘤内
+ 科学会年会\nhttps://www.esmo.org/meeting-calendar/esmo-congress-2027\
+ nSource: https://www.firabarcelona.com/sector-sal%C3%B3/salut-i-benestar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:easd-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270925
+SUMMARY:EASD Annual Meeting 2027
+LOCATION:Budapest\, Hungary
+URL:https://www.easd.org/annual-meeting/easd-2027/
+DESCRIPTION:Annual Meeting of the European Association for the Study of Dia
+ betes\n欧洲糖尿病研究协会年会\nhttps://www.easd.org/annual-meet
+ ing/easd-2027/\nSource: https://www.easd.org/annual-meeting/easd-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aoa-gasfest-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270925
+SUMMARY:GasFest (Association of Anaesthetists) 2027
+LOCATION:ICC Birmingham\, Birmingham\, United Kingdom
+URL:https://anaesthetists.org/CPD-and-events/Conferences
+DESCRIPTION:GasFest — Festival of Learning (Association of Anaesthetists\
+ ; replaces the Annual Congress from 2027)\n英国麻醉医师协会 GasFes
+ t 学术节\nhttps://anaesthetists.org/CPD-and-events/Conferences\nSource:
+  https://anaesthetists.org/CPD-and-events/Educational-events/Abstracts/Abs
+ tract-submission-timetable
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aoa-gasfest-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270512T225900Z
+DTEND:20270512T225900Z
+SUMMARY:⏰ GasFest (Association of Anaesthetists) 2027 · Abstract deadlin
+ e
+DESCRIPTION:Abstract submission (23:59\; opens 14 Jan 2027)\nhttps://anaest
+ hetists.org/CPD-and-events/Conferences
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:GasFest (Association of Anaesthetists) Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esicm-lives-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270930
+SUMMARY:ESICM LIVES 2027
+LOCATION:BCC Bella Center Copenhagen\, Copenhagen\, Denmark
+URL:https://www.esicm.org/congresses-events/
+DESCRIPTION:Annual Congress of the European Society of Intensive Care Medic
+ ine\n欧洲重症医学会年会\nhttps://www.esicm.org/congresses-events/
+ \nSource: https://www.esicm.org/events/40th-annual-congress-copenhagen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271002
+SUMMARY:MICCAI 2027
+LOCATION:New Zealand International Convention Centre\, Auckland\, New Zeala
+ nd
+URL:https://miccai.org/upcoming-conferences
+DESCRIPTION:International Conference on Medical Image Computing and Compute
+ r Assisted Intervention\n医学图像计算与计算机辅助介入国际
+ 会议\nhttps://miccai.org/upcoming-conferences\nSource: https://conferenc
+ es.miccai.org/2027/en/IMPORTANT-DATES.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270212T075900Z
+DTEND:20270212T075900Z
+SUMMARY:⏰ MICCAI 2027 · Abstract deadline
+DESCRIPTION:Abstract registration / intention to submit (23:59 PST)\nhttps:
+ //miccai.org/upcoming-conferences
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MICCAI Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2027-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270226T075900Z
+DTEND:20270226T075900Z
+SUMMARY:⏰ MICCAI 2027 · Paper deadline
+DESCRIPTION:Main paper incl. supplementary (23:59 PST)\nhttps://miccai.org/
+ upcoming-conferences
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MICCAI Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:idweek-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271010
+SUMMARY:IDWeek 2027
+LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, United 
+ States
+URL:https://www.idweek.org/
+DESCRIPTION:IDWeek (IDSA\, SHEA\, HIVMA\, PIDS\, SIDP joint meeting)\n美
+ 国感染病周\nhttps://www.idweek.org/\nSource: https://www.abstractscor
+ ecard.com/cfp/submit/login.asp?EventKey=LRYXMDGG
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asa-anesthesiology-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271020
+SUMMARY:ANESTHESIOLOGY (ASA) 2027
+LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, United 
+ States
+URL:https://www.asahq.org/annualmeeting
+DESCRIPTION:ANESTHESIOLOGY Annual Meeting of the American Society of Anesth
+ esiologists\n美国麻醉医师协会年会\nhttps://www.asahq.org/annualm
+ eeting\nSource: https://www.asahq.org/annualmeeting/education/submissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spa-annual-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:SPA Annual Meeting 2027
+LOCATION:Boston\, United States
+URL:https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/
+DESCRIPTION:Society for Pediatric Anesthesia Annual Meeting (held before AS
+ A)\n美国小儿麻醉学会年会（秋季）\nhttps://pedsanesthesia.org
+ /education-and-meetings/upcoming-meetings/\nSource: https://pedsanesthesia
+ .org/education-and-meetings/upcoming-meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acs-cc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271020
+SUMMARY:ACS Clinical Congress 2027
+LOCATION:San Diego\, United States
+URL:https://www.facs.org/for-medical-professionals/conferences-and-meetings
+ /clinical-congress-2027/
+DESCRIPTION:Clinical Congress of the American College of Surgeons\n美国
+ 外科医师学会临床大会\nhttps://www.facs.org/for-medical-professio
+ nals/conferences-and-meetings/clinical-congress-2027/\nSource: https://www
+ .facs.org/for-medical-professionals/conferences-and-meetings/clinical-cong
+ ress-2026/cc2026-news/mark-your-calendar-with-clinical-congress-2027-dates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ueg-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271020
+SUMMARY:UEG Week 2027
+LOCATION:Bella Center\, Copenhagen\, Denmark
+URL:https://ueg.eu/week
+DESCRIPTION:United European Gastroenterology Week\n欧洲消化疾病周\nh
+ ttps://ueg.eu/week\nSource: https://ueg.eu/week
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chest-annual-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271028
+SUMMARY:CHEST Annual Meeting 2027
+LOCATION:Vancouver\, Canada
+URL:https://www.chestnet.org/learning-and-events/events/chest-annual-meetin
+ g
+DESCRIPTION:CHEST Annual Meeting of the American College of Chest Physician
+ s\n美国胸科医师学会年会\nhttps://www.chestnet.org/learning-and-e
+ vents/events/chest-annual-meeting\nSource: https://www.chestnet.org/learni
+ ng-and-events/events/chest-annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-kidney-week-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271101
+SUMMARY:ASN Kidney Week 2027
+LOCATION:San Diego Convention Center\, San Diego\, United States
+URL:https://www.asn-online.org/education/kidneyweek/
+DESCRIPTION:American Society of Nephrology Kidney Week (Annual Meeting)\n
+ 美国肾脏病学会肾脏周年会\nhttps://www.asn-online.org/education
+ /kidneyweek/\nSource: https://www.asn-online.org/education/kidneyweek/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aha-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271109
+SUMMARY:AHA Scientific Sessions 2027
+LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, United 
+ States
+URL:https://professional.heart.org/en/meetings/scientific-sessions
+DESCRIPTION:American Heart Association Scientific Sessions\n美国心脏协
+ 会科学年会\nhttps://professional.heart.org/en/meetings/scientific-ses
+ sions\nSource: https://exhibitatsessions.org/scientific-sessions/future-me
+ etings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amia-annual-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271111
+SUMMARY:AMIA Annual Symposium 2027
+LOCATION:Hilton San Diego Bayfront\, San Diego\, United States
+URL:https://amia.org/education-events/annual-symposium
+DESCRIPTION:AMIA Annual Symposium\n美国医学信息学会年会\nhttps://
+ amia.org/education-events/annual-symposium\nSource: https://amia.org/educa
+ tion-events/upcoming-events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rsna-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271119
+SUMMARY:RSNA Annual Meeting 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://www.rsna.org/annual-meeting
+DESCRIPTION:Scientific Assembly and Annual Meeting of the Radiological Soci
+ ety of North America\n北美放射学会年会\nhttps://www.rsna.org/annua
+ l-meeting\nSource: https://www.rsna.org/annual-meeting/abstract-submission
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rsna-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270505T170000Z
+DTEND:20270505T170000Z
+SUMMARY:⏰ RSNA Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Abstracts (open Feb 17 – May 5\, 2027\, 12 p.m. CT)\nhttps://
+ www.rsna.org/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:RSNA Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-pain-meeting-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271121
+SUMMARY:ASRA Pain Medicine Meeting (Fall) 2027
+LOCATION:Atlanta Marriott Marquis\, Atlanta\, United States
+URL:https://asra.com/events-education/pain-medicine-meeting
+DESCRIPTION:Annual Pain Medicine Meeting of ASRA Pain Medicine\n美国区
+ 域麻醉与疼痛医学会疼痛医学年会（秋季）\nhttps://asra.co
+ m/events-education/pain-medicine-meeting\nSource: https://asra.com/events-
+ education/event-item/2027/11/18/events/26th-annual-pain-medicine-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ash-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271208
+SUMMARY:ASH Annual Meeting 2027
+LOCATION:San Diego\, United States
+URL:https://www.hematology.org/meetings/annual-meeting
+DESCRIPTION:American Society of Hematology Annual Meeting and Exposition\n
+ 美国血液学会年会\nhttps://www.hematology.org/meetings/annual-meeti
+ ng\nSource: https://edge.sitecorecloud.io/americansocea2e-hematology76c5-p
+ rod2c48-3de5/media/Project/ash/hematology/Annual-Meeting-Docs/ASH-2026-Ann
+ ual-Meeting-Program-at-a-Glance.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pga-nyssa-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271214
+SUMMARY:PGA (PostGraduate Assembly in Anesthesiology) 2027
+LOCATION:New York\, United States
+URL:https://www.pga.nyc/
+DESCRIPTION:PostGraduate Assembly in Anesthesiology of the New York State S
+ ociety of Anesthesiologists\n纽约州麻醉医师协会研究生大会\nh
+ ttps://www.pga.nyc/\nSource: https://anesfacdev.massgeneralbrigham.org/nat
+ ional-meetings-and-presentations/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aoa-wsm-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280115
+SUMMARY:WSM (Association of Anaesthetists Winter Scientific Meeting) 2028
+LOCATION:The ICC\, Olympia London\, London\, United Kingdom
+URL:https://anaesthetists.org/Home/Education-events/Winter-Scientific-Meeti
+ ng
+DESCRIPTION:Winter Scientific Meeting of the Association of Anaesthetists\n
+ 英国麻醉医师协会冬季学术会议\nhttps://anaesthetists.org/Home
+ /Education-events/Winter-Scientific-Meeting\nSource: https://anaesthetists
+ .org/CPD-and-events/Conferences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aapm-painconnect-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280313
+SUMMARY:AAPM PainConnect 2028
+LOCATION:Hyatt Regency New Orleans\, New Orleans\, United States
+URL:https://painconnect.org/
+DESCRIPTION:PainConnect — Annual Meeting of the American Academy of Pain 
+ Medicine\n美国疼痛医学会年会\nhttps://painconnect.org/\nSource: h
+ ttps://painconnect.org/about-painconnect
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aaos-annual-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280315
+DTEND;VALUE=DATE:20280319
+SUMMARY:AAOS Annual Meeting 2028
+LOCATION:San Diego Convention Center\, San Diego\, United States
+URL:https://www.aaos.org/annual
+DESCRIPTION:Annual Meeting of the American Academy of Orthopaedic Surgeons\
+ n美国骨科医师学会年会\nhttps://www.aaos.org/annual\nSource: http
+ s://www.aaos.org/annual/attend/future-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spa-aap-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280316
+DTEND;VALUE=DATE:20280321
+SUMMARY:SPA-AAP Pediatric Anesthesiology 2028
+LOCATION:Gaylord National Resort & Convention Center\, Oxon Hill\, United S
+ tates
+URL:https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/
+DESCRIPTION:SPA-AAP Pediatric Anesthesiology Meeting (Society for Pediatric
+  Anesthesia & American Academy of Pediatrics)\n美国小儿麻醉学会冬
+ 季会议\nhttps://pedsanesthesia.org/education-and-meetings/upcoming-meet
+ ings/\nSource: https://pedsanesthesia.org/education-and-meetings/upcoming-
+ meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isbi-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280405
+DTEND;VALUE=DATE:20280409
+SUMMARY:IEEE ISBI 2028
+LOCATION:Rome\, Italy
+URL:https://biomedicalimaging.org/2027
+DESCRIPTION:IEEE International Symposium on Biomedical Imaging\nIEEE国际
+ 生物医学成像研讨会\nhttps://biomedicalimaging.org/2027\nSource: h
+ ttps://signalprocessingsociety.org/event-names/isbi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acp-imm-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280406
+DTEND;VALUE=DATE:20280409
+SUMMARY:ACP Internal Medicine Meeting 2028
+LOCATION:Walter E. Washington Convention Center\, Washington\, United State
+ s
+URL:https://annualmeeting.acponline.org/
+DESCRIPTION:American College of Physicians Internal Medicine Meeting\n美
+ 国医师协会内科年会\nhttps://annualmeeting.acponline.org/\nSource:
+  https://annualmeeting.acponline.org/about/future-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sccm-congress-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280409
+DTEND;VALUE=DATE:20280412
+SUMMARY:SCCM Critical Care Congress 2028
+LOCATION:Baltimore\, United States
+URL:https://sccm.org/annual-congress
+DESCRIPTION:Critical Care Congress of the Society of Critical Care Medicine
+ \n美国重症医学会年会\nhttps://sccm.org/annual-congress\nSource: h
+ ttps://sccm.org/annual-congress/future-congress-dates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jss-geka-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280416
+SUMMARY:日本外科学会定期学術集会 (JSS) 2028
+LOCATION:Kyoto International Conference Center\, Kyoto\, Japan
+URL:https://www.jssoc.or.jp/modules/meeting/index.php?content_id=3
+DESCRIPTION:Annual Congress of the Japan Surgical Society\n日本外科学
+ 会年会\nhttps://www.jssoc.or.jp/modules/meeting/index.php?content_id=3\
+ nSource: https://www.jssoc.or.jp/modules/meeting/index.php?content_id=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jsim-naika-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280417
+SUMMARY:日本内科学会講演会 (JSIM) 2028
+LOCATION:Tokyo International Forum\, Tokyo\, Japan
+URL:https://www.naika.or.jp/info/next_lecture
+DESCRIPTION:Annual Meeting of the Japanese Society of Internal Medicine\n
+ 日本内科学会年会\nhttps://www.naika.or.jp/info/next_lecture\nSourc
+ e: https://www.naika.or.jp/info/next_lecture
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iars-socca-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280421
+DTEND;VALUE=DATE:20280424
+SUMMARY:IARS & SOCCA Annual Meeting 2028
+LOCATION:Anaheim Marriott\, Anaheim\, United States
+URL:https://meetings.iars.org/
+DESCRIPTION:Annual Meeting presented by the International Anesthesia Resear
+ ch Society and the Society of Critical Care Anesthesiologists\n国际麻
+ 醉研究学会年会\nhttps://meetings.iars.org/\nSource: https://meeting
+ s.iars.org/past-future-meetings/future
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aan-annual-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280422
+DTEND;VALUE=DATE:20280427
+SUMMARY:AAN Annual Meeting 2028
+LOCATION:Los Angeles\, United States
+URL:https://www.aan.com/events/annual-meeting
+DESCRIPTION:Annual Meeting of the American Academy of Neurology\n美国神
+ 经病学学会年会\nhttps://www.aan.com/events/annual-meeting\nSource: 
+ https://www.aan.com/events/upcoming-events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:anzca-asm-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280428
+DTEND;VALUE=DATE:20280503
+SUMMARY:ANZCA ASM 2028
+LOCATION:Singapore\, Singapore
+URL:https://asm.anzca.edu.au/
+DESCRIPTION:Annual Scientific Meeting of the Australian and New Zealand Col
+ lege of Anaesthetists and Faculty of Pain Medicine\n澳新麻醉医师学
+ 院年度学术会议\nhttps://asm.anzca.edu.au/\nSource: https://asm.anzc
+ a.edu.au/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wca-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280507
+DTEND;VALUE=DATE:20280511
+SUMMARY:WCA (World Congress of Anaesthesiologists) 2028
+LOCATION:Vancouver\, Canada
+URL:https://wfsahq.org/our-work/world-congress
+DESCRIPTION:World Congress of Anaesthesiologists\n世界麻醉医师大会\
+ nhttps://wfsahq.org/our-work/world-congress\nSource: https://wfsahq.org/ou
+ r-work/world-congress
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-raapm-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280518
+DTEND;VALUE=DATE:20280519
+SUMMARY:ASRA Spring Meeting (RAAPM) 2028
+LOCATION:Tampa\, United States
+URL:https://asra.com/events-education/ra-acute-meeting
+DESCRIPTION:Annual Regional Anesthesiology and Acute Pain Medicine Meeting 
+ (ASRA Pain Medicine)\n美国区域麻醉与急性疼痛医学年会（春
+ 季）\nhttps://asra.com/events-education/ra-acute-meeting\nSource: https:
+ //asra.com/events-education/annual-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jsicm-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280518
+DTEND;VALUE=DATE:20280521
+SUMMARY:JSICM Annual Meeting 2028
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://www.jsicm.org/meeting/annual.html
+DESCRIPTION:Annual Meeting of the Japanese Society of Intensive Care Medici
+ ne\n日本重症医学会年会\nhttps://www.jsicm.org/meeting/annual.html
+ \nSource: https://www.jsicm.org/meeting/annual.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sca-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280518
+DTEND;VALUE=DATE:20280522
+SUMMARY:SCA Annual Meeting & Workshops 2028
+LOCATION:Fontainebleau Miami Beach\, Miami Beach\, United States
+URL:https://scahq.org/meetings-and-events
+DESCRIPTION:Annual Meeting and Workshops of the Society of Cardiovascular A
+ nesthesiologists\n美国心血管麻醉医师协会年会\nhttps://scahq.o
+ rg/meetings-and-events\nSource: https://scahq.org/upcoming-events/category
+ /annual/list
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ats-ic-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280519
+DTEND;VALUE=DATE:20280525
+SUMMARY:ATS International Conference 2028
+LOCATION:San Francisco\, United States
+URL:https://site.thoracic.org/events/ats-international-conference
+DESCRIPTION:American Thoracic Society International Conference\n美国胸
+ 科学会国际会议\nhttps://site.thoracic.org/events/ats-international-
+ conference\nSource: https://site.thoracic.org/conference/attendees/future-
+ conferences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:euroanaesthesia-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280520
+DTEND;VALUE=DATE:20280523
+SUMMARY:Euroanaesthesia 2028
+URL:https://euroanaesthesia.org/
+DESCRIPTION:Euroanaesthesia — Annual Congress of the European Society of 
+ Anaesthesiology and Intensive Care\n欧洲麻醉与重症医学会年会\n
+ https://euroanaesthesia.org/\nSource: https://esaic.org/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jsa-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280608
+DTEND;VALUE=DATE:20280611
+SUMMARY:JSA Annual Meeting 2028
+LOCATION:Kobe Portopia Hotel / Kobe International Exhibition Hall / Kobe In
+ ternational Conference Center\, Kobe\, Japan
+URL:https://anesth.or.jp/users/english/meetings_activities/annual_meeting
+DESCRIPTION:Annual Meeting of the Japanese Society of Anesthesiologists\n
+ 日本麻醉科学会学术年会\nhttps://anesth.or.jp/users/english/meet
+ ings_activities/annual_meeting\nSource: https://anesth.or.jp/users/person/
+ academic_information/annual
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ada-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280609
+DTEND;VALUE=DATE:20280613
+SUMMARY:ADA Scientific Sessions 2028
+LOCATION:George R. Brown Convention Center\, Houston\, United States
+URL:https://professional.diabetes.org/scientific-sessions
+DESCRIPTION:American Diabetes Association Scientific Sessions\n美国糖尿
+ 病协会科学年会\nhttps://professional.diabetes.org/scientific-sessio
+ ns\nSource: https://professional.diabetes.org/scientific-sessions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esc-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280825
+DTEND;VALUE=DATE:20280829
+SUMMARY:ESC Congress 2028
+LOCATION:Paris\, France
+URL:https://www.escardio.org/events/congresses/esc-congress/future-destinat
+ ions/
+DESCRIPTION:European Society of Cardiology Congress\n欧洲心脏病学会
+ 年会\nhttps://www.escardio.org/events/congresses/esc-congress/future-des
+ tinations/\nSource: https://www.escardio.org/events/congresses/esc-congres
+ s/future-destinations/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aoa-gasfest-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280913
+DTEND;VALUE=DATE:20280916
+SUMMARY:GasFest (Association of Anaesthetists) 2028
+LOCATION:EICC\, Edinburgh\, United Kingdom
+URL:https://anaesthetists.org/CPD-and-events/Conferences
+DESCRIPTION:GasFest — Festival of Learning (Association of Anaesthetists\
+ ; replaces the Annual Congress from 2027)\n英国麻醉医师协会 GasFes
+ t 学术节\nhttps://anaesthetists.org/CPD-and-events/Conferences\nSource:
+  https://anaesthetists.org/CPD-and-events/Conferences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iasp-wcp-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281004
+DTEND;VALUE=DATE:20281008
+SUMMARY:IASP World Congress on Pain 2028
+LOCATION:Palexpo\, Geneva\, Switzerland
+URL:https://www.iasp-pain.org/world-congress-on-pain
+DESCRIPTION:World Congress on Pain of the International Association for the
+  Study of Pain\n国际疼痛研究协会世界疼痛大会\nhttps://www.ia
+ sp-pain.org/world-congress-on-pain\nSource: https://www.geneve.com/fileadm
+ in/user_upload/B2C/Pages/What_s_on/CVB_link-in-bio/Flyer_IASP28_web.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chest-annual-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281008
+DTEND;VALUE=DATE:20281012
+SUMMARY:CHEST Annual Meeting 2028
+LOCATION:Denver\, United States
+URL:https://www.chestnet.org/learning-and-events/events/chest-annual-meetin
+ g
+DESCRIPTION:CHEST Annual Meeting of the American College of Chest Physician
+ s\n美国胸科医师学会年会\nhttps://www.chestnet.org/learning-and-e
+ vents/events/chest-annual-meeting\nSource: https://www.chestnet.org/learni
+ ng-and-events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281016
+DTEND;VALUE=DATE:20281021
+SUMMARY:MICCAI 2028
+LOCATION:São Paulo\, Brazil
+URL:https://miccai.org/upcoming-conferences
+DESCRIPTION:International Conference on Medical Image Computing and Compute
+ r Assisted Intervention\n医学图像计算与计算机辅助介入国际
+ 会议\nhttps://miccai.org/upcoming-conferences\nSource: https://miccai.or
+ g/upcoming-conferences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asa-anesthesiology-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281020
+DTEND;VALUE=DATE:20281025
+SUMMARY:ANESTHESIOLOGY (ASA) 2028
+LOCATION:Chicago\, United States
+URL:https://www.asahq.org/annualmeeting
+DESCRIPTION:ANESTHESIOLOGY Annual Meeting of the American Society of Anesth
+ esiologists\n美国麻醉医师协会年会\nhttps://www.asahq.org/annualm
+ eeting\nSource: https://www.asahq.org/annualmeeting/attend/futuredates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spa-annual-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281020
+DTEND;VALUE=DATE:20281021
+SUMMARY:SPA Annual Meeting 2028
+LOCATION:Chicago\, United States
+URL:https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/
+DESCRIPTION:Society for Pediatric Anesthesia Annual Meeting (held before AS
+ A)\n美国小儿麻醉学会年会（秋季）\nhttps://pedsanesthesia.org
+ /education-and-meetings/upcoming-meetings/\nSource: https://pedsanesthesia
+ .org/education-and-meetings/upcoming-meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acs-cc-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281021
+DTEND;VALUE=DATE:20281025
+SUMMARY:ACS Clinical Congress 2028
+LOCATION:Boston\, United States
+URL:https://www.facs.org/for-medical-professionals/conferences-and-meetings
+ /clinical-congress-2027/
+DESCRIPTION:Clinical Congress of the American College of Surgeons\n美国
+ 外科医师学会临床大会\nhttps://www.facs.org/for-medical-professio
+ nals/conferences-and-meetings/clinical-congress-2027/\nSource: https://www
+ .facs.org/for-medical-professionals/conferences-and-meetings/future-clinic
+ al-congress/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aha-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281110
+DTEND;VALUE=DATE:20281114
+SUMMARY:AHA Scientific Sessions 2028
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, United States
+URL:https://professional.heart.org/en/meetings/scientific-sessions
+DESCRIPTION:American Heart Association Scientific Sessions\n美国心脏协
+ 会科学年会\nhttps://professional.heart.org/en/meetings/scientific-ses
+ sions\nSource: https://exhibitatsessions.org/scientific-sessions/future-me
+ etings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-pain-meeting-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281116
+DTEND;VALUE=DATE:20281117
+SUMMARY:ASRA Pain Medicine Meeting (Fall) 2028
+LOCATION:New Orleans\, United States
+URL:https://asra.com/events-education/pain-medicine-meeting
+DESCRIPTION:Annual Pain Medicine Meeting of ASRA Pain Medicine\n美国区
+ 域麻醉与疼痛医学会疼痛医学年会（秋季）\nhttps://asra.co
+ m/events-education/pain-medicine-meeting\nSource: https://asra.com/events-
+ education/annual-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rsna-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281126
+DTEND;VALUE=DATE:20281201
+SUMMARY:RSNA Annual Meeting 2028
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://www.rsna.org/annual-meeting
+DESCRIPTION:Scientific Assembly and Annual Meeting of the Radiological Soci
+ ety of North America\n北美放射学会年会\nhttps://www.rsna.org/annua
+ l-meeting\nSource: https://www.rsna.org/annual-meeting/future-and-past-mee
+ tings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wcicc-2029@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290831
+DTEND;VALUE=DATE:20290904
+SUMMARY:WCICC (World Congress of Intensive & Critical Care) 2029
+LOCATION:Kyoto International Conference Center\, Kyoto\, Japan
+URL:https://www.wficc.com/
+DESCRIPTION:World Congress of Intensive and Critical Care\n世界重症医
+ 学大会\nhttps://www.wficc.com/\nSource: https://www.jsicm.org/news/news
+ 251104.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

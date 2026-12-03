@@ -1,0 +1,319 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OiOi Academy//OiOi ConfMap//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OiOi ConfMap · China & East Asia National Medical Congresses
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:jcs-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260323
+SUMMARY:JCS Annual Scientific Meeting 2026
+LOCATION:Fukuoka International Congress Center / Fukuoka Sunpalace / Marine
+  Messe Fukuoka\, Fukuoka\, Japan
+URL:https://www.j-circ.or.jp/annual
+DESCRIPTION:Annual Scientific Meeting of the Japanese Circulation Society\n
+ 日本循环器学会学术年会\nhttps://www.j-circ.or.jp/annual\nSource
+ : https://www.j-circ.or.jp/annual
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cmacra-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260531
+SUMMARY:中华医学会风湿病学学术会议 (CMA Rheumatology) 2026
+LOCATION:Hangzhou\, China
+URL:https://cmacra2026.sciconf.cn/
+DESCRIPTION:National Congress of the Chinese Rheumatology Association\, CMA
+ \n中华医学会风湿病学学术会议 (CMA Rheumatology)\nhttps://cmac
+ ra2026.sciconf.cn/\nSource: https://cmacra2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csem-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260629
+SUMMARY:中华医学会急诊医学学术年会 (CMA Emergency Medicine) 20
+ 26
+LOCATION:Chongqing\, China
+URL:https://csem2026.sciconf.cn/
+DESCRIPTION:Annual Congress of the Chinese Society of Emergency Medicine\, 
+ CMA\n中华医学会急诊医学学术年会 (CMA Emergency Medicine)\nhtt
+ ps://csem2026.sciconf.cn/\nSource: https://csem2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cse-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260823
+SUMMARY:中华医学会内分泌学学术会议 (CMA Endocrinology) 2026
+LOCATION:长沙国际会议中心\, Changsha\, China
+URL:https://cse2026.sciconf.cn/
+DESCRIPTION:National Congress of the Chinese Society of Endocrinology\, CMA
+ \n中华医学会内分泌学学术会议 (CMA Endocrinology)\nhttps://cse
+ 2026.sciconf.cn/\nSource: https://cse2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ccos-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260913
+SUMMARY:中华医学会眼科学术大会 (CMA Ophthalmology) 2026
+LOCATION:Tianjin\, China
+URL:https://ccos2026.sciconf.cn/
+DESCRIPTION:Chinese Congress of Ophthalmological Society\, CMA\n中华医
+ 学会眼科学术大会 (CMA Ophthalmology)\nhttps://ccos2026.sciconf.cn/
+ \nSource: https://ccos2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:css-cma-surgery-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260914
+SUMMARY:中华医学会外科学分会学术年会 (CMA Surgery) 2026
+LOCATION:北京首都国际会议中心\, Beijing\, China
+URL:https://cmacss2026.tiemeeting.com/CN/Contents/47845.html
+DESCRIPTION:Annual Meeting of the Chinese Society of Surgery\, CMA\n中华
+ 医学会外科学分会学术年会 (CMA Surgery)\nhttps://cmacss2026.tie
+ meeting.com/CN/Contents/47845.html\nSource: https://cmacss2026.tiemeeting.
+ com/CN/Contents/47845.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cmancn-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260914
+SUMMARY:中华医学会神经病学学术会议 (CMA Neurology) 2026
+LOCATION:Xi'an\, China
+URL:https://cmancn2026.sciconf.cn/
+DESCRIPTION:National Congress of the Chinese Society of Neurology\, CMA\n
+ 中华医学会神经病学学术会议 (CMA Neurology)\nhttps://cmancn202
+ 6.sciconf.cn/\nSource: https://cmancn2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cns-cma-neurosurgery-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260914
+SUMMARY:中华医学会神经外科学分会学术会议 (CMA Neurosurgery)
+  2026
+LOCATION:Dalian\, China
+URL:https://cns2026.sciconf.cn/
+DESCRIPTION:Annual Meeting of the Chinese Neurosurgical Society\, CMA\n中
+ 华医学会神经外科学分会学术会议 (CMA Neurosurgery)\nhttps://
+ cns2026.sciconf.cn/\nSource: https://cns2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cts-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260921
+SUMMARY:中华医学会呼吸病学年会 (CTS) 2026
+LOCATION:Guangzhou\, China
+URL:https://cts2026.sciconf.cn/
+DESCRIPTION:Annual Congress of the Chinese Thoracic Society\, CMA\n中华
+ 医学会呼吸病学年会 (CTS)\nhttps://cts2026.sciconf.cn/\nSource: ht
+ tps://cts2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csgd-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260920
+SUMMARY:中华医学会消化系病学术会议 (CMA Gastroenterology) 2026
+LOCATION:Beijing\, China
+URL:https://csgd2026.sciconf.cn/
+DESCRIPTION:National Congress of the Chinese Society of Gastroenterology\, 
+ CMA\n中华医学会消化系病学术会议 (CMA Gastroenterology)\nhttps
+ ://csgd2026.sciconf.cn/\nSource: https://csgd2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csp-cma-pediatrics-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261019
+SUMMARY:中华医学会儿科学术大会 (CMA Pediatrics) 2026
+LOCATION:Changsha\, China
+URL:https://www.cma.org.cn/art/2026/1/8/art_31_60405.html
+DESCRIPTION:National Pediatric Congress of the Chinese Pediatric Society\, 
+ CMA\n中华医学会儿科学术大会 (CMA Pediatrics)\nhttps://www.cma.o
+ rg.cn/art/2026/1/8/art_31_60405.html\nSource: https://www.cma.org.cn/art/2
+ 026/1/8/art_31_60405.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cmacsh-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261102
+SUMMARY:中华医学会血液学学术会议 (CMA Hematology) 2026
+LOCATION:Chongqing\, China
+URL:https://cmacsh2026.sciconf.cn/
+DESCRIPTION:National Congress of the Chinese Society of Hematology\, CMA\n
+ 中华医学会血液学学术会议 (CMA Hematology)\nhttps://cmacsh2026.
+ sciconf.cn/\nSource: https://cmacsh2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csog-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261109
+SUMMARY:中华医学会妇产科学学术会议 (CMA Obstetrics & Gynecolog
+ y) 2026
+LOCATION:Wuhan\, China
+URL:https://csog2026.sciconf.cn/
+DESCRIPTION:National Congress of the Chinese Society of Obstetrics and Gyne
+ cology\, CMA\n中华医学会妇产科学学术会议 (CMA Obstetrics & Gy
+ necology)\nhttps://csog2026.sciconf.cn/\nSource: https://csog2026.sciconf.
+ cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coa-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261116
+SUMMARY:中华医学会骨科学术会议暨COA学术大会 2026
+LOCATION:中国进出口商品交易会展馆D馆 (Canton Fair Complex Hall
+  D)\, Guangzhou\, China
+URL:https://coa2026.sciconf.cn/cn/web/index/37163_3235728
+DESCRIPTION:Annual Congress of the Chinese Orthopaedic Association (COA)\, 
+ CMA\n中华医学会骨科学术会议暨COA学术大会\nhttps://coa2026.
+ sciconf.cn/cn/web/index/37163_3235728\nSource: https://coa2026.sciconf.cn/
+ cn/web/index/37163_3235728
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csc-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261116
+SUMMARY:中华医学会心血管年会 (CSC) 2026
+LOCATION:广州白云国际会议中心国际会堂\, Guangzhou\, China
+URL:http://csc2026.cnconf.com/msite/channel/cn/19494.html
+DESCRIPTION:Annual Congress of the Chinese Society of Cardiology\, CMA\n中
+ 华医学会心血管年会 (CSC)\nhttp://csc2026.cnconf.com/msite/channel
+ /cn/19494.html\nSource: http://csc2026.cnconf.com/msite/channel/cn/19494.h
+ tml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ccsn-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261122
+SUMMARY:中华医学会肾脏病学分会学术年会 (CMA Nephrology) 2026
+LOCATION:Shanghai\, China
+URL:https://ccsn2026.sciconf.cn/
+DESCRIPTION:Annual Meeting of the Chinese Society of Nephrology\, CMA\n中
+ 华医学会肾脏病学分会学术年会 (CMA Nephrology)\nhttps://ccsn2
+ 026.sciconf.cn/\nSource: https://ccsn2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ccr-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261123
+SUMMARY:中华医学会放射学学术大会 (CCR) 2026
+LOCATION:Beijing\, China
+URL:https://ccr2026.sciconf.cn/
+DESCRIPTION:Chinese Congress of Radiology\, CMA\n中华医学会放射学
+ 学术大会 (CCR)\nhttps://ccr2026.sciconf.cn/\nSource: https://ccr2026.s
+ ciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csim-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261207
+SUMMARY:中华医学会内科学学术会议 (CMA Internal Medicine) 2026
+LOCATION:Shenzhen\, China
+URL:https://csim2026.sciconf.cn/
+DESCRIPTION:National Congress of Internal Medicine\, Chinese Society of Int
+ ernal Medicine (CMA)\n中华医学会内科学学术会议 (CMA Internal M
+ edicine)\nhttps://csim2026.sciconf.cn/\nSource: https://csim2026.sciconf.c
+ n/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jcs-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:JCS Annual Scientific Meeting 2027
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://www.j-circ.or.jp/annual
+DESCRIPTION:Annual Scientific Meeting of the Japanese Circulation Society\n
+ 日本循环器学会学术年会\nhttps://www.j-circ.or.jp/annual\nSource
+ : https://www.congre.co.jp/jcs2027/outline/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jss-geka-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:日本外科学会定期学術集会 (JSS) 2027
+LOCATION:Tokyo International Forum\, Tokyo\, Japan
+URL:https://www.jssoc.or.jp/modules/meeting/index.php?content_id=3
+DESCRIPTION:Annual Congress of the Japan Surgical Society\n日本外科学
+ 会年会\nhttps://www.jssoc.or.jp/modules/meeting/index.php?content_id=3\
+ nSource: https://www.jssoc.or.jp/jss127/outline.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jsim-naika-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:日本内科学会講演会 (JSIM) 2027
+LOCATION:Osaka International Convention Center\, Osaka\, Japan
+URL:https://www.naika.or.jp/info/next_lecture
+DESCRIPTION:Annual Meeting of the Japanese Society of Internal Medicine\n
+ 日本内科学会年会\nhttps://www.naika.or.jp/info/next_lecture\nSourc
+ e: https://www.naika.or.jp/info/next_lecture
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jss-geka-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280416
+SUMMARY:日本外科学会定期学術集会 (JSS) 2028
+LOCATION:Kyoto International Conference Center\, Kyoto\, Japan
+URL:https://www.jssoc.or.jp/modules/meeting/index.php?content_id=3
+DESCRIPTION:Annual Congress of the Japan Surgical Society\n日本外科学
+ 会年会\nhttps://www.jssoc.or.jp/modules/meeting/index.php?content_id=3\
+ nSource: https://www.jssoc.or.jp/modules/meeting/index.php?content_id=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jsim-naika-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280417
+SUMMARY:日本内科学会講演会 (JSIM) 2028
+LOCATION:Tokyo International Forum\, Tokyo\, Japan
+URL:https://www.naika.or.jp/info/next_lecture
+DESCRIPTION:Annual Meeting of the Japanese Society of Internal Medicine\n
+ 日本内科学会年会\nhttps://www.naika.or.jp/info/next_lecture\nSourc
+ e: https://www.naika.or.jp/info/next_lecture
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

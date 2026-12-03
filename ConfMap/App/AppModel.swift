@@ -16,7 +16,10 @@ final class AppModel {
     private(set) var dataGenerated: String?
     private(set) var lastRefresh: Date?
     private(set) var refreshing = false
-    private(set) var refreshError: String?
+    /// Last online check, shown calmly in Settings → 数据 (persisted across launches).
+    private(set) var dataStatus: DataStatus = .unknown
+    /// Online source the shown data (or the last successful check) came from; nil = bundled only.
+    private(set) var onlineSource: DataSourceKind?
 
     // User state
     var settings: AppSettings { didSet { if settings != oldValue { settings.save(localBacking); settingsChanged(old: oldValue) } } }
@@ -72,6 +75,7 @@ final class AppModel {
 
     func bootstrap() async {
         let local = await DataService.shared.loadLocal()
+        if dataStatus == .unknown { restoreCheck() }
         apply(local)
         await refresh(force: false)
     }
@@ -80,16 +84,77 @@ final class AppModel {
         if !force, let lastRefresh, Date().timeIntervalSince(lastRefresh) < 6 * 3600 { sideEffects(); return }
         guard !refreshing else { return }
         refreshing = true
-        defer { refreshing = false }
-        switch await DataService.shared.refresh(currentCount: index.conferences.count) {
-        case .updated(let d): apply(d); refreshError = nil
-        case .unchanged: lastRefresh = Date(); refreshError = nil; sideEffects()
-        case .failed(let msg): refreshError = msg; sideEffects()
+        defer { refreshing = false }   // every path, including cancellation and the hard deadline below
+        let count = index.conferences.count, generated = dataGenerated, isCache = dataSource != .bundled
+        let result = await Self.withDeadline(seconds: 45) {
+            await DataService.shared.refresh(currentCount: count, currentGenerated: generated, currentIsCache: isCache)
+        } ?? .offline(["deadline"])
+        switch result {
+        case .updated(let d, let kind):
+            apply(d)
+            recordCheck(.updated(kind, Date()), source: kind)
+        case .unchanged(let kind):
+            lastRefresh = Date()
+            recordCheck(.upToDate(kind, Date()), source: kind)
+            sideEffects()
+        case .offline:
+            dataStatus = .offline(usingCache: dataSource == .cache)
+            sideEffects()
         }
     }
 
+    /// Runs `op`, giving up (nil) after `seconds` or when the calling task is cancelled.
+    nonisolated private static func withDeadline<T: Sendable>(seconds: Double,
+                                                               _ op: @escaping @Sendable () async -> T) async -> T? {
+        await withTaskGroup(of: T?.self) { group in
+            group.addTask { await op() }
+            group.addTask {
+                try? await Task.sleep(nanoseconds: UInt64(seconds * 1_000_000_000))
+                return nil
+            }
+            let first = await group.next() ?? nil
+            group.cancelAll()
+            return first
+        }
+    }
+
+    private static let statusKindKey = "confmap.data.checkKind"
+    private static let statusAtKey = "confmap.data.checkAt"
+    private static let statusNewKey = "confmap.data.checkNew"
+
+    private func recordCheck(_ status: DataStatus, source: DataSourceKind) {
+        dataStatus = status
+        onlineSource = source
+        let d = UserDefaults.standard
+        d.set(source.rawValue, forKey: Self.statusKindKey)
+        d.set(Date().timeIntervalSince1970, forKey: Self.statusAtKey)
+        if case .updated = status { d.set(true, forKey: Self.statusNewKey) } else { d.set(false, forKey: Self.statusNewKey) }
+    }
+
+    private func restoreCheck() {
+        let d = UserDefaults.standard
+        guard let raw = d.string(forKey: Self.statusKindKey), let kind = DataSourceKind(rawValue: raw) else { return }
+        let t = d.double(forKey: Self.statusAtKey)
+        guard t > 0 else { return }
+        let at = Date(timeIntervalSince1970: t)
+        onlineSource = kind
+        dataStatus = d.bool(forKey: Self.statusNewKey) ? .updated(kind, at) : .upToDate(kind, at)
+    }
+
+    private func forgetCheck() {
+        let d = UserDefaults.standard
+        for k in [Self.statusKindKey, Self.statusAtKey, Self.statusNewKey] { d.removeObject(forKey: k) }
+        onlineSource = nil
+        dataStatus = .unknown
+    }
+
+    /// Calendar subscriptions use the source that last worked (website API until one has).
+    var feedBase: URL { DataService.shared.base(for: onlineSource) }
+
     func resetToBundled() async {
         await DataService.shared.clearCache()
+        forgetCheck()
+        lastRefresh = nil
         apply(await DataService.shared.loadLocal())
     }
 

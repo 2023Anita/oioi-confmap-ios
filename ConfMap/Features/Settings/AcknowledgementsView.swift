@@ -34,6 +34,7 @@ struct AcknowledgementsView: View {
             }
         }
         .scrollContentBackground(.hidden)
+        .tabBarClearance()
         .background(DesignTokens.screenBackground)
         .navigationTitle(Text("数据来源与许可"))
     }
@@ -53,6 +54,7 @@ private struct LicenseTextView: View {
             .padding(DesignTokens.Spacing.page)
             .frame(maxWidth: .infinity, alignment: .leading)
         }
+        .tabBarClearance()
         .background(DesignTokens.screenBackground)
         .navigationTitle(Text(verbatim: title))
         .navigationBarTitleDisplayMode(.inline)

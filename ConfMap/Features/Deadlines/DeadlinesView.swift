@@ -75,6 +75,7 @@ struct DeadlinesView: View {
             .padding(.horizontal, DesignTokens.Spacing.page)
             .readableColumn()
         }
+        .tabBarClearance()
         .refreshable { await model.refresh(force: true) }
     }
 

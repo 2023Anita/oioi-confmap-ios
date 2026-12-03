@@ -27,9 +27,12 @@ conference), Spotlight (CoreSpotlight), share the card as an image (ImageRendere
 
 ## Data
 * Bundled snapshot `ConfMap/Resources/all.json` + `meta.json` (= web `public/api/v1/`) for first
-  launch / offline; refreshed from the API base in `Config/ConfMap.xcconfig` (`CONFMAP_API_BASE`,
-  default `https://oioi-academy.com/conferences/api/v1/`), validated, cached in Application Support.
-  Refresh the snapshot with `tools/update_data.sh`.
+  launch / offline. Online refresh tries, in order, the website API (`CONFMAP_API_BASE`, default
+  `https://oioi-academy.com/conferences/api/v1/`) and the public mirror in this repo
+  (`CONFMAP_API_MIRROR`, `data/api/v1/` served from raw.githubusercontent.com), both set in
+  `Config/ConfMap.xcconfig`, 10 s timeout each; a feed is accepted only if it validates and is not
+  older than the current data, then cached in Application Support. Refresh the snapshot with
+  `tools/update_data.sh` and the mirror with `tools/update_mirror.sh` (see `data/README.md`).
 * Times are shown in the device's zone with the organiser's original wall-clock + zone underneath.
   A deadline with no stated zone shows **时区待核实** and counts down to the earliest possible global
   instant (the date read in UTC+14) — identical to the web build (`deadline_utc`); the test suite
@@ -38,7 +41,7 @@ conference), Spotlight (CoreSpotlight), share the card as an image (ImageRendere
 ## Layout
 ```
 project.yml            XcodeGen (xcodeproj not committed)
-Config/                Info.plist, entitlements, PrivacyInfo, ConfMap.xcconfig (API base)
+Config/                Info.plist, entitlements, PrivacyInfo, ConfMap.xcconfig (API base + mirror)
 ConfMap/App            app entry, AppModel (@Observable), RootView (tabs)
 ConfMap/Core           pure Foundation: model, zone/countdown math, filters, globe layout +
                        clustering, reminder / Live Activity / timeline plans, stores, widget snapshot

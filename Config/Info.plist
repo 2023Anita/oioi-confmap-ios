@@ -43,6 +43,9 @@
 	<!-- Data API base (Config/ConfMap.xcconfig → CONFMAP_API_BASE) -->
 	<key>ConfMapAPIBase</key>
 	<string>$(CONFMAP_API_BASE)</string>
+	<!-- Data mirror, tried when the API base fails (Config/ConfMap.xcconfig → CONFMAP_API_MIRROR) -->
+	<key>ConfMapAPIMirror</key>
+	<string>$(CONFMAP_API_MIRROR)</string>
 	<!-- ProMotion for the globe -->
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>

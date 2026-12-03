@@ -1,0 +1,548 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OiOi Academy//OiOi ConfMap//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OiOi ConfMap · Clinical Specialties
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:aacr-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260423
+SUMMARY:AACR Annual Meeting 2026
+LOCATION:San Diego\, United States
+URL:https://www.aacr.org/meeting/aacr-annual-meeting-2026/
+DESCRIPTION:American Association for Cancer Research Annual Meeting\n美国
+ 癌症研究协会年会\nhttps://www.aacr.org/meeting/aacr-annual-meeting
+ -2026/\nSource: https://www.aacr.org/meeting/aacr-annual-meeting-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aacr-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20251119T045900Z
+DTEND:20251119T045900Z
+SUMMARY:⏰ AACR Annual Meeting 2026 · Abstract deadline
+DESCRIPTION:Regular abstracts\nhttps://www.aacr.org/meeting/aacr-annual-mee
+ ting-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AACR Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ddw-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260506
+SUMMARY:DDW 2026
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://ddw.org/
+DESCRIPTION:Digestive Disease Week\n美国消化疾病周\nhttps://ddw.org/
+ \nSource: https://news.ddw.org/news/mark-your-calendar-dates-for-ddw-2026-
+ you-need-to-know/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asco-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260603
+SUMMARY:ASCO Annual Meeting 2026
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://www.asco.org/annual-meeting
+DESCRIPTION:American Society of Clinical Oncology Annual Meeting\n美国临
+ 床肿瘤学会年会\nhttps://www.asco.org/annual-meeting\nSource: https:
+ //www.asco.org/about-asco/press-center/news-releases/new-research-highligh
+ ts-lifestyle-treatment-strategies-2026-annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asco-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260128T045900Z
+DTEND:20260128T045900Z
+SUMMARY:⏰ ASCO Annual Meeting 2026 · Abstract deadline
+DESCRIPTION:Abstract submission\nhttps://www.asco.org/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASCO Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ada-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260609
+SUMMARY:ADA Scientific Sessions 2026
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, United States
+URL:https://professional.diabetes.org/scientific-sessions
+DESCRIPTION:American Diabetes Association Scientific Sessions\n美国糖尿
+ 病协会科学年会\nhttps://professional.diabetes.org/scientific-sessio
+ ns\nSource: https://professional.diabetes.org/sites/dpro/files/2025-09/202
+ 6-Abstract-Submission-Guidelines-09-25.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ada-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260105T220000Z
+DTEND:20260105T220000Z
+SUMMARY:⏰ ADA Scientific Sessions 2026 · Abstract deadline
+DESCRIPTION:Abstract submission\nhttps://professional.diabetes.org/scientif
+ ic-sessions
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ADA Scientific Sessions Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esc-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260901
+SUMMARY:ESC Congress 2026
+LOCATION:Messe München\, Munich\, Germany
+URL:https://www.escardio.org/events/congresses/past-congresses/esc-congress
+ -2026/
+DESCRIPTION:European Society of Cardiology Congress\n欧洲心脏病学会
+ 年会\nhttps://www.escardio.org/events/congresses/past-congresses/esc-con
+ gress-2026/\nSource: https://www.escardio.org/events/congresses/esc-congre
+ ss/call-for-science/abstracts/rules/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esc-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260301T110000Z
+DTEND:20260301T110000Z
+SUMMARY:⏰ ESC Congress 2026 · Abstract deadline
+DESCRIPTION:Abstract submission\nhttps://www.escardio.org/events/congresses
+ /past-congresses/esc-congress-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESC Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ers-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260910
+SUMMARY:ERS Congress 2026
+LOCATION:Fira Gran Via\, Barcelona\, Spain
+URL:https://www.ersnet.org/congress-and-events/congress/
+DESCRIPTION:European Respiratory Society International Congress\n欧洲呼
+ 吸学会年会\nhttps://www.ersnet.org/congress-and-events/congress/\nSou
+ rce: https://www.ersnet.org/news-and-features/news/registration-opens-for-
+ ers-congress-2026-barcelona/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ers-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260212T225900Z
+DTEND:20260212T225900Z
+SUMMARY:⏰ ERS Congress 2026 · Abstract deadline
+DESCRIPTION:Abstract and clinical case submission\nhttps://www.ersnet.org/c
+ ongress-and-events/congress/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ERS Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:easd-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20261003
+SUMMARY:EASD Annual Meeting 2026
+LOCATION:Allianz MiCo\, Milan\, Italy
+URL:https://www.easd.org/annual-meeting/easd-2026/
+DESCRIPTION:Annual Meeting of the European Association for the Study of Dia
+ betes\n欧洲糖尿病研究协会年会\nhttps://www.easd.org/annual-meet
+ ing/easd-2026/\nSource: https://www.easd.org/annual-meeting/easd-2026/scie
+ ntific-submissions/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:easd-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260401T160000Z
+DTEND:20260401T160000Z
+SUMMARY:⏰ EASD Annual Meeting 2026 · Abstract deadline
+DESCRIPTION:General abstract submission\nhttps://www.easd.org/annual-meetin
+ g/easd-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EASD Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ueg-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261021
+SUMMARY:UEG Week 2026
+LOCATION:Barcelona\, Spain
+URL:https://ueg.eu/week
+DESCRIPTION:United European Gastroenterology Week\n欧洲消化疾病周\nh
+ ttps://ueg.eu/week\nSource: https://web.archive.org/web/20260922175849/htt
+ ps://ueg.eu/week
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esmo-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261028
+SUMMARY:ESMO Congress 2026
+LOCATION:Madrid\, Spain
+URL:https://www.esmo.org/meeting-calendar/esmo-congress-2026
+DESCRIPTION:European Society for Medical Oncology Congress\n欧洲肿瘤内
+ 科学会年会\nhttps://www.esmo.org/meeting-calendar/esmo-congress-2026\
+ nSource: https://www.esmo.org/meeting-calendar/esmo-congress-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aha-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261110
+SUMMARY:AHA Scientific Sessions 2026
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://professional.heart.org/en/meetings/scientific-sessions
+DESCRIPTION:American Heart Association Scientific Sessions\n美国心脏协
+ 会科学年会\nhttps://professional.heart.org/en/meetings/scientific-ses
+ sions\nSource: https://professional.heart.org/en/-/media/PHD-Files/Meeting
+ s/Scientific-Sessions/2026/Abstract-docs/AHA26-General-Abstract-Submission
+ -Guidelines-2026.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aha-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260608T230000Z
+DTEND:20260608T230000Z
+SUMMARY:⏰ AHA Scientific Sessions 2026 · Abstract deadline
+DESCRIPTION:Abstract submission (extended deadline)\nhttps://professional.h
+ eart.org/en/meetings/scientific-sessions
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AHA Scientific Sessions Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ash-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261216
+SUMMARY:ASH Annual Meeting 2026
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, United States
+URL:https://www.hematology.org/meetings/annual-meeting
+DESCRIPTION:American Society of Hematology Annual Meeting and Exposition\n
+ 美国血液学会年会\nhttps://www.hematology.org/meetings/annual-meeti
+ ng\nSource: https://www.hematology.org/meetings/annual-meeting/abstracts/c
+ all-for-abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ash-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260805T065900Z
+DTEND:20260805T065900Z
+SUMMARY:⏰ ASH Annual Meeting 2026 · Abstract deadline
+DESCRIPTION:Abstract submission\nhttps://www.hematology.org/meetings/annual
+ -meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASH Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aacr-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270408
+SUMMARY:AACR Annual Meeting 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://www.aacr.org/meeting/aacr-annual-meeting-2027/
+DESCRIPTION:American Association for Cancer Research Annual Meeting\n美国
+ 癌症研究协会年会\nhttps://www.aacr.org/meeting/aacr-annual-meeting
+ -2027/\nSource: https://www.aacr.org/meeting/aacr-annual-meeting-2027/key-
+ dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aacr-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261111T045900Z
+DTEND:20261111T045900Z
+SUMMARY:⏰ AACR Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Regular abstracts\nhttps://www.aacr.org/meeting/aacr-annual-mee
+ ting-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AACR Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ddw-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270519
+SUMMARY:DDW 2027
+LOCATION:Washington DC\, United States
+URL:https://ddw.org/
+DESCRIPTION:Digestive Disease Week\n美国消化疾病周\nhttps://ddw.org/
+ \nSource: https://news.ddw.org/news/save-the-date-for-ddw-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ddw-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261203T020000Z
+DTEND:20261203T020000Z
+SUMMARY:⏰ DDW 2027 · Abstract deadline
+DESCRIPTION:General abstract submission\nhttps://ddw.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:DDW Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asco-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270609
+SUMMARY:ASCO Annual Meeting 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://www.asco.org/annual-meeting
+DESCRIPTION:American Society of Clinical Oncology Annual Meeting\n美国临
+ 床肿瘤学会年会\nhttps://www.asco.org/annual-meeting\nSource: https:
+ //asco.confex.com/asco/2027/cfp.cgi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asco-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270126T235900Z
+DTEND:20270126T235900Z
+SUMMARY:⏰ ASCO Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Abstract submission. The submission system says 11:59 PM UTC\, 
+ the asco.org overview 11:59 PM ET\; the earlier time is listed.\nhttps://w
+ ww.asco.org/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASCO Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ada-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270622
+SUMMARY:ADA Scientific Sessions 2027
+LOCATION:Washington DC\, United States
+URL:https://professional.diabetes.org/scientific-sessions
+DESCRIPTION:American Diabetes Association Scientific Sessions\n美国糖尿
+ 病协会科学年会\nhttps://professional.diabetes.org/scientific-sessio
+ ns\nSource: https://professional.diabetes.org/sites/dpro/files/2026-09/202
+ 7-Abstract-Submission-Guidelines.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ada-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T220000Z
+DTEND:20270105T220000Z
+SUMMARY:⏰ ADA Scientific Sessions 2027 · Abstract deadline
+DESCRIPTION:Abstract submission\nhttps://professional.diabetes.org/scientif
+ ic-sessions
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ADA Scientific Sessions Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270831
+SUMMARY:ESC Congress 2027
+LOCATION:Milan\, Italy
+URL:https://www.escardio.org/events/congresses/esc-congress/
+DESCRIPTION:European Society of Cardiology Congress\n欧洲心脏病学会
+ 年会\nhttps://www.escardio.org/events/congresses/esc-congress/\nSource: 
+ https://www.escardio.org/events/congresses/esc-congress/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esc-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270301T110000Z
+DTEND:20270301T110000Z
+SUMMARY:⏰ ESC Congress 2027 · Abstract deadline
+DESCRIPTION:Abstract submission. ESC gives only the date for 2027\; in 2026
+  submission closed at 12:00 noon CET\, so that time is listed until ESC pu
+ blishes the 2027 one.\nhttps://www.escardio.org/events/congresses/esc-cong
+ ress/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESC Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ers-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270915
+SUMMARY:ERS Congress 2027
+LOCATION:Allianz MiCo\, Milan\, Italy
+URL:https://www.ersnet.org/congress-and-events/congress/
+DESCRIPTION:European Respiratory Society International Congress\n欧洲呼
+ 吸学会年会\nhttps://www.ersnet.org/congress-and-events/congress/\nSou
+ rce: https://www.ersnet.org/congress-and-events/congress/abstract-and-clin
+ ical-case-submission/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ers-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270204T225900Z
+DTEND:20270204T225900Z
+SUMMARY:⏰ ERS Congress 2027 · Abstract deadline
+DESCRIPTION:Abstract and clinical case submission\nhttps://www.ersnet.org/c
+ ongress-and-events/congress/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ERS Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esmo-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270922
+SUMMARY:ESMO Congress 2027
+LOCATION:Barcelona\, Spain
+URL:https://www.esmo.org/meeting-calendar/esmo-congress-2027
+DESCRIPTION:European Society for Medical Oncology Congress\n欧洲肿瘤内
+ 科学会年会\nhttps://www.esmo.org/meeting-calendar/esmo-congress-2027\
+ nSource: https://www.firabarcelona.com/sector-sal%C3%B3/salut-i-benestar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:easd-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270925
+SUMMARY:EASD Annual Meeting 2027
+LOCATION:Budapest\, Hungary
+URL:https://www.easd.org/annual-meeting/easd-2027/
+DESCRIPTION:Annual Meeting of the European Association for the Study of Dia
+ betes\n欧洲糖尿病研究协会年会\nhttps://www.easd.org/annual-meet
+ ing/easd-2027/\nSource: https://www.easd.org/annual-meeting/easd-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ueg-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271020
+SUMMARY:UEG Week 2027
+LOCATION:Bella Center\, Copenhagen\, Denmark
+URL:https://ueg.eu/week
+DESCRIPTION:United European Gastroenterology Week\n欧洲消化疾病周\nh
+ ttps://ueg.eu/week\nSource: https://ueg.eu/week
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aha-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271109
+SUMMARY:AHA Scientific Sessions 2027
+LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, United 
+ States
+URL:https://professional.heart.org/en/meetings/scientific-sessions
+DESCRIPTION:American Heart Association Scientific Sessions\n美国心脏协
+ 会科学年会\nhttps://professional.heart.org/en/meetings/scientific-ses
+ sions\nSource: https://exhibitatsessions.org/scientific-sessions/future-me
+ etings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ash-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271208
+SUMMARY:ASH Annual Meeting 2027
+LOCATION:San Diego\, United States
+URL:https://www.hematology.org/meetings/annual-meeting
+DESCRIPTION:American Society of Hematology Annual Meeting and Exposition\n
+ 美国血液学会年会\nhttps://www.hematology.org/meetings/annual-meeti
+ ng\nSource: https://edge.sitecorecloud.io/americansocea2e-hematology76c5-p
+ rod2c48-3de5/media/Project/ash/hematology/Annual-Meeting-Docs/ASH-2026-Ann
+ ual-Meeting-Program-at-a-Glance.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ada-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280609
+DTEND;VALUE=DATE:20280613
+SUMMARY:ADA Scientific Sessions 2028
+LOCATION:George R. Brown Convention Center\, Houston\, United States
+URL:https://professional.diabetes.org/scientific-sessions
+DESCRIPTION:American Diabetes Association Scientific Sessions\n美国糖尿
+ 病协会科学年会\nhttps://professional.diabetes.org/scientific-sessio
+ ns\nSource: https://professional.diabetes.org/scientific-sessions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esc-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280825
+DTEND;VALUE=DATE:20280829
+SUMMARY:ESC Congress 2028
+LOCATION:Paris\, France
+URL:https://www.escardio.org/events/congresses/esc-congress/future-destinat
+ ions/
+DESCRIPTION:European Society of Cardiology Congress\n欧洲心脏病学会
+ 年会\nhttps://www.escardio.org/events/congresses/esc-congress/future-des
+ tinations/\nSource: https://www.escardio.org/events/congresses/esc-congres
+ s/future-destinations/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aha-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281110
+DTEND;VALUE=DATE:20281114
+SUMMARY:AHA Scientific Sessions 2028
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, United States
+URL:https://professional.heart.org/en/meetings/scientific-sessions
+DESCRIPTION:American Heart Association Scientific Sessions\n美国心脏协
+ 会科学年会\nhttps://professional.heart.org/en/meetings/scientific-ses
+ sions\nSource: https://exhibitatsessions.org/scientific-sessions/future-me
+ etings/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

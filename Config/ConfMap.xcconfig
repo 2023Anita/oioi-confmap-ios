@@ -1,4 +1,7 @@
 // OiOi ConfMap — build configuration shared by the app and widget targets.
-// API base URL for data refreshes (the same open API as the web app). Change it here only.
+// Online data sources, tried in this order (then the on-device cache, then the bundled snapshot).
 // NOTE: "//" starts a comment in .xcconfig files, so the scheme separator is written as "/$()/".
+// 1. Website API (same open API as the web app).
 CONFMAP_API_BASE = https:/$()/oioi-academy.com/conferences/api/v1/
+// 2. Public mirror of the same files in this repo (data/api/v1/, refresh with tools/update_mirror.sh).
+CONFMAP_API_MIRROR = https:/$()/raw.githubusercontent.com/2023Anita/oioi-confmap-ios/main/data/api/v1/

@@ -1,0 +1,353 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OiOi Academy//OiOi ConfMap//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OiOi ConfMap · Critical Care Medicine
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:jsicm-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260308
+SUMMARY:JSICM Annual Meeting 2026
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://www.jsicm.org/meeting/annual.html
+DESCRIPTION:Annual Meeting of the Japanese Society of Intensive Care Medici
+ ne\n日本重症医学会年会\nhttps://www.jsicm.org/meeting/annual.html
+ \nSource: https://www.jsicm.org/meeting/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sccm-congress-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260325
+SUMMARY:SCCM Critical Care Congress 2026
+LOCATION:Chicago\, United States
+URL:https://sccm.org/annual-congress
+DESCRIPTION:Critical Care Congress of the Society of Critical Care Medicine
+ \n美国重症医学会年会\nhttps://sccm.org/annual-congress\nSource: h
+ ttps://sccm.org/annual-congress/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ats-ic-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260521
+SUMMARY:ATS International Conference 2026
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://site.thoracic.org/events/ats-international-conference
+DESCRIPTION:American Thoracic Society International Conference\n美国胸
+ 科学会国际会议\nhttps://site.thoracic.org/events/ats-international-
+ conference\nSource: https://site.thoracic.org/events/ats-2026-internationa
+ l-conference
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csccm-cma-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260601
+SUMMARY:CSCCM 全国重症医学大会 2026
+LOCATION:Xi'an International Expo Center (西安国际会展中心)\, Xi'an
+ \, China
+URL:https://csccm.cma.org.cn/
+DESCRIPTION:National Congress of the Chinese Society of Critical Care Medic
+ ine (CMA)\n中华医学会重症医学大会\nhttps://csccm.cma.org.cn/\nS
+ ource: https://csccm2026.sciconf.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csccm-cma-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260415T040000Z
+DTEND:20260415T040000Z
+SUMMARY:⏰ CSCCM 全国重症医学大会 2026 · Abstract deadline
+DESCRIPTION:征文截止 (noon\; site banner shows 04-24\, later)\; two off
+ icial dates\; earlier one listed\nhttps://csccm.cma.org.cn/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CSCCM 全国重症医学大会 Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esicm-lives-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261015
+SUMMARY:ESICM LIVES 2026
+LOCATION:CCL Lisboa Congress Centre\, Lisbon\, Portugal
+URL:https://www.esicm.org/congresses-events/
+DESCRIPTION:Annual Congress of the European Society of Intensive Care Medic
+ ine\n欧洲重症医学会年会\nhttps://www.esicm.org/congresses-events/
+ \nSource: https://www.esicm.org/events/39th-annual-congress-lisbon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chest-annual-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261022
+SUMMARY:CHEST Annual Meeting 2026
+LOCATION:Phoenix\, United States
+URL:https://www.chestnet.org/learning-and-events/events/chest-annual-meetin
+ g
+DESCRIPTION:CHEST Annual Meeting of the American College of Chest Physician
+ s\n美国胸科医师学会年会\nhttps://www.chestnet.org/learning-and-e
+ vents/events/chest-annual-meeting\nSource: https://info.chestnet.org/chest
+ -call-for-abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chest-annual-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260226T200000Z
+DTEND:20260226T200000Z
+SUMMARY:⏰ CHEST Annual Meeting 2026 · Abstract deadline
+DESCRIPTION:Abstracts & case reports (2 pm CT)\nhttps://www.chestnet.org/le
+ arning-and-events/events/chest-annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CHEST Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chest-annual-2026-late_breaking-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260812T190000Z
+DTEND:20260812T190000Z
+SUMMARY:⏰ CHEST Annual Meeting 2026 · Late-breaking deadline
+DESCRIPTION:\nhttps://www.chestnet.org/learning-and-events/events/chest-ann
+ ual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CHEST Annual Meeting Late-breaking deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isicem-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:ISICEM Brussels 2027
+LOCATION:SQUARE – Brussels Meeting Centre\, Brussels\, Belgium
+URL:https://www.isicem.org/
+DESCRIPTION:International Symposium on Intensive Care and Emergency Medicin
+ e\n布鲁塞尔国际重症与急诊医学研讨会\nhttps://www.isicem.or
+ g/\nSource: https://www.isicem.org/practical-info
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isicem-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261215T120000Z
+DTEND:20261215T120000Z
+SUMMARY:⏰ ISICEM Brussels 2027 · Abstract deadline
+DESCRIPTION:Abstracts (exceptionally extended from 1 Dec 23:59 CET)\nhttps:
+ //www.isicem.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ISICEM Brussels Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isicem-2027-early_bird_registration-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T225900Z
+DTEND:20270106T225900Z
+SUMMARY:⏰ ISICEM Brussels 2027 · Early-bird registration
+DESCRIPTION:Early-bird registration\nhttps://www.isicem.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ISICEM Brussels Early-bird registration
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sccm-congress-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270317
+SUMMARY:SCCM Critical Care Congress 2027
+LOCATION:San Diego Convention Center\, San Diego\, United States
+URL:https://sccm.org/annual-congress
+DESCRIPTION:Critical Care Congress of the Society of Critical Care Medicine
+ \n美国重症医学会年会\nhttps://sccm.org/annual-congress\nSource: h
+ ttps://sccm.org/annual-congress/future-congress-dates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sccm-congress-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260904T045900Z
+DTEND:20260904T045900Z
+SUMMARY:⏰ SCCM Critical Care Congress 2027 · Abstract deadline
+DESCRIPTION:Abstracts & case reports (11:59 pm CT\; closed)\; official page
+  only says 'now closed'\; date/time from secondary (abstractsdue.ie quotin
+ g SCCM)\nhttps://sccm.org/annual-congress
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SCCM Critical Care Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jsicm-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:JSICM Annual Meeting 2027
+LOCATION:Kyoto International Conference Center / The Prince Kyoto Takaragai
+ ke\, Kyoto\, Japan
+URL:https://www.jsicm.org/meeting/annual.html
+DESCRIPTION:Annual Meeting of the Japanese Society of Intensive Care Medici
+ ne\n日本重症医学会年会\nhttps://www.jsicm.org/meeting/annual.html
+ \nSource: https://www.jsicm.org/meeting/jsicm54
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jsicm-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261020T030000Z
+DTEND:20261020T030000Z
+SUMMARY:⏰ JSICM Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:公募・一般演題 (noon JST\; closed)\nhttps://www.jsicm.or
+ g/meeting/annual.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:JSICM Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ats-ic-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270520
+SUMMARY:ATS International Conference 2027
+LOCATION:New Orleans\, United States
+URL:https://site.thoracic.org/events/ats-international-conference
+DESCRIPTION:American Thoracic Society International Conference\n美国胸
+ 科学会国际会议\nhttps://site.thoracic.org/events/ats-international-
+ conference\nSource: https://site.thoracic.org/conference/program/call-for-
+ scientific-abstracts-and-case-reports
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ats-ic-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261104T220000Z
+DTEND:20261104T220000Z
+SUMMARY:⏰ ATS International Conference 2027 · Abstract deadline
+DESCRIPTION:Scientific abstracts & case reports\nhttps://site.thoracic.org/
+ events/ats-international-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ATS International Conference Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esicm-lives-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270930
+SUMMARY:ESICM LIVES 2027
+LOCATION:BCC Bella Center Copenhagen\, Copenhagen\, Denmark
+URL:https://www.esicm.org/congresses-events/
+DESCRIPTION:Annual Congress of the European Society of Intensive Care Medic
+ ine\n欧洲重症医学会年会\nhttps://www.esicm.org/congresses-events/
+ \nSource: https://www.esicm.org/events/40th-annual-congress-copenhagen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chest-annual-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271028
+SUMMARY:CHEST Annual Meeting 2027
+LOCATION:Vancouver\, Canada
+URL:https://www.chestnet.org/learning-and-events/events/chest-annual-meetin
+ g
+DESCRIPTION:CHEST Annual Meeting of the American College of Chest Physician
+ s\n美国胸科医师学会年会\nhttps://www.chestnet.org/learning-and-e
+ vents/events/chest-annual-meeting\nSource: https://www.chestnet.org/learni
+ ng-and-events/events/chest-annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sccm-congress-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280409
+DTEND;VALUE=DATE:20280412
+SUMMARY:SCCM Critical Care Congress 2028
+LOCATION:Baltimore\, United States
+URL:https://sccm.org/annual-congress
+DESCRIPTION:Critical Care Congress of the Society of Critical Care Medicine
+ \n美国重症医学会年会\nhttps://sccm.org/annual-congress\nSource: h
+ ttps://sccm.org/annual-congress/future-congress-dates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jsicm-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280518
+DTEND;VALUE=DATE:20280521
+SUMMARY:JSICM Annual Meeting 2028
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://www.jsicm.org/meeting/annual.html
+DESCRIPTION:Annual Meeting of the Japanese Society of Intensive Care Medici
+ ne\n日本重症医学会年会\nhttps://www.jsicm.org/meeting/annual.html
+ \nSource: https://www.jsicm.org/meeting/annual.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ats-ic-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280519
+DTEND;VALUE=DATE:20280525
+SUMMARY:ATS International Conference 2028
+LOCATION:San Francisco\, United States
+URL:https://site.thoracic.org/events/ats-international-conference
+DESCRIPTION:American Thoracic Society International Conference\n美国胸
+ 科学会国际会议\nhttps://site.thoracic.org/events/ats-international-
+ conference\nSource: https://site.thoracic.org/conference/attendees/future-
+ conferences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chest-annual-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281008
+DTEND;VALUE=DATE:20281012
+SUMMARY:CHEST Annual Meeting 2028
+LOCATION:Denver\, United States
+URL:https://www.chestnet.org/learning-and-events/events/chest-annual-meetin
+ g
+DESCRIPTION:CHEST Annual Meeting of the American College of Chest Physician
+ s\n美国胸科医师学会年会\nhttps://www.chestnet.org/learning-and-e
+ vents/events/chest-annual-meeting\nSource: https://www.chestnet.org/learni
+ ng-and-events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wcicc-2029@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290831
+DTEND;VALUE=DATE:20290904
+SUMMARY:WCICC (World Congress of Intensive & Critical Care) 2029
+LOCATION:Kyoto International Conference Center\, Kyoto\, Japan
+URL:https://www.wficc.com/
+DESCRIPTION:World Congress of Intensive and Critical Care\n世界重症医
+ 学大会\nhttps://www.wficc.com/\nSource: https://www.jsicm.org/news/news
+ 251104.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

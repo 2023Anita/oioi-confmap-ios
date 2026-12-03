@@ -254,6 +254,8 @@ struct ConferenceFeed: Codable, Sendable {
 enum FeedError: Error, Equatable {
     case unsupportedVersion(Int)
     case empty
+    /// Older than the data the app already has.
+    case stale
 }
 
 // MARK: - Date helpers (Linux-safe)

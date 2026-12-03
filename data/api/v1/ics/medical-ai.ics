@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OiOi Academy//OiOi ConfMap//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OiOi ConfMap · Medical AI & Informatics
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:himss-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260313
+SUMMARY:HIMSS Global Health Conference 2026
+LOCATION:Venetian Convention & Expo Center\, Las Vegas\, United States
+URL:https://www.himssconference.com/
+DESCRIPTION:HIMSS Global Health Conference & Exhibition\n美国医疗信息
+ 与管理系统学会年会\nhttps://www.himssconference.com/\nSource: htt
+ ps://www.himssconference.com/himss26-highlights/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isbi-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260412
+SUMMARY:IEEE ISBI 2026
+LOCATION:London\, United Kingdom
+URL:https://biomedicalimaging.org/2027
+DESCRIPTION:IEEE International Symposium on Biomedical Imaging\nIEEE国际
+ 生物医学成像研讨会\nhttps://biomedicalimaging.org/2027\nSource: h
+ ttps://biomedicalimaging.org/2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amia-amplify-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260522
+SUMMARY:AMIA Amplify Informatics Conference (incl. Informatics Summit) 2026
+LOCATION:Grand Hyatt Denver\, Denver\, United States
+URL:https://amia.org/education-events/2027-amplify-informatics-conference
+DESCRIPTION:AMIA Amplify Informatics Conference (co-locating the Informatic
+ s Summit and Clinical Informatics Conference)\nAMIA信息学峰会\nhttps:
+ //amia.org/education-events/2027-amplify-informatics-conference\nSource: h
+ ttps://amia.org/education-events/informatics-summit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20261002
+SUMMARY:MICCAI 2026
+LOCATION:Strasbourg Convention Center\, Strasbourg\, France
+URL:https://miccai.org/upcoming-conferences
+DESCRIPTION:International Conference on Medical Image Computing and Compute
+ r Assisted Intervention\n医学图像计算与计算机辅助介入国际
+ 会议\nhttps://miccai.org/upcoming-conferences\nSource: https://conferenc
+ es.miccai.org/2026/en/IMPORTANT-DATES.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260213T075900Z
+DTEND:20260213T075900Z
+SUMMARY:⏰ MICCAI 2026 · Abstract deadline
+DESCRIPTION:Paper abstract registration\nhttps://miccai.org/upcoming-confer
+ ences
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MICCAI Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2026-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260227T075900Z
+DTEND:20260227T075900Z
+SUMMARY:⏰ MICCAI 2026 · Paper deadline
+DESCRIPTION:Full paper incl. supplementary\nhttps://miccai.org/upcoming-con
+ ferences
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MICCAI Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amia-annual-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261112
+SUMMARY:AMIA Annual Symposium 2026
+LOCATION:Hilton Anatole\, Dallas\, United States
+URL:https://amia.org/education-events/annual-symposium
+DESCRIPTION:AMIA Annual Symposium\n美国医学信息学会年会\nhttps://
+ amia.org/education-events/annual-symposium\nSource: https://amia.org/about
+ -amia/leadership-and-governance/bylaws-and-policies/amia-conference-oversi
+ ght
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rsna-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261204
+SUMMARY:RSNA Annual Meeting 2026
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://www.rsna.org/annual-meeting
+DESCRIPTION:Scientific Assembly and Annual Meeting of the Radiological Soci
+ ety of North America\n北美放射学会年会\nhttps://www.rsna.org/annua
+ l-meeting\nSource: https://www.rsna.org/annual-meeting/future-and-past-mee
+ tings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rsna-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260506T170000Z
+DTEND:20260506T170000Z
+SUMMARY:⏰ RSNA Annual Meeting 2026 · Abstract deadline
+DESCRIPTION:\nhttps://www.rsna.org/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:RSNA Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ml4h-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261208
+SUMMARY:ML4H Symposium 2026
+LOCATION:SMC Conference & Function Centre\, Sydney\, Australia
+URL:https://ml4h.ahli.cc/
+DESCRIPTION:Machine Learning for Health Symposium\n健康机器学习研讨
+ 会\nhttps://ml4h.ahli.cc/\nSource: https://ml4h.ahli.cc/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ml4h-2026-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260911T115900Z
+DTEND:20260911T115900Z
+SUMMARY:⏰ ML4H Symposium 2026 · Paper deadline
+DESCRIPTION:\nhttps://ml4h.ahli.cc/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ML4H Symposium Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spie-mi-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270219
+SUMMARY:SPIE Medical Imaging 2027
+LOCATION:Vancouver Convention Centre (East)\, Vancouver\, Canada
+URL:https://spie.org/conferences-and-exhibitions/medical-imaging
+DESCRIPTION:SPIE Medical Imaging\nSPIE医学成像会议\nhttps://spie.org/
+ conferences-and-exhibitions/medical-imaging\nSource: https://spie.org/conf
+ erences-and-exhibitions/medical-imaging/presenters/abstract-submission-gui
+ delines
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:himss-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:HIMSS Global Health Conference 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://www.himssconference.com/
+DESCRIPTION:HIMSS Global Health Conference & Exhibition\n美国医疗信息
+ 与管理系统学会年会\nhttps://www.himssconference.com/\nSource: htt
+ ps://www.himssconference.com/FAQs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amia-amplify-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:AMIA Amplify Informatics Conference (incl. Informatics Summit) 2027
+LOCATION:Hyatt Regency Atlanta\, Atlanta\, United States
+URL:https://amia.org/education-events/2027-amplify-informatics-conference
+DESCRIPTION:AMIA Amplify Informatics Conference (co-locating the Informatic
+ s Summit and Clinical Informatics Conference)\nAMIA信息学峰会\nhttps:
+ //amia.org/education-events/2027-amplify-informatics-conference\nSource: h
+ ttps://amia.secure-platform.com/amplify
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amia-amplify-2027-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260904T035900Z
+DTEND:20260904T035900Z
+SUMMARY:⏰ AMIA Amplify Informatics Conference (incl. Informatics Summit) 
+ 2027 · Paper deadline
+DESCRIPTION:All submissions (11:59 p.m. EDT\; closed)\nhttps://amia.org/edu
+ cation-events/2027-amplify-informatics-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AMIA Amplify Informatics Conference (incl. Informatics Summit) 
+ Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isbi-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:IEEE ISBI 2027
+LOCATION:SwissTech Convention Center\, EPFL\, Lausanne\, Switzerland
+URL:https://biomedicalimaging.org/2027
+DESCRIPTION:IEEE International Symposium on Biomedical Imaging\nIEEE国际
+ 生物医学成像研讨会\nhttps://biomedicalimaging.org/2027\nSource: h
+ ttps://biomedicalimaging.org/2027/papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isbi-2027-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261103T045900Z
+DTEND:20261103T045900Z
+SUMMARY:⏰ IEEE ISBI 2027 · Paper deadline
+DESCRIPTION:4-page papers (11:59pm US Eastern\; moved from Oct 26\; closed)
+ \nhttps://biomedicalimaging.org/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IEEE ISBI Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chil-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270701
+SUMMARY:CHIL 2027
+LOCATION:Chicago\, United States
+URL:https://chil.ahli.cc/
+DESCRIPTION:AHLI Conference on Health\, Inference\, and Learning\n健康推
+ 断与学习会议\nhttps://chil.ahli.cc/\nSource: https://chil.ahli.cc/su
+ bmit/call-for-papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:midl-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:MIDL 2027
+LOCATION:Faculdade de Engenharia da Universidade do Porto (FEUP)\, Porto\, 
+ Portugal
+URL:https://2027.midl.io/
+DESCRIPTION:Medical Imaging with Deep Learning\n医学影像深度学习会
+ 议\nhttps://2027.midl.io/\nSource: https://2027.midl.io/important-dates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:midl-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261201T115900Z
+DTEND:20261201T115900Z
+SUMMARY:⏰ MIDL 2027 · Abstract deadline
+DESCRIPTION:Abstract registration (mandatory)\nhttps://2027.midl.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MIDL Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:midl-2027-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261212T115900Z
+DTEND:20261212T115900Z
+SUMMARY:⏰ MIDL 2027 · Paper deadline
+DESCRIPTION:Full papers (extended from Dec 4)\nhttps://2027.midl.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MIDL Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:medinfo-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270903
+SUMMARY:MEDINFO 2027
+LOCATION:Dubai\, United Arab Emirates
+URL:https://www.medinfo-2027.org/
+DESCRIPTION:World Congress on Medical and Health Informatics (IMIA)\n世界
+ 医学与健康信息学大会\nhttps://www.medinfo-2027.org/\nSource: htt
+ ps://submissions.medinfo-2027.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medinfo-2027-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270131T195900Z
+DTEND:20270131T195900Z
+SUMMARY:⏰ MEDINFO 2027 · Paper deadline
+DESCRIPTION:Full papers\, posters\, workshops\, panels (14:59 GMT-5)\nhttps
+ ://www.medinfo-2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MEDINFO Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271002
+SUMMARY:MICCAI 2027
+LOCATION:New Zealand International Convention Centre\, Auckland\, New Zeala
+ nd
+URL:https://miccai.org/upcoming-conferences
+DESCRIPTION:International Conference on Medical Image Computing and Compute
+ r Assisted Intervention\n医学图像计算与计算机辅助介入国际
+ 会议\nhttps://miccai.org/upcoming-conferences\nSource: https://conferenc
+ es.miccai.org/2027/en/IMPORTANT-DATES.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270212T075900Z
+DTEND:20270212T075900Z
+SUMMARY:⏰ MICCAI 2027 · Abstract deadline
+DESCRIPTION:Abstract registration / intention to submit (23:59 PST)\nhttps:
+ //miccai.org/upcoming-conferences
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MICCAI Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2027-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270226T075900Z
+DTEND:20270226T075900Z
+SUMMARY:⏰ MICCAI 2027 · Paper deadline
+DESCRIPTION:Main paper incl. supplementary (23:59 PST)\nhttps://miccai.org/
+ upcoming-conferences
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MICCAI Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amia-annual-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271111
+SUMMARY:AMIA Annual Symposium 2027
+LOCATION:Hilton San Diego Bayfront\, San Diego\, United States
+URL:https://amia.org/education-events/annual-symposium
+DESCRIPTION:AMIA Annual Symposium\n美国医学信息学会年会\nhttps://
+ amia.org/education-events/annual-symposium\nSource: https://amia.org/educa
+ tion-events/upcoming-events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rsna-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271119
+SUMMARY:RSNA Annual Meeting 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://www.rsna.org/annual-meeting
+DESCRIPTION:Scientific Assembly and Annual Meeting of the Radiological Soci
+ ety of North America\n北美放射学会年会\nhttps://www.rsna.org/annua
+ l-meeting\nSource: https://www.rsna.org/annual-meeting/abstract-submission
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rsna-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270505T170000Z
+DTEND:20270505T170000Z
+SUMMARY:⏰ RSNA Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Abstracts (open Feb 17 – May 5\, 2027\, 12 p.m. CT)\nhttps://
+ www.rsna.org/annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:RSNA Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isbi-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280405
+DTEND;VALUE=DATE:20280409
+SUMMARY:IEEE ISBI 2028
+LOCATION:Rome\, Italy
+URL:https://biomedicalimaging.org/2027
+DESCRIPTION:IEEE International Symposium on Biomedical Imaging\nIEEE国际
+ 生物医学成像研讨会\nhttps://biomedicalimaging.org/2027\nSource: h
+ ttps://signalprocessingsociety.org/event-names/isbi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281016
+DTEND;VALUE=DATE:20281021
+SUMMARY:MICCAI 2028
+LOCATION:São Paulo\, Brazil
+URL:https://miccai.org/upcoming-conferences
+DESCRIPTION:International Conference on Medical Image Computing and Compute
+ r Assisted Intervention\n医学图像计算与计算机辅助介入国际
+ 会议\nhttps://miccai.org/upcoming-conferences\nSource: https://miccai.or
+ g/upcoming-conferences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rsna-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281126
+DTEND;VALUE=DATE:20281201
+SUMMARY:RSNA Annual Meeting 2028
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://www.rsna.org/annual-meeting
+DESCRIPTION:Scientific Assembly and Annual Meeting of the Radiological Soci
+ ety of North America\n北美放射学会年会\nhttps://www.rsna.org/annua
+ l-meeting\nSource: https://www.rsna.org/annual-meeting/future-and-past-mee
+ tings
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

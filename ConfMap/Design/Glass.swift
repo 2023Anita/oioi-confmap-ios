@@ -185,3 +185,11 @@ private struct ActionBarBackdrop: View {
         .accessibilityHidden(true)
     }
 }
+
+extension View {
+    /// Extra bottom room for a tab's scroll view so its last row and footer scroll fully above the
+    /// floating tab bar (applies to ScrollView / List / Form content, on top of the safe area).
+    func tabBarClearance() -> some View {
+        contentMargins(.bottom, 64, for: .scrollContent)
+    }
+}

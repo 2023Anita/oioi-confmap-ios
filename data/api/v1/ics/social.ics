@@ -1,0 +1,579 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OiOi Academy//OiOi ConfMap//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OiOi ConfMap · Social Sciences
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:lsa-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260108
+DTEND;VALUE=DATE:20260112
+SUMMARY:LSA Annual Meeting 2026
+LOCATION:New Orleans\, United States
+URL:https://www.lsadc.org/ev_calendar_day.asp?eventid=63&date=1%2F11%2F2026
+DESCRIPTION:Linguistic Society of America Annual Meeting\n美国语言学
+ 会年会\nhttps://www.lsadc.org/ev_calendar_day.asp?eventid=63&date=1%2F1
+ 1%2F2026\nSource: https://www.lsadc.org/ev_calendar_day.asp?eventid=63&dat
+ e=1%2F11%2F2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isa-convention-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260326
+SUMMARY:ISA Annual Convention 2026
+LOCATION:Columbus\, United States
+URL:https://www.isanet.org/Conferences/ISA2026
+DESCRIPTION:International Studies Association Annual Convention\n国际研
+ 究协会年会\nhttps://www.isanet.org/Conferences/ISA2026\nSource: https
+ ://www.isanet.org/Conferences/ISA2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isa-convention-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20250602T035900Z
+DTEND:20250602T035900Z
+SUMMARY:⏰ ISA Annual Convention 2026 · Abstract deadline
+DESCRIPTION:Proposal submission\nhttps://www.isanet.org/Conferences/ISA2026
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ISA Annual Convention Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aera-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260413
+SUMMARY:AERA Annual Meeting 2026
+LOCATION:Los Angeles\, United States
+URL:https://www.aera.net/Events-Meetings/Annual-Meeting/2026-Annual-Meeting
+DESCRIPTION:American Educational Research Association Annual Meeting\n美
+ 国教育研究协会年会\nhttps://www.aera.net/Events-Meetings/Annual-M
+ eeting/2026-Annual-Meeting\nSource: https://www.aera.net/Events-Meetings/A
+ nnual-Meeting/2026-Annual-Meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aera-2026-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20250802T065900Z
+DTEND:20250802T065900Z
+SUMMARY:⏰ AERA Annual Meeting 2026 · Abstract deadline
+DESCRIPTION:Paper and session submission (extended)\nhttps://www.aera.net/E
+ vents-Meetings/Annual-Meeting/2026-Annual-Meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AERA Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aps-convention-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260531
+SUMMARY:APS Annual Convention 2026
+LOCATION:Barcelona\, Spain
+URL:https://www.psychologicalscience.org/conventions/2026-aps-annual-conven
+ tion
+DESCRIPTION:Association for Psychological Science Annual Convention\n美国
+ 心理科学协会年会\nhttps://www.psychologicalscience.org/conventions
+ /2026-aps-annual-convention\nSource: https://www.psychologicalscience.org/
+ conventions/2026-aps-annual-convention/venue-information
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ica-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260609
+SUMMARY:ICA Annual Conference 2026
+LOCATION:Cape Town\, South Africa
+URL:https://www.icahdq.org/mpage/ICA26
+DESCRIPTION:International Communication Association Annual Conference\n国
+ 际传播学会年会\nhttps://www.icahdq.org/mpage/ICA26\nSource: https:/
+ /www.icahdq.org/mpage/ICA26
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icap-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260726
+SUMMARY:ICAP 2026
+LOCATION:Florence\, Italy
+URL:https://www.iaapsy.org/events/icap-2026
+DESCRIPTION:International Congress of Applied Psychology\n国际应用心
+ 理学大会\nhttps://www.iaapsy.org/events/icap-2026\nSource: https://www
+ .iaapsy.org/events/icap-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apa-convention-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260809
+SUMMARY:APA Convention 2026
+LOCATION:Washington DC\, United States
+URL:https://www.apa.org/events/convention
+DESCRIPTION:American Psychological Association Convention\n美国心理学
+ 会年会\nhttps://www.apa.org/events/convention\nSource: https://conventi
+ on.apa.org/attend/convention-policies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asa-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260812
+SUMMARY:ASA Annual Meeting 2026
+LOCATION:New York\, United States
+URL:https://www.asanet.org/annual-meeting/previous-annual-meetings-2/
+DESCRIPTION:American Sociological Association Annual Meeting\n美国社会
+ 学会年会\nhttps://www.asanet.org/annual-meeting/previous-annual-meetin
+ gs-2/\nSource: https://www.asanet.org/annual-meeting/previous-annual-meeti
+ ngs-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apsa-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260907
+SUMMARY:APSA Annual Meeting 2026
+LOCATION:Hynes Convention Center\, Boston\, United States
+URL:https://connect.apsanet.org/apsa2026/
+DESCRIPTION:American Political Science Association Annual Meeting & Exhibit
+ ion\n美国政治学会年会\nhttps://connect.apsanet.org/apsa2026/\nSour
+ ce: https://connect.apsanet.org/apsa2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lsa-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:LSA Annual Meeting 2027
+LOCATION:San Francisco\, United States
+URL:https://www.lsadc.org/lsa-annual-meeting
+DESCRIPTION:Linguistic Society of America Annual Meeting\n美国语言学
+ 会年会\nhttps://www.lsadc.org/lsa-annual-meeting\nSource: https://www.l
+ sadc.org/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lsa-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260710T035900Z
+DTEND:20260710T035900Z
+SUMMARY:⏰ LSA Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Papers\, posters and Five-Minute Linguist abstracts\nhttps://ww
+ w.lsadc.org/lsa-annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:LSA Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aha-2027-2@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270111
+SUMMARY:AHA Annual Meeting 2027
+LOCATION:New Orleans\, United States
+URL:https://www.historians.org/event/2027-aha-annual-meeting/
+DESCRIPTION:American Historical Association Annual Meeting\n美国历史学
+ 会年会\nhttps://www.historians.org/event/2027-aha-annual-meeting/\nSour
+ ce: https://www.historians.org/event/2027-aha-annual-meeting/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mla-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270111
+SUMMARY:MLA Annual Convention 2027
+LOCATION:Los Angeles\, United States
+URL:https://www.mla.org/Events/2027-MLA-Convention
+DESCRIPTION:Modern Language Association Annual Convention\n美国现代语
+ 言协会年会\nhttps://www.mla.org/Events/2027-MLA-Convention\nSource: h
+ ttps://www.mla.org/Events/2027-MLA-Convention
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isa-convention-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270325
+SUMMARY:ISA Annual Convention 2027
+LOCATION:Atlanta\, United States
+URL:https://www.isanet.org/Conferences/ISA2027
+DESCRIPTION:International Studies Association Annual Convention\n国际研
+ 究协会年会\nhttps://www.isanet.org/Conferences/ISA2027\nSource: https
+ ://www.isanet.org/News/ID/6696/ISA-2027-Convention--Preliminary-Program-La
+ unched
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isa-convention-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260602T035900Z
+DTEND:20260602T035900Z
+SUMMARY:⏰ ISA Annual Convention 2027 · Abstract deadline
+DESCRIPTION:Proposal submission\nhttps://www.isanet.org/Conferences/ISA2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ISA Annual Convention Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aera-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270419
+SUMMARY:AERA Annual Meeting 2027
+LOCATION:Toronto\, Canada
+URL:https://www.aera.net/Events-Meetings/Annual-Meeting/2027-Annual-Meeting
+DESCRIPTION:American Educational Research Association Annual Meeting\n美
+ 国教育研究协会年会\nhttps://www.aera.net/Events-Meetings/Annual-M
+ eeting/2027-Annual-Meeting\nSource: https://www.aera.net/Events-Meetings/A
+ nnual-Meeting/2027-Annual-Meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aera-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260725T065900Z
+DTEND:20260725T065900Z
+SUMMARY:⏰ AERA Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Paper and session submission\nhttps://www.aera.net/Events-Meeti
+ ngs/Annual-Meeting/2027-Annual-Meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AERA Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aps-convention-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:APS Annual Convention 2027
+LOCATION:Seattle\, United States
+URL:https://www.psychologicalscience.org/conventions/2027-aps-annual-conven
+ tion
+DESCRIPTION:Association for Psychological Science Annual Convention\n美国
+ 心理科学协会年会\nhttps://www.psychologicalscience.org/conventions
+ /2027-aps-annual-convention\nSource: https://www.psychologicalscience.org/
+ conventions/2027-aps-annual-convention/call-for-submissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aps-convention-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261203T220000Z
+DTEND:20261203T220000Z
+SUMMARY:⏰ APS Annual Convention 2027 · Abstract deadline
+DESCRIPTION:Submission deadline (extended)\nhttps://www.psychologicalscienc
+ e.org/conventions/2027-aps-annual-convention
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:APS Annual Convention Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ica-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270608
+SUMMARY:ICA Annual Conference 2027
+LOCATION:Glasgow\, United Kingdom
+URL:https://www.icahdq.org/mpage/ICA27-calls-for-papers
+DESCRIPTION:International Communication Association Annual Conference\n国
+ 际传播学会年会\nhttps://www.icahdq.org/mpage/ICA27-calls-for-papers
+ \nSource: https://cdn.ymaws.com/www.icahdq.org/resource/resmgr/conference/
+ 2027/ica27_cfp.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ica-2027-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261102T170000Z
+DTEND:20261102T170000Z
+SUMMARY:⏰ ICA Annual Conference 2027 · Paper deadline
+DESCRIPTION:Paper submission\nhttps://www.icahdq.org/mpage/ICA27-calls-for-
+ papers
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ICA Annual Conference Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isa-wcs-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270711
+SUMMARY:ISA World Congress of Sociology 2027
+LOCATION:Gwangju\, South Korea
+URL:https://www.isa-sociology.org/isa-events/xxi-world-congress-of-sociolog
+ y
+DESCRIPTION:World Congress of Sociology of the International Sociological A
+ ssociation\n世界社会学大会\nhttps://www.isa-sociology.org/isa-event
+ s/xxi-world-congress-of-sociology\nSource: https://www.isa-sociology.org/i
+ sa-events/xxi-world-congress-of-sociology/faq
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isa-wcs-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261014T235900Z
+DTEND:20261014T235900Z
+SUMMARY:⏰ ISA World Congress of Sociology 2027 · Abstract deadline
+DESCRIPTION:Abstract submission\nhttps://www.isa-sociology.org/isa-events/x
+ xi-world-congress-of-sociology
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ISA World Congress of Sociology Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipsa-wc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270729
+SUMMARY:IPSA World Congress 2027
+LOCATION:Luiss Guido Carli University\, Rome\, Italy
+URL:https://wc2027.ipsa.org/
+DESCRIPTION:IPSA World Congress of Political Science\n世界政治学大会
+ \nhttps://wc2027.ipsa.org/\nSource: https://www.ipsa.org/na/news/mark-your
+ -calendar-ipsa2027-world-congress-24-28-july
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ipsa-wc-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261112T045900Z
+DTEND:20261112T045900Z
+SUMMARY:⏰ IPSA World Congress 2027 · Abstract deadline
+DESCRIPTION:Paper and closed-panel proposals (extended)\nhttps://wc2027.ips
+ a.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IPSA World Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asa-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270811
+SUMMARY:ASA Annual Meeting 2027
+LOCATION:Chicago\, United States
+URL:https://www.asanet.org/annual-meeting/2027-annual-meeting-overview/
+DESCRIPTION:American Sociological Association Annual Meeting\n美国社会
+ 学会年会\nhttps://www.asanet.org/annual-meeting/2027-annual-meeting-ov
+ erview/\nSource: https://www.asanet.org/annual-meeting/2027-annual-meeting
+ -overview/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asa-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270226T045900Z
+DTEND:20270226T045900Z
+SUMMARY:⏰ ASA Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Full paper or extended abstract submission\nhttps://www.asanet.
+ org/annual-meeting/2027-annual-meeting-overview/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASA Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:apa-convention-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270815
+SUMMARY:APA Convention 2027
+LOCATION:San Francisco\, United States
+URL:https://convention.apa.org/
+DESCRIPTION:American Psychological Association Convention\n美国心理学
+ 会年会\nhttps://convention.apa.org/\nSource: https://convention.apa.org
+ /proposals
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apa-convention-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270113T220000Z
+DTEND:20270113T220000Z
+SUMMARY:⏰ APA Convention 2027 · Abstract deadline
+DESCRIPTION:Proposal submission (all formats)\nhttps://convention.apa.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:APA Convention Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:apsa-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270906
+SUMMARY:APSA Annual Meeting 2027
+LOCATION:Washington DC\, United States
+URL:https://connect.apsanet.org/apsa2027/
+DESCRIPTION:American Political Science Association Annual Meeting & Exhibit
+ ion\n美国政治学会年会\nhttps://connect.apsanet.org/apsa2027/\nSour
+ ce: https://connect.apsanet.org/apsa2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apsa-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270114T075900Z
+DTEND:20270114T075900Z
+SUMMARY:⏰ APSA Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Proposal submission\nhttps://connect.apsanet.org/apsa2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:APSA Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lsa-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280108
+SUMMARY:LSA Annual Meeting 2028
+LOCATION:Washington DC\, United States
+URL:https://www.lsadc.org/content.asp?contentid=335
+DESCRIPTION:Linguistic Society of America Annual Meeting\n美国语言学
+ 会年会\nhttps://www.lsadc.org/content.asp?contentid=335\nSource: https:
+ //www.lsadc.org/content.asp?contentid=335
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aha-2028-2@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280110
+SUMMARY:AHA Annual Meeting 2028
+LOCATION:Seattle\, United States
+URL:https://www.historians.org/events/annual-meeting/future-meetings/
+DESCRIPTION:American Historical Association Annual Meeting\n美国历史学
+ 会年会\nhttps://www.historians.org/events/annual-meeting/future-meeting
+ s/\nSource: https://www.historians.org/events/annual-meeting/future-meetin
+ gs/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mla-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280110
+SUMMARY:MLA Annual Convention 2028
+LOCATION:Denver\, United States
+URL:https://www.mla.org/Events/Planning-a-Convention-Session/Future-Convent
+ ions
+DESCRIPTION:Modern Language Association Annual Convention\n美国现代语
+ 言协会年会\nhttps://www.mla.org/Events/Planning-a-Convention-Session/
+ Future-Conventions\nSource: https://www.mla.org/Events/Planning-a-Conventi
+ on-Session/Future-Conventions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isa-convention-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280305
+SUMMARY:ISA Annual Convention 2028
+LOCATION:New Orleans\, United States
+URL:https://www.isanet.org/Conferences/Upcoming
+DESCRIPTION:International Studies Association Annual Convention\n国际研
+ 究协会年会\nhttps://www.isanet.org/Conferences/Upcoming\nSource: http
+ s://www.isanet.org/Conferences/Upcoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aps-convention-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280529
+SUMMARY:APS Annual Convention 2028
+LOCATION:Washington DC\, United States
+URL:https://www.psychologicalscience.org/conventions/archive
+DESCRIPTION:Association for Psychological Science Annual Convention\n美国
+ 心理科学协会年会\nhttps://www.psychologicalscience.org/conventions
+ /archive\nSource: https://www.psychologicalscience.org/conventions/2026-ap
+ s-annual-convention/aps-2026-faqs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apa-convention-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280806
+SUMMARY:APA Convention 2028
+LOCATION:Chicago\, United States
+URL:https://convention.apa.org/attend/future-conventions
+DESCRIPTION:American Psychological Association Convention\n美国心理学
+ 会年会\nhttps://convention.apa.org/attend/future-conventions\nSource: h
+ ttps://convention.apa.org/attend/future-conventions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asa-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280811
+DTEND;VALUE=DATE:20280816
+SUMMARY:ASA Annual Meeting 2028
+LOCATION:Baltimore\, United States
+URL:https://www.asanet.org/annual-meeting/future-annual-meetings1/
+DESCRIPTION:American Sociological Association Annual Meeting\n美国社会
+ 学会年会\nhttps://www.asanet.org/annual-meeting/future-annual-meetings
+ 1/\nSource: https://www.asanet.org/annual-meeting/future-annual-meetings1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apsa-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280914
+DTEND;VALUE=DATE:20280918
+SUMMARY:APSA Annual Meeting 2028
+LOCATION:Denver\, United States
+URL:https://apsanet.org/events/upcoming-apsa-conferences/
+DESCRIPTION:American Political Science Association Annual Meeting & Exhibit
+ ion\n美国政治学会年会\nhttps://apsanet.org/events/upcoming-apsa-co
+ nferences/\nSource: https://apsanet.org/events/upcoming-apsa-conferences/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icap-2030@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300708
+DTEND;VALUE=DATE:20300713
+SUMMARY:ICAP 2030
+LOCATION:Zurich\, Switzerland
+URL:https://icap2030.org/
+DESCRIPTION:International Congress of Applied Psychology\n国际应用心
+ 理学大会\nhttps://icap2030.org/\nSource: https://www.iaapsy.org/icap
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

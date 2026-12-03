@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Refresh the bundled snapshot from the web build (run before a release).
+# The public data mirror (data/api/v1/) is refreshed separately: tools/update_mirror.sh
 set -euo pipefail
 APP="$(cd "$(dirname "$0")/.." && pwd)"
 WEB="${WEB:-$APP/../oioi-confmap}"

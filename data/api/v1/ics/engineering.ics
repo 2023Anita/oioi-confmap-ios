@@ -1,0 +1,360 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OiOi Academy//OiOi ConfMap//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OiOi ConfMap · Engineering
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:isscc-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260220
+SUMMARY:ISSCC 2026
+LOCATION:San Francisco\, United States
+URL:https://www.isscc.org/
+DESCRIPTION:IEEE International Solid-State Circuits Conference\n国际固
+ 态电路会议\nhttps://www.isscc.org/\nSource: https://www.isscc.org/s/i
+ sscc2026call_for_papers_final.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ofc-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260320
+SUMMARY:OFC 2026
+LOCATION:Los Angeles\, United States
+URL:https://www.ofcconference.org/
+DESCRIPTION:Optical Fiber Communication Conference and Exhibition\n光纤
+ 通信会议\nhttps://www.ofcconference.org/\nSource: https://www.ofcconfe
+ rence.org/news-media/news-releases/2026/ofc-2026-opens-next-week-in-los-an
+ geles-with-sold-out-exhibition-as-ai-driven-network-demand-fuels/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acc-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260530
+SUMMARY:ACC 2026
+LOCATION:New Orleans\, United States
+URL:https://acc2026.a2c2.org/
+DESCRIPTION:American Control Conference\n美国控制会议\nhttps://acc202
+ 6.a2c2.org/\nSource: https://acc2026.a2c2.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ims-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260613
+SUMMARY:IMS 2026
+LOCATION:Thomas M. Menino Convention and Exhibition Center\, Boston\, Unite
+ d States
+URL:https://ims-ieee.org/about-ims/past-and-future-ims
+DESCRIPTION:IEEE MTT-S International Microwave Symposium\n国际微波研
+ 讨会\nhttps://ims-ieee.org/about-ims/past-and-future-ims\nSource: https:
+ //ims-ieee.org/about-ims/past-and-future-ims
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vlsi-symposium-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260619
+SUMMARY:VLSI Symposium 2026
+LOCATION:Hilton Hawaiian Village\, Honolulu\, United States
+URL:https://archive.vlsisymposium.org/26web/overview-about/
+DESCRIPTION:Symposium on VLSI Technology and Circuits\nVLSI 技术与电路
+ 研讨会\nhttps://archive.vlsisymposium.org/26web/overview-about/\nSource
+ : https://archive.vlsisymposium.org/26web/overview-about/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-pes-gm-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260724
+SUMMARY:IEEE PES GM 2026
+LOCATION:Montréal\, Canada
+URL:https://pes-gm.org/2026-montreal/
+DESCRIPTION:IEEE Power & Energy Society General Meeting\nIEEE 电力与能
+ 源学会年会\nhttps://pes-gm.org/2026-montreal/\nSource: https://pes-gm
+ .org/2026-montreal/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecoc-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260925
+SUMMARY:ECOC 2026
+LOCATION:FYCMA\, Málaga\, Spain
+URL:https://www.ecoc2026.org/ECOC2026
+DESCRIPTION:European Conference on Optical Communication\n欧洲光通信
+ 会议\nhttps://www.ecoc2026.org/ECOC2026\nSource: https://www.ecoc2026.or
+ g/ECOC2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iedm-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261217
+SUMMARY:IEDM 2026
+LOCATION:San Francisco\, United States
+URL:https://ieee-iedm.org/
+DESCRIPTION:IEEE International Electron Devices Meeting\n国际电子器件
+ 会议\nhttps://ieee-iedm.org/\nSource: https://ieee-iedm.org/wp-content/u
+ ploads/2026/07/IEDM-2026-Call-for-Papers-FINAL.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iedm-2026-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260720T065900Z
+DTEND:20260720T065900Z
+SUMMARY:⏰ IEDM 2026 · Paper deadline
+DESCRIPTION:Paper submission (extended from July 16\, per ieee-iedm.org/sub
+ mission-details)\nhttps://ieee-iedm.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IEDM Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cdc-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261219
+SUMMARY:CDC 2026
+LOCATION:Hilton Hawaiian Village\, Honolulu\, United States
+URL:https://cdc2026.ieeecss.org/
+DESCRIPTION:IEEE Conference on Decision and Control\nIEEE 决策与控制
+ 会议\nhttps://cdc2026.ieeecss.org/\nSource: https://cdc2026.ieeecss.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isscc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270219
+SUMMARY:ISSCC 2027
+LOCATION:San Francisco\, United States
+URL:https://www.isscc.org/
+DESCRIPTION:IEEE International Solid-State Circuits Conference\n国际固
+ 态电路会议\nhttps://www.isscc.org/\nSource: https://www.isscc.org/cal
+ l-for-papers-overview-26
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isscc-2027-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20260909T190000Z
+DTEND:20260909T190000Z
+SUMMARY:⏰ ISSCC 2027 · Paper deadline
+DESCRIPTION:Paper submission (3:00 PM EDT)\nhttps://www.isscc.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ISSCC Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ofc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270312
+SUMMARY:OFC 2027
+LOCATION:Los Angeles\, United States
+URL:https://www.ofcconference.org/
+DESCRIPTION:Optical Fiber Communication Conference and Exhibition\n光纤
+ 通信会议\nhttps://www.ofcconference.org/\nSource: https://www.ofcconfe
+ rence.org/about/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ofc-2027-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261020T160000Z
+DTEND:20261020T160000Z
+SUMMARY:⏰ OFC 2027 · Paper deadline
+DESCRIPTION:Abstract and summary submission\, 12:00 noon ET (ofcconference.
+ org/submit-a-paper/author-timeline)\nhttps://www.ofcconference.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:OFC Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ims-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270529
+SUMMARY:IMS 2027
+LOCATION:Henry B. Gonzalez Convention Center\, San Antonio\, United States
+URL:https://ims-ieee.org/ims2027-sanantonio
+DESCRIPTION:IEEE MTT-S International Microwave Symposium\n国际微波研
+ 讨会\nhttps://ims-ieee.org/ims2027-sanantonio\nSource: https://ims-ieee.
+ org/ims2027-sanantonio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vlsi-symposium-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270625
+SUMMARY:VLSI Symposium 2027
+LOCATION:Kyoto\, Japan
+URL:https://www.vlsisymposium.org/
+DESCRIPTION:Symposium on VLSI Technology and Circuits\nVLSI 技术与电路
+ 研讨会\nhttps://www.vlsisymposium.org/\nSource: https://www.vlsisymposi
+ um.org/assets/pdf/VLSI2027_1stCFP.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vlsi-symposium-2027-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270125T145900Z
+DTEND:20270125T145900Z
+SUMMARY:⏰ VLSI Symposium 2027 · Paper deadline
+DESCRIPTION:Paper submission\nhttps://www.vlsisymposium.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:VLSI Symposium Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+SUMMARY:ACC 2027
+LOCATION:Philadelphia\, United States
+URL:https://acc2027.a2c2.org/
+DESCRIPTION:American Control Conference\n美国控制会议\nhttps://acc202
+ 7.a2c2.org/\nSource: https://acc2027.a2c2.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-pes-gm-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270730
+SUMMARY:IEEE PES GM 2027
+LOCATION:San Francisco\, United States
+URL:https://pes-gm.org/2027-san-francisco/
+DESCRIPTION:IEEE Power & Energy Society General Meeting\nIEEE 电力与能
+ 源学会年会\nhttps://pes-gm.org/2027-san-francisco/\nSource: https://p
+ es-gm.org/2027-san-francisco/2027-call-for-papers/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecoc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271015
+SUMMARY:ECOC 2027
+LOCATION:Milan\, Italy
+URL:https://www.ecocexhibition.com/future-dates/
+DESCRIPTION:European Conference on Optical Communication\n欧洲光通信
+ 会议\nhttps://www.ecocexhibition.com/future-dates/\nSource: https://www.
+ ecocexhibition.com/future-dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iedm-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271209
+SUMMARY:IEDM 2027
+LOCATION:San Francisco\, United States
+URL:https://ieee-iedm.org/about/future-conferences/
+DESCRIPTION:IEEE International Electron Devices Meeting\n国际电子器件
+ 会议\nhttps://ieee-iedm.org/about/future-conferences/\nSource: https://i
+ eee-iedm.org/about/future-conferences/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdc-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:CDC 2027
+LOCATION:Lisbon\, Portugal
+URL:https://cdc2027.ieeecss.org/
+DESCRIPTION:IEEE Conference on Decision and Control\nIEEE 决策与控制
+ 会议\nhttps://cdc2027.ieeecss.org/\nSource: https://cdc2027.ieeecss.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ofc-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280326
+DTEND;VALUE=DATE:20280331
+SUMMARY:OFC 2028
+LOCATION:Los Angeles\, United States
+URL:https://www.ofcconference.org/about/
+DESCRIPTION:Optical Fiber Communication Conference and Exhibition\n光纤
+ 通信会议\nhttps://www.ofcconference.org/about/\nSource: https://www.of
+ cconference.org/about/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ims-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280521
+DTEND;VALUE=DATE:20280527
+SUMMARY:IMS 2028
+LOCATION:Phoenix\, United States
+URL:https://ims-ieee.org/about-ims/past-and-future-ims
+DESCRIPTION:IEEE MTT-S International Microwave Symposium\n国际微波研
+ 讨会\nhttps://ims-ieee.org/about-ims/past-and-future-ims\nSource: https:
+ //ims-ieee.org/about-ims/past-and-future-ims
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vlsi-symposium-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280611
+DTEND;VALUE=DATE:20280616
+SUMMARY:VLSI Symposium 2028
+LOCATION:Hilton Hawaiian Village\, Honolulu\, United States
+URL:https://archive.vlsisymposium.org/26web/future-symposia/
+DESCRIPTION:Symposium on VLSI Technology and Circuits\nVLSI 技术与电路
+ 研讨会\nhttps://archive.vlsisymposium.org/26web/future-symposia/\nSourc
+ e: https://archive.vlsisymposium.org/26web/future-symposia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecoc-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280924
+DTEND;VALUE=DATE:20280929
+SUMMARY:ECOC 2028
+LOCATION:Rotterdam\, Netherlands
+URL:https://www.ecocexhibition.com/future-dates/
+DESCRIPTION:European Conference on Optical Communication\n欧洲光通信
+ 会议\nhttps://www.ecocexhibition.com/future-dates/\nSource: https://www.
+ ecocexhibition.com/future-dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iedm-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281202
+DTEND;VALUE=DATE:20281207
+SUMMARY:IEDM 2028
+LOCATION:San Francisco\, United States
+URL:https://ieee-iedm.org/about/future-conferences/
+DESCRIPTION:IEEE International Electron Devices Meeting\n国际电子器件
+ 会议\nhttps://ieee-iedm.org/about/future-conferences/\nSource: https://i
+ eee-iedm.org/about/future-conferences/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

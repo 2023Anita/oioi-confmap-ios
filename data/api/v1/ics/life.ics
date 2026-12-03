@@ -1,0 +1,746 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OiOi Academy//OiOi ConfMap//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OiOi ConfMap · Life Sciences
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bps-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260226
+SUMMARY:BPS Annual Meeting 2026
+LOCATION:Moscone Center\, San Francisco\, United States
+URL:https://www.biophysics.org/2026meeting
+DESCRIPTION:Biophysical Society Annual Meeting\n美国生物物理学会年
+ 会\nhttps://www.biophysics.org/2026meeting\nSource: https://www.biophysic
+ s.org/2026meeting/general-info
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asbmb-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260311
+SUMMARY:ASBMB Annual Meeting 2026
+LOCATION:National Harbor\, United States
+URL:https://www.asbmb.org/annual-meeting/2026
+DESCRIPTION:American Society for Biochemistry and Molecular Biology Annual 
+ Meeting\n美国生物化学与分子生物学学会年会\nhttps://www.asb
+ mb.org/annual-meeting/2026\nSource: https://www.asbmb.org/annual-meeting/2
+ 026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aai-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260420
+SUMMARY:AAI Annual Meeting 2026
+LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, United 
+ States
+URL:https://immunology2026.aai.org/
+DESCRIPTION:The American Association of Immunologists Annual Meeting (IMMUN
+ OLOGY2026\, IMMUNOLOGY2027\, ...)\n美国免疫学家协会年会\nhttps:/
+ /immunology2026.aai.org/\nSource: https://immunology2026.aai.org/faq/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asm-microbe-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260608
+SUMMARY:ASM Microbe 2026
+LOCATION:Washington DC\, United States
+URL:https://asm.org/events/asm-microbe/home
+DESCRIPTION:ASM Microbe\, the annual meeting of the American Society for Mi
+ crobiology\n美国微生物学会年会\nhttps://asm.org/events/asm-microb
+ e/home\nSource: https://asm.org/articles/2026/july/synthetic-biology-sheds
+ -light-on-microbial-evoluti
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eshg-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260617
+SUMMARY:ESHG Conference 2026
+LOCATION:Svenska Mässan\, Gothenburg\, Sweden
+URL:https://2026.eshg.org/
+DESCRIPTION:European Human Genetics Conference (European Society of Human G
+ enetics)\n欧洲人类遗传学会年会\nhttps://2026.eshg.org/\nSource: 
+ https://2026.eshg.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evolution-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260625
+SUMMARY:Evolution Meeting 2026
+LOCATION:Cleveland\, United States
+URL:https://www.systbio.org/evolution-2026.html
+DESCRIPTION:Evolution\, the joint annual meeting of the Society for the Stu
+ dy of Evolution\, the American Society of Naturalists and the Society of S
+ ystematic Biologists\n进化生物学联合年会\nhttps://www.systbio.org
+ /evolution-2026.html\nSource: https://www.systbio.org/meetings.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smbe-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260703
+SUMMARY:SMBE Annual Meeting 2026
+LOCATION:Tivoli Hotel & Congress Center\, Copenhagen\, Denmark
+URL:https://smbe2026.org/
+DESCRIPTION:Annual Meeting of the Society for Molecular Biology and Evoluti
+ on\n分子生物学与进化学会年会\nhttps://smbe2026.org/\nSource: h
+ ttps://smbe2026.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:febs-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260709
+SUMMARY:FEBS Congress 2026
+LOCATION:Maastricht\, Netherlands
+URL:https://2026.febscongress.org/
+DESCRIPTION:Congress of the Federation of European Biochemical Societies\n
+ 欧洲生物化学学会联合会大会\nhttps://2026.febscongress.org/\nS
+ ource: https://www.febs.org/announcements/the-50th-febs-congress-celebrate
+ s-scientific-excellence-and-looks-ahead-to-the-next-50-years/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fens-forum-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260711
+SUMMARY:FENS Forum 2026
+LOCATION:Fira Gran Via\, Barcelona\, Spain
+URL:https://fensforum.org/
+DESCRIPTION:FENS Forum of Neuroscience (Federation of European Neuroscience
+  Societies)\n欧洲神经科学学会联合会论坛\nhttps://fensforum.or
+ g/\nSource: https://www.fens.org/meetings/fens-forum/upcoming-fens-forums
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plant-biology-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260723
+SUMMARY:ASPB Plant Biology 2026
+LOCATION:Ottawa\, Canada
+URL:https://blog.aspb.org/aspb-presidents-update-plant-biology-2026-recap/
+DESCRIPTION:Plant Biology\, the annual meeting of the American Society of P
+ lant Biologists\n美国植物生物学家学会年会\nhttps://blog.aspb.o
+ rg/aspb-presidents-update-plant-biology-2026-recap/\nSource: https://aspb.
+ org/wp-content/uploads/2026/03/ASPB-26_ASPBNews-Q2_v3_Web.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esa-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260801
+SUMMARY:ESA Annual Meeting 2026
+LOCATION:Salt Palace Convention Center\, Salt Lake City\, United States
+URL:https://esa.org/saltlake2026/
+DESCRIPTION:Ecological Society of America Annual Meeting\n美国生态学
+ 会年会\nhttps://esa.org/saltlake2026/\nSource: https://esa.org/events/m
+ eetings/past-annual-meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ashg-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261025
+SUMMARY:ASHG Annual Meeting 2026
+LOCATION:Palais des Congrès de Montréal\, Montreal\, Canada
+URL:https://www.ashg.org/publications-news/press-releases/ashg-2026-press-r
+ egistration-announcement/
+DESCRIPTION:American Society of Human Genetics Annual Meeting\n美国人类
+ 遗传学会年会\nhttps://www.ashg.org/publications-news/press-releases/
+ ashg-2026-press-registration-announcement/\nSource: https://www.ashg.org/p
+ ublications-news/press-releases/ashg-2026-press-registration-announcement/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sfn-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261119
+SUMMARY:SfN Annual Meeting 2026
+LOCATION:Washington DC\, United States
+URL:https://www.sfn.org/meetings/neuroscience-2026
+DESCRIPTION:Society for Neuroscience Annual Meeting (Neuroscience 2026\, Ne
+ uroscience 2027\, ...)\n美国神经科学学会年会\nhttps://www.sfn.or
+ g/meetings/neuroscience-2026\nSource: https://www.sfn.org/meetings/neurosc
+ ience-2026/housing-and-travel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cellbio-2026@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261216
+SUMMARY:ASCB|EMBO Cell Bio 2026
+LOCATION:San Diego\, United States
+URL:https://www.ascb.org/cellbio2026/
+DESCRIPTION:Cell Bio\, the joint annual meeting of the American Society for
+  Cell Biology and EMBO\n美国细胞生物学会年会\nhttps://www.ascb.o
+ rg/cellbio2026/\nSource: https://www.ascb.org/cellbio2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bps-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270225
+SUMMARY:BPS Annual Meeting 2027
+LOCATION:Pennsylvania Convention Center\, Philadelphia\, United States
+URL:https://www.biophysics.org/2027meeting
+DESCRIPTION:Biophysical Society Annual Meeting\n美国生物物理学会年
+ 会\nhttps://www.biophysics.org/2027meeting\nSource: https://www.biophysic
+ s.org/upcoming-annual-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bps-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261002T035900Z
+DTEND:20261002T035900Z
+SUMMARY:⏰ BPS Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Abstracts (biophysics.org/faq-center/annual-meetings-faq)\nhttp
+ s://www.biophysics.org/2027meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:BPS Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bps-2027-abstract-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T045900Z
+DTEND:20270106T045900Z
+SUMMARY:⏰ BPS Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Late abstracts\, posters only\nhttps://www.biophysics.org/2027m
+ eeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:BPS Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asbmb-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270407
+SUMMARY:ASBMB Annual Meeting 2027
+LOCATION:John B. Hynes Veterans Memorial Convention Center\, Boston\, Unite
+ d States
+URL:https://www.asbmb.org/annual-meeting
+DESCRIPTION:American Society for Biochemistry and Molecular Biology Annual 
+ Meeting\n美国生物化学与分子生物学学会年会\nhttps://www.asb
+ mb.org/annual-meeting\nSource: https://www.asbmb.org/annual-meeting/genera
+ l-information/future-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aai-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270505
+SUMMARY:AAI Annual Meeting 2027
+LOCATION:Los Angeles\, United States
+URL:https://immunology2027.aai.org/
+DESCRIPTION:The American Association of Immunologists Annual Meeting (IMMUN
+ OLOGY2026\, IMMUNOLOGY2027\, ...)\n美国免疫学家协会年会\nhttps:/
+ /immunology2027.aai.org/\nSource: https://www.aai.org/Meetings/Future-AAI-
+ Annual-Meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aai-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261118T045900Z
+DTEND:20261118T045900Z
+SUMMARY:⏰ AAI Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Regular abstracts (immunology2027.aai.org/abstracts/abstract-su
+ bmission-guidelines)\nhttps://immunology2027.aai.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AAI Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aai-2027-abstract-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270128T045900Z
+DTEND:20270128T045900Z
+SUMMARY:⏰ AAI Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Late-breaking abstracts\nhttps://immunology2027.aai.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AAI Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eshg-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270616
+SUMMARY:ESHG Conference 2027
+LOCATION:Rotterdam\, Netherlands
+URL:https://2027.eshg.org/
+DESCRIPTION:European Human Genetics Conference (European Society of Human G
+ enetics)\n欧洲人类遗传学会年会\nhttps://2027.eshg.org/\nSource: 
+ https://2027.eshg.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eshg-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270204T225900Z
+DTEND:20270204T225900Z
+SUMMARY:⏰ ESHG Conference 2027 · Abstract deadline
+DESCRIPTION:Abstract submission\, 23:59 CET (2027.eshg.org/abstracts)\nhttp
+ s://2027.eshg.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESHG Conference Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:smbe-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270625
+SUMMARY:SMBE Annual Meeting 2027
+LOCATION:Québec City\, Canada
+URL:https://smbe2027.org/
+DESCRIPTION:Annual Meeting of the Society for Molecular Biology and Evoluti
+ on\n分子生物学与进化学会年会\nhttps://smbe2027.org/\nSource: h
+ ttps://smbe2027.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smbe-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270202T045900Z
+DTEND:20270202T045900Z
+SUMMARY:⏰ SMBE Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Abstract submission\, 23:59 Eastern Time (smbe2027.org/abstract
+ s)\nhttps://smbe2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SMBE Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asm-microbe-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270626
+SUMMARY:ASM Microbe 2027
+LOCATION:McCormick Place West\, Chicago\, United States
+URL:https://asm.org/events/asm-microbe/home
+DESCRIPTION:ASM Microbe\, the annual meeting of the American Society for Mi
+ crobiology\n美国微生物学会年会\nhttps://asm.org/events/asm-microb
+ e/home\nSource: https://asm.org/events/asm-microbe/home
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asm-microbe-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270120T190000Z
+DTEND:20270120T190000Z
+SUMMARY:⏰ ASM Microbe 2027 · Abstract deadline
+DESCRIPTION:Regular abstracts\, 2:00 p.m. ET\nhttps://asm.org/events/asm-mi
+ crobe/home
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASM Microbe Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evolution-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270630
+SUMMARY:Evolution Meeting 2027
+LOCATION:Puerto Rico Convention Center\, San Juan\, Puerto Rico
+URL:https://www.evolutionmeetings.org/
+DESCRIPTION:Evolution\, the joint annual meeting of the Society for the Stu
+ dy of Evolution\, the American Society of Naturalists and the Society of S
+ ystematic Biologists\n进化生物学联合年会\nhttps://www.evolutionme
+ etings.org/\nSource: https://www.evolutionmeetings.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:febs-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270708
+SUMMARY:FEBS Congress 2027
+LOCATION:Radisson Blu Latvija Conference & Spa Hotel\, Riga\, Latvia
+URL:https://febscongress.org/
+DESCRIPTION:Congress of the Federation of European Biochemical Societies\n
+ 欧洲生物化学学会联合会大会\nhttps://febscongress.org/\nSource
+ : https://febscongress.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:febs-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270301T225900Z
+DTEND:20270301T225900Z
+SUMMARY:⏰ FEBS Congress 2027 · Abstract deadline
+DESCRIPTION:Abstract submission\, 23:59 CET (febscongress.org/call-for-abst
+ racts)\nhttps://febscongress.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:FEBS Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fems-micro-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270709
+SUMMARY:FEMS MICRO 2027
+LOCATION:Ljubljana\, Slovenia
+URL:https://www.femsmicro.org/
+DESCRIPTION:FEMS MICRO Congress & Exhibition (Federation of European Microb
+ iological Societies)\n欧洲微生物学会联合会大会\nhttps://www.fe
+ msmicro.org/\nSource: https://fems-microbiology.org/opportunities/fems-mic
+ ro-2027-congress-exhibition/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fems-micro-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261215T225900Z
+DTEND:20261215T225900Z
+SUMMARY:⏰ FEMS MICRO 2027 · Abstract deadline
+DESCRIPTION:Abstract submission\, 23:59 CET\nhttps://www.femsmicro.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:FEMS MICRO Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esa-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270731
+SUMMARY:ESA Annual Meeting 2027
+LOCATION:Toronto\, Canada
+URL:https://esa.org/toronto2027/
+DESCRIPTION:Ecological Society of America Annual Meeting\n美国生态学
+ 会年会\nhttps://esa.org/toronto2027/\nSource: https://esa.org/toronto20
+ 27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esa-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270218T220000Z
+DTEND:20270218T220000Z
+SUMMARY:⏰ ESA Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Contributed abstracts (esa.org/toronto2027/program/important-da
+ tes)\; ESA states that all its annual meeting deadlines are 5:00 PM Easter
+ n.\nhttps://esa.org/toronto2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESA Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plant-biology-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270804
+SUMMARY:ASPB Plant Biology 2027
+LOCATION:Albuquerque\, United States
+URL:https://plantbiology.aspb.org/
+DESCRIPTION:Plant Biology\, the annual meeting of the American Society of P
+ lant Biologists\n美国植物生物学家学会年会\nhttps://plantbiolog
+ y.aspb.org/\nSource: https://plantbiology.aspb.org/hotel-and-travel/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eseb-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270821
+SUMMARY:ESEB Congress 2027
+LOCATION:Munich\, Germany
+URL:https://eseb2027.org/
+DESCRIPTION:Congress of the European Society for Evolutionary Biology\n欧
+ 洲进化生物学学会大会\nhttps://eseb2027.org/\nSource: https://ese
+ b2027.org/about-us/hub-information/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eseb-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270115T165900Z
+DTEND:20270115T165900Z
+SUMMARY:⏰ ESEB Congress 2027 · Abstract deadline
+DESCRIPTION:Abstract submission\, "4:59 pm GMT" as written on eseb2027.org/
+ abstracts\nhttps://eseb2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESEB Congress Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eci-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270909
+SUMMARY:ECI 2027
+LOCATION:Fortezza da Basso\, Florence\, Italy
+URL:https://eci2027.org/
+DESCRIPTION:European Congress of Immunology (European Federation of Immunol
+ ogical Societies)\n欧洲免疫学大会\nhttps://eci2027.org/\nSource: ht
+ tps://www.efis.org/events/eci
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iubmb-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270924
+SUMMARY:IUBMB Congress 2027
+LOCATION:Cape Town\, South Africa
+URL:https://www.iubmbcongress2027.co.za/
+DESCRIPTION:Congress of the International Union of Biochemistry and Molecul
+ ar Biology\n国际生物化学与分子生物学大会\nhttps://www.iubmbc
+ ongress2027.co.za/\nSource: https://www.iubmbcongress2027.co.za/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sfn-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271028
+SUMMARY:SfN Annual Meeting 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://www.sfn.org/meetings/neuroscience-2027
+DESCRIPTION:Society for Neuroscience Annual Meeting (Neuroscience 2026\, Ne
+ uroscience 2027\, ...)\n美国神经科学学会年会\nhttps://www.sfn.or
+ g/meetings/neuroscience-2027\nSource: https://www.sfn.org/meetings/neurosc
+ ience-2027/housing-and-travel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sfn-2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270525T210000Z
+DTEND:20270525T210000Z
+SUMMARY:⏰ SfN Annual Meeting 2027 · Abstract deadline
+DESCRIPTION:Abstract submission\, 5 p.m. EDT (sfn.org/meetings/neuroscience
+ -2027/general-information/dates-and-deadlines)\nhttps://www.sfn.org/meetin
+ gs/neuroscience-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SfN Annual Meeting Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ashg-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271031
+SUMMARY:ASHG Annual Meeting 2027
+LOCATION:Nashville\, United States
+URL:https://ashgmeeting.ashg.org/
+DESCRIPTION:American Society of Human Genetics Annual Meeting\n美国人类
+ 遗传学会年会\nhttps://ashgmeeting.ashg.org/\nSource: https://www.ash
+ g.org/meetings/future-past/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cellbio-2027@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271215
+SUMMARY:ASCB|EMBO Cell Bio 2027
+LOCATION:Philadelphia\, United States
+URL:https://www.ascb.org/meetings-events/future-ascb-meetings/
+DESCRIPTION:Cell Bio\, the joint annual meeting of the American Society for
+  Cell Biology and EMBO\n美国细胞生物学会年会\nhttps://www.ascb.o
+ rg/meetings-events/future-ascb-meetings/\nSource: https://www.ascb.org/mee
+ tings-events/future-ascb-meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bps-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280219
+DTEND;VALUE=DATE:20280224
+SUMMARY:BPS Annual Meeting 2028
+LOCATION:San Diego\, United States
+URL:https://www.biophysics.org/upcoming-annual-meetings
+DESCRIPTION:Biophysical Society Annual Meeting\n美国生物物理学会年
+ 会\nhttps://www.biophysics.org/upcoming-annual-meetings\nSource: https://
+ www.biophysics.org/upcoming-annual-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aai-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280505
+SUMMARY:AAI Annual Meeting 2028
+LOCATION:San Antonio\, United States
+URL:https://www.aai.org/Meetings/Future-AAI-Annual-Meetings
+DESCRIPTION:The American Association of Immunologists Annual Meeting (IMMUN
+ OLOGY2026\, IMMUNOLOGY2027\, ...)\n美国免疫学家协会年会\nhttps:/
+ /www.aai.org/Meetings/Future-AAI-Annual-Meetings\nSource: https://www.aai.
+ org/Meetings/Future-AAI-Annual-Meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eshg-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280617
+DTEND;VALUE=DATE:20280621
+SUMMARY:ESHG Conference 2028
+LOCATION:Helsinki\, Finland
+URL:https://www.eshg.org/conferences/future-eshg-meetings
+DESCRIPTION:European Human Genetics Conference (European Society of Human G
+ enetics)\n欧洲人类遗传学会年会\nhttps://www.eshg.org/conferences
+ /future-eshg-meetings\nSource: https://2027.eshg.org/myconference/e-litera
+ ture-and-future-meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evolution-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280624
+DTEND;VALUE=DATE:20280629
+SUMMARY:Evolution Meeting 2028
+LOCATION:Tacoma\, United States
+URL:https://www.evolutionmeetings.org/past--future-meetings.html
+DESCRIPTION:Evolution\, the joint annual meeting of the Society for the Stu
+ dy of Evolution\, the American Society of Naturalists and the Society of S
+ ystematic Biologists\n进化生物学联合年会\nhttps://www.evolutionme
+ etings.org/past--future-meetings.html\nSource: https://www.evolutionmeetin
+ gs.org/past--future-meetings.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:febs-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280701
+DTEND;VALUE=DATE:20280706
+SUMMARY:FEBS Congress 2028
+LOCATION:Belfast\, United Kingdom
+URL:https://www.febs.org/events/congress/
+DESCRIPTION:Congress of the Federation of European Biochemical Societies\n
+ 欧洲生物化学学会联合会大会\nhttps://www.febs.org/events/congr
+ ess/\nSource: https://www.febs.org/events/congress/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fens-forum-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280701
+DTEND;VALUE=DATE:20280706
+SUMMARY:FENS Forum 2028
+LOCATION:London\, United Kingdom
+URL:https://www.fens.org/news-activities/news/fens-forum-2028-see-you-in-lo
+ ndon
+DESCRIPTION:FENS Forum of Neuroscience (Federation of European Neuroscience
+  Societies)\n欧洲神经科学学会联合会论坛\nhttps://www.fens.org
+ /news-activities/news/fens-forum-2028-see-you-in-london\nSource: https://w
+ ww.fens.org/news-activities/news/fens-forum-2028-see-you-in-london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esa-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280806
+DTEND;VALUE=DATE:20280812
+SUMMARY:ESA Annual Meeting 2028
+LOCATION:Oregon Convention Center\, Portland\, United States
+URL:https://esa.org/events/meetings/future-esa-meetings/
+DESCRIPTION:Ecological Society of America Annual Meeting\n美国生态学
+ 会年会\nhttps://esa.org/events/meetings/future-esa-meetings/\nSource: h
+ ttps://esa.org/events/meetings/future-esa-meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ashg-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281025
+DTEND;VALUE=DATE:20281030
+SUMMARY:ASHG Annual Meeting 2028
+LOCATION:San Diego\, United States
+URL:https://www.ashg.org/meetings/future-past/
+DESCRIPTION:American Society of Human Genetics Annual Meeting\n美国人类
+ 遗传学会年会\nhttps://www.ashg.org/meetings/future-past/\nSource: ht
+ tps://www.ashg.org/meetings/future-past/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sfn-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281111
+DTEND;VALUE=DATE:20281116
+SUMMARY:SfN Annual Meeting 2028
+LOCATION:San Diego\, United States
+URL:https://www.sfn.org/meetings/past-and-future-sfn-meetings
+DESCRIPTION:Society for Neuroscience Annual Meeting (Neuroscience 2026\, Ne
+ uroscience 2027\, ...)\n美国神经科学学会年会\nhttps://www.sfn.or
+ g/meetings/past-and-future-sfn-meetings\nSource: https://www.sfn.org/meeti
+ ngs/past-and-future-sfn-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cellbio-2028@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281209
+DTEND;VALUE=DATE:20281214
+SUMMARY:ASCB|EMBO Cell Bio 2028
+LOCATION:Washington DC\, United States
+URL:https://www.ascb.org/meetings-events/future-ascb-meetings/
+DESCRIPTION:Cell Bio\, the joint annual meeting of the American Society for
+  Cell Biology and EMBO\n美国细胞生物学会年会\nhttps://www.ascb.o
+ rg/meetings-events/future-ascb-meetings/\nSource: https://www.ascb.org/mee
+ tings-events/future-ascb-meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibc-2029@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290721
+DTEND;VALUE=DATE:20290729
+SUMMARY:IBC 2029
+LOCATION:Cape Town\, South Africa
+URL:https://ibccapetown2029.co.za/
+DESCRIPTION:International Botanical Congress\n国际植物学大会\nhttps:
+ //ibccapetown2029.co.za/\nSource: https://ibccapetown2029.co.za/congress/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
