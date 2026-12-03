@@ -1,6 +1,6 @@
-# OiOi ConfMap · 会议地图 iOS — 上线状态（v1.0.0 (3) · TestFlight 内部测试）
+# OiOi ConfMap · 会议地图 iOS — 上线状态（v1.0.0 (4) · TestFlight 内部测试）
 
-更新：2026-12-03 CST。仅内部 TestFlight；**未提交 App Review、未开外部测试、未发布**。网页仓库 oioi-confmap 未推送（不归本仓库）。
+更新：2026-12-03 11:40 CST。仅内部 TestFlight；**未提交 App Review、未开外部测试、未发布**。网页仓库 oioi-confmap 未推送（不归本仓库）。
 
 ## 标识
 - ASC App「OiOi ConfMap」，Apple ID **6842254026**，SKU oioi-confmap，主语言 English (U.S.)，2026-12-03 浏览器创建；版本 1.0 处于 Prepare for Submission（未动，元数据/价格/隐私均未填）
@@ -11,6 +11,14 @@
   - fastlane 日志确认：主 App = IN_APP_PURCHASE（默认）, USERNOTIFICATIONS_TIMESENSITIVE, ICLOUD, APP_GROUPS；小组件 = IN_APP_PURCHASE, APP_GROUPS。未丢弃任何 entitlement。
 - Team Q363G77A3C；ASC API Key HVZY65836S，Issuer 73f0cdb5-90de-4e48-9354-549fdbba3611
 - iPhone + iPad，iOS 18+
+- 界面语言 6 种：中文（简体）/ English / 日本語 / 한국어 / Español / Français（CFBundleLocalizations + knownRegions 均含 6 种）
+
+## 多语言（build 4 起）
+- String Catalog：Localizable 164 键 × 6 语言、InfoPlist 3 键 × 6 语言；app 与小组件扩展共用同一个 Localizable.xcstrings（小组件、实时活动、通知、App Intents 文案都在里面）。ko/es/fr 在 tools/strings_table_more.py，`build_strings.py --check` 要求 6 种语言齐全、占位符一致、文件同步。
+- App Shortcuts 短语内联 6 种语言（Siri 按系统语言匹配）。学科名 ko/es/fr 来自 Core/Logic/Languages.swift 的 DisciplineNameTable（API 只有 zh/en/ja，API 有值时优先）；会议名保持原文，ko/es/fr 的会议全称用英文。
+- 切换：设置 → 显示 → 语言（跟随系统 + 6 种语言各以本语言显示），首启学科选择页右上角也有语言菜单。选择存 App Group `confmap.language`；Bundle.main 换类读所选 .lproj，根视图 `.id(language)` 重建并注入 `\.locale`（语言 + 设备地区），日期/星期/数字/国家名随之变化；同时重排已排程通知、强制刷新小组件、替换正在运行的实时活动；另写本 App 的 AppleLanguages，系统弹窗等下次启动跟随。
+- 解析逻辑在 Core（AppLanguage.resolve：显式选择优先，否则按设备首选语言匹配，zh-Hant 归为简体，其他回落英文），LanguageTests 8 个测试。
+- CI 新增检查：编译产物 ConfMap.app 与 ConfMapWidgets.appex 中 6 个 .lproj 的 Localizable、app 的 InfoPlist.strings 都存在（run 47026802722 全部 ok）。
 
 ## 仓库与 CI
 - 公开仓库 https://github.com/2023Anita/oioi-confmap-ios （本地 ios-app/ 即仓库根；作者 Lixin Yin <126993554+2023Anita@users.noreply.github.com>；代码 MIT（LICENSE），App 图标保留版权（ART_LICENSE.md），第三方数据/素材许可在 ConfMap/Resources/Licenses/）
@@ -20,20 +28,23 @@
 - **p12 secret 问题**：浏览器写入的 IOS_DIST_P12_A / _B 各自在第 2124 位之后多出 32 / 33 个字符（像是末尾被重打了一段）。tools/b64_diag.py 新增 `repair_runs`：用 DER 头算出真实长度（4248），每段各去掉一段连续字符，只接受 SHA-256 完全匹配的结果（日志出 ::warning::，不打印内容）。以后可重新保存这两个 secret 让警告消失。
 
 ## 提交 / 运行
-- 4ade886 v1 全部代码 + workflows（tag ios-v1.0.0）→ ec46e57 p12 结构诊断 → **e7b2287** p12 双段修复（tag **ios-v1.0.0-b2**）
+- 4ade886 v1 全部代码 + workflows（tag ios-v1.0.0）→ ec46e57 p12 结构诊断 → **e7b2287** p12 双段修复（tag **ios-v1.0.0-b2**）→ **1ef9f8b** 6 种界面语言 + App 内即时切换（tag **ios-v1.0.0-b3** → build 4）
 - CI 绿：run 47019829851（4ade886）——**模拟器 Debug 第一次编译即通过，0 条编译警告**（Xcode 26.6，macos-26 runner），39/39 单测通过；e7b2287 的 CI run 47020979192 也绿
 - TestFlight 成功：run **47020981473**（tag ios-v1.0.0-b2，CURRENT_PROJECT_VERSION=3），签名、Release 归档、导出、上传一次通过
 - 前 2 次 TestFlight 失败（47020467837、47020680111）都在解码 p12 证书步骤，不是代码
-- 编译期代码修改：**无**（Linux 上写的 Swift 在 Xcode 26.6 上直接通过）
+- 编译期代码修改：**无**（Linux 上写的 Swift 在 Xcode 26.6 上直接通过；1ef9f8b 也是一次通过）
+- 1ef9f8b：CI run 47026802722 绿（0 编译警告，47/47 单测，6 语言 lproj 检查通过）；TestFlight run 47027527973（CURRENT_PROJECT_VERSION=4）一次通过
 
 ## TestFlight（仅内部）
-- Build **1.0.0 (3)**（build id 3d68db33-784b-4959-9009-958613385f00，上传 2026-12-03 10:46 CST）：processing **VALID**，internal **IN_BETA_TESTING**（Ready to Test），已在内部组；external 为默认 READY_FOR_BETA_SUBMISSION，未提交。状态查询 run 47023869995
+- Build **1.0.0 (4)**（build id 3d91890c-b235-43f6-a6d3-6e594f1691c3，上传 2026-12-03 11:31 CST）：processing **VALID**，internal **IN_BETA_TESTING**，已在内部组（组 hasAccessToAllBuilds，自动加入；脚本显式添加返回“Cannot add internal group to a build”属正常）；external READY_FOR_BETA_SUBMISSION，未提交。状态查询 run 47028652082
+- Build 1.0.0 (3)（build id 3d68db33-784b-4959-9009-958613385f00，上传 2026-12-03 10:46 CST）：processing **VALID**，internal **IN_BETA_TESTING**（Ready to Test），已在内部组；external 为默认 READY_FOR_BETA_SUBMISSION，未提交。状态查询 run 47023869995
 - 上传警告 90725：用 iOS 26.5 SDK 构建；2027 年 4 月起上传/提交需 Xcode 27 / iOS 27 SDK
 - 内部组「Internal」（id e716a15f-c1a9-43ac-a924-334a21fcbfd6，hasAccessToAllBuilds = true）；测试员 Lixin Yin 524607986@qq.com 由 API 创建并加入
 - 状态查询：workflow_dispatch asc-testflight.yml（status 还会列出尚未成为 build 的 buildUploads）
 
 ## 已知问题 / 未验证
-- 未在真机/模拟器上看过运行效果：SceneKit 地球（贴图 V 方向/东西向、徽章投影对齐、帧率、大气着色器）、全息卡（光束终点、扫描显现、Metal 色差）、iOS 26 Liquid Glass 与 iOS 18 材质降级、iPad 布局、Dynamic Type、zh/en/ja 文案长度。
+- 未在真机/模拟器上看过运行效果：SceneKit 地球（贴图 V 方向/东西向、徽章投影对齐、帧率、大气着色器）、全息卡（光束终点、扫描显现、Metal 色差）、iOS 26 Liquid Glass 与 iOS 18 材质降级、iPad 布局、Dynamic Type、6 种语言文案长度（法/西语已加缩放/换行，未真机看）；App 内切换语言的实际效果（Bundle 换类 + `.id` 重建、全屏首启页重新呈现、TabView 标题）也未在设备上看过。
+- App Intents / Shortcuts 的标题与描述由系统按设备语言取（不跟 App 内选择）；Siri 短语 ko/es/fr 未实测。
 - 实时活动 / 灵动岛、小组件时间线、截稿通知送达（含 Time Sensitive）、iCloud KVS 两机同步、Spotlight、Siri 短语、分享图、EventKit 只写权限弹窗，都只验证了能编译和签名。
 - 单测只覆盖 Core（解码、时区、筛选、聚类、提醒/实时活动/时间线计划、收藏合并、小组件快照）。
 - CONFMAP_API_BASE 仍为默认值；网页 API 部署后若地址不同需改 Config/ConfMap.xcconfig。
