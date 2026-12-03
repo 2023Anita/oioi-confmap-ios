@@ -37,7 +37,7 @@ struct MineView: View {
 
     @ViewBuilder private var favorites: some View {
         HStack {
-            Text("收藏").font(DesignTokens.Typography.title)
+            Text("已收藏").font(DesignTokens.Typography.title)
             Text(verbatim: "\(model.favoriteIds.count)").font(DesignTokens.Typography.mono(15)).foregroundStyle(DesignTokens.Colors.muted)
             Spacer()
         }

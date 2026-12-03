@@ -136,6 +136,36 @@ struct DeadlineRowView: View {
     let disciplineName: String
     let disciplineColor: Color
 
+    private var chip: some View {
+        Text(verbatim: disciplineName)
+            .font(.system(size: 12, weight: .bold))
+            .lineLimit(1).minimumScaleFactor(0.8)
+            .padding(.horizontal, 7).padding(.vertical, 2)
+            .foregroundStyle(DesignTokens.Colors.onCyan)
+            .background(RoundedRectangle(cornerRadius: 7).fill(disciplineColor))
+            .fixedSize(horizontal: true, vertical: false)
+    }
+
+    private var typeLabel: some View {
+        Text(LocalizedStringKey(row.deadline.type.titleKey))
+            .font(.system(size: 13)).foregroundStyle(DesignTokens.Colors.muted)
+            .lineLimit(1).fixedSize(horizontal: true, vertical: false)
+    }
+
+    @ViewBuilder private var cityLabel: some View {
+        if let city = row.conference.city, city != "TBD" {
+            Text(verbatim: "· \(city)").font(.system(size: 13)).foregroundStyle(DesignTokens.Colors.muted)
+                .lineLimit(1).fixedSize(horizontal: true, vertical: false)
+        }
+    }
+
+    @ViewBuilder private var tzWarning: some View {
+        if row.deadline.tzUnknown {
+            Image(systemName: "exclamationmark.triangle.fill").font(.system(size: 11)).foregroundStyle(DesignTokens.Colors.warn)
+                .accessibilityLabel(Text("时区待核实"))
+        }
+    }
+
     var body: some View {
         let left = row.at.timeIntervalSince(now)
         let urgency = Urgency(secondsLeft: left)
@@ -148,21 +178,11 @@ struct DeadlineRowView: View {
                     .font(DesignTokens.Typography.rowTitle)
                     .foregroundStyle(DesignTokens.Colors.ink)
                     .lineLimit(1)
-                HStack(spacing: 6) {
-                    Text(verbatim: disciplineName)
-                        .font(.system(size: 12, weight: .bold))
-                        .padding(.horizontal, 7).padding(.vertical, 2)
-                        .foregroundStyle(DesignTokens.Colors.onCyan)
-                        .background(RoundedRectangle(cornerRadius: 7).fill(disciplineColor))
-                    Text(LocalizedStringKey(row.deadline.type.titleKey))
-                        .font(.system(size: 13)).foregroundStyle(DesignTokens.Colors.muted)
-                    if let city = row.conference.city, city != "TBD" {
-                        Text(verbatim: "· \(city)").font(.system(size: 13)).foregroundStyle(DesignTokens.Colors.muted).lineLimit(1)
-                    }
-                    if row.deadline.tzUnknown {
-                        Image(systemName: "exclamationmark.triangle.fill").font(.system(size: 11)).foregroundStyle(DesignTokens.Colors.warn)
-                            .accessibilityLabel(Text("时区待核实"))
-                    }
+                // One line, never wrapped mid-word: drop the city, then the deadline type, when the row is narrow.
+                ViewThatFits(in: .horizontal) {
+                    HStack(spacing: 6) { chip; typeLabel; cityLabel; tzWarning }
+                    HStack(spacing: 6) { chip; typeLabel; tzWarning }
+                    HStack(spacing: 6) { chip; tzWarning }
                 }
             }
             Spacer(minLength: 6)

@@ -51,6 +51,8 @@ jobs:
           B=com.oioiacademy.confmap
           FAV="acl27,ijcai27,naacl27,midl-2027,euroanaesthesia-2027,egu-2027"
           T() { perl -e 'alarm shift; exec @ARGV' "$@"; }   # per-command timeout
+          # warm-up launch: the first launch compiles the SceneKit/Metal shaders (the globe is blank until then)
+          T 60 xcrun simctl launch "$UDID" $B -confmap.qa.onboarded YES >/dev/null || true; sleep 25
           for lang in en zh-Hans ja ko es fr; do
             case $lang in en) loc=en_US;; zh-Hans) loc=zh_CN;; ja) loc=ja_JP;; ko) loc=ko_KR;; es) loc=es_MX;; fr) loc=fr_FR;; esac
             out="shots/${{ matrix.kind }}/$lang"; mkdir -p "$out"
@@ -62,7 +64,8 @@ jobs:
               sleep "$w"
               T 30 xcrun simctl io "$UDID" screenshot "$out/$n.png" || echo "screenshot failed"; }
             shot 01-globe 14
-            shot 02-card 14 -confmap.qa.open acl27
+            shot 02-card 12 -confmap.qa.open acl27
+            for k in b c d e; do sleep 1.2; T 30 xcrun simctl io "$UDID" screenshot "$out/02-card-$k.png" || true; done
             shot 03-deadlines 9 -confmap.qa.tab deadlines
             shot 04-mine 9 -confmap.qa.tab mine
             shot 05-disciplines 9 -confmap.qa.picker YES
