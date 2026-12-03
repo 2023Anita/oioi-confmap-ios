@@ -2,6 +2,12 @@
 
 更新：2026-12-03 12:20 CST。仅内部 TestFlight；**未提交 App Review、未开外部测试、未发布**。网页仓库 oioi-confmap 未推送（不归本仓库）。
 
+## 送审进度（续跑记录，2026-12-03 14:10 CST 起）
+- 已完成（前一个 worker）：ASC meta 步骤 run 47039099398（7 个商店语言 name/subtitle/描述/关键词/推广文本、支持/隐私 URL、类别 Reference/Education、年龄 4+、版权 2026 Lixin Yin、releaseType AFTER_APPROVAL、审核联系人与备注）；版本 1.0.0 PREPARE_FOR_SUBMISSION，当时挂 build 5；截图 0 张；无 reviewSubmission。
+- build 6（fd103b6, tag b5）、build 7（144fc6a, tag b6, TestFlight run 47046008212 success）已上传。
+- 浏览器（14:05）核对：App 隐私 Data Not Collected 已发布；免费；仅美国；Mac/Vision Pro 关；App Compliance 新声明“非受监管医疗器械”。
+- 待做：diag run 47046027613（build 7 代码）确认卡片不卡 → 截图 → shots → meta（挂 build 7）→ submit。
+
 ## 标识
 - ASC App「OiOi ConfMap」，Apple ID **6842254026**，SKU oioi-confmap，主语言 English (U.S.)，2026-12-03 浏览器创建；版本 1.0 处于 Prepare for Submission（未动，元数据/价格/隐私均未填）
 - Bundle ID（开发者门户浏览器注册，2026-12-03）：

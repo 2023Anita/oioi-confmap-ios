@@ -33,10 +33,18 @@ final class GlobeSceneController: NSObject, SCNSceneRendererDelegate {
     var autoRotate = true
     var reducedMotion = false
 
-    /// Country anchors to project: id → (lat, lon, weight).
-    var anchors: [(id: String, lat: Double, lon: Double, weight: Int)] = []
+    /// Country anchors to project: id → (lat, lon, weight). Set on the main thread, read on the render thread.
+    var anchors: [(id: String, lat: Double, lon: Double, weight: Int)] {
+        get { projLock.lock(); defer { projLock.unlock() }; return _anchors }
+        set { projLock.lock(); _anchors = newValue; projLock.unlock() }
+    }
+    private var _anchors: [(id: String, lat: Double, lon: Double, weight: Int)] = []
     /// Called on the main thread ~30×/s with projected anchors (view points).
     var onProjection: (([ProjectedBadge]) -> Void)?
+    /// Guards _anchors and the "a projection is already queued for the main thread" flag.
+    private let projLock = NSLock()
+    private var projectionQueued = false
+    private var stepQueued = false
 
     override init() {
         view = SCNView(frame: .zero, options: [SCNView.Option.preferredRenderingAPI.rawValue: SCNRenderingAPI.metal.rawValue])
@@ -228,15 +236,61 @@ final class GlobeSceneController: NSObject, SCNSceneRendererDelegate {
     }
 
     // MARK: Render loop (render thread)
+    //
+    // Projection of the country badges runs HERE, on SceneKit's render thread, where reading
+    // `.presentation` and calling projectPoint is cheap (the scene lock is already held). It used to run
+    // on the main thread, where every `.presentation` read waits for the render thread to finish a
+    // frame: with rendersContinuously at 60 fps the main thread spent nearly all its time blocked
+    // there, so SwiftUI animations (the hologram card's scan reveal) crawled and the card looked frozen.
+    // Main-thread work per frame is now only the orientation step, and both hops are coalesced so a
+    // busy main thread never builds up a queue.
 
     func renderer(_ renderer: SCNSceneRenderer, updateAtTime time: TimeInterval) {
         let dt = lastTime == 0 ? 1 / 60 : min(0.05, time - lastTime)
         lastTime = time
-        DispatchQueue.main.async { [weak self] in self?.step(dt: dt, time: time) }
+        projLock.lock()
+        let queue = !stepQueued
+        stepQueued = true
+        projLock.unlock()
+        guard queue else { return }
+        DispatchQueue.main.async { [weak self] in
+            guard let self else { return }
+            self.projLock.lock(); self.stepQueued = false; self.projLock.unlock()
+            self.step(dt: dt)
+        }
     }
 
-    private func step(dt: Double, time: TimeInterval) {
-        guard !interacting, !animatingTo else { project(time: time); return }
+    func renderer(_ renderer: SCNSceneRenderer, didApplyAnimationsAtTime time: TimeInterval) {
+        guard time - lastProjection > 1.0 / 30 else { return }
+        projLock.lock()
+        let list = _anchors
+        let busy = projectionQueued
+        if !busy { projectionQueued = true }
+        projLock.unlock()
+        guard !busy else { return }
+        lastProjection = time
+        let camWorld = cameraNode.presentation.worldPosition
+        let cam = Vec3(x: Double(camWorld.x), y: Double(camWorld.y), z: Double(camWorld.z))
+        let node = globe.presentation
+        var out: [ProjectedBadge] = []
+        out.reserveCapacity(list.count)
+        for a in list {
+            let v = GlobeMath.unitVector(lat: a.lat, lon: a.lon)
+            let w = node.convertPosition(SCNVector3(Float(v.x), Float(v.y), Float(v.z)), to: nil)
+            let wv = Vec3(x: Double(w.x), y: Double(w.y), z: Double(w.z))
+            let p = renderer.projectPoint(w)
+            out.append(ProjectedBadge(id: a.id, x: Double(p.x), y: Double(p.y), depth: Double(p.z), weight: a.weight,
+                                      visible: GlobeMath.isVisible(wv, camera: cam)))
+        }
+        DispatchQueue.main.async { [weak self] in
+            guard let self else { return }
+            self.projLock.lock(); self.projectionQueued = false; self.projLock.unlock()
+            self.onProjection?(out)
+        }
+    }
+
+    private func step(dt: Double) {
+        guard !interacting, !animatingTo else { return }
         var changed = false
         if abs(velocity.yaw) > 1e-4 || abs(velocity.pitch) > 1e-4 {
             yaw += velocity.yaw * dt
@@ -249,26 +303,6 @@ final class GlobeSceneController: NSObject, SCNSceneRendererDelegate {
             changed = true
         }
         if changed { applyOrientation() }
-        project(time: time)
-    }
-
-    private func project(time: TimeInterval) {
-        guard let onProjection, time - lastProjection > 1.0 / 30 else { return }
-        lastProjection = time
-        let camWorld = cameraNode.presentation.worldPosition
-        let cam = Vec3(x: Double(camWorld.x), y: Double(camWorld.y), z: Double(camWorld.z))
-        let node = globe.presentation
-        var out: [ProjectedBadge] = []
-        out.reserveCapacity(anchors.count)
-        for a in anchors {
-            let v = GlobeMath.unitVector(lat: a.lat, lon: a.lon)
-            let w = node.convertPosition(SCNVector3(Float(v.x), Float(v.y), Float(v.z)), to: nil)
-            let wv = Vec3(x: Double(w.x), y: Double(w.y), z: Double(w.z))
-            let p = view.projectPoint(w)
-            out.append(ProjectedBadge(id: a.id, x: Double(p.x), y: Double(p.y), depth: Double(p.z), weight: a.weight,
-                                      visible: GlobeMath.isVisible(wv, camera: cam)))
-        }
-        onProjection(out)
     }
 
     /// Screen point of a lat/lon right now (for the hologram beam), nil if on the far side.

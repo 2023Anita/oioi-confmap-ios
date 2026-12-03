@@ -45,7 +45,7 @@ jobs:
             lang=${c%%:*}; id=${c#*:}; n="$lang-$id"
             T 20 xcrun simctl terminate "$UDID" $B 2>/dev/null || true
             T 60 xcrun simctl launch "$UDID" $B -AppleLanguages "($lang)" -confmap.qa.onboarded YES -confmap.qa.open "$id" >/dev/null || true
-            sleep 10
+            sleep 5
             T 30 xcrun simctl io "$UDID" screenshot "out/$n-a.png" || true
             PID=$(pgrep -f "ConfMap.app/ConfMap" | head -1); echo "$n pid=$PID"
             if [ -n "$PID" ]; then T 40 sample "$PID" 3 -file "out/$n-sample.txt" >/dev/null 2>&1 || true; fi
