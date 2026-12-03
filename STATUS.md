@@ -27,9 +27,10 @@
 - 编译期代码修改：**无**（Linux 上写的 Swift 在 Xcode 26.6 上直接通过）
 
 ## TestFlight（仅内部）
-- Build **1.0.0 (3)**：见下方状态行
+- Build **1.0.0 (3)**（build id 3d68db33-784b-4959-9009-958613385f00，上传 2026-12-03 10:46 CST）：processing **VALID**，internal **IN_BETA_TESTING**（Ready to Test），已在内部组；external 为默认 READY_FOR_BETA_SUBMISSION，未提交。状态查询 run 47023869995
+- 上传警告 90725：用 iOS 26.5 SDK 构建；2027 年 4 月起上传/提交需 Xcode 27 / iOS 27 SDK
 - 内部组「Internal」（id e716a15f-c1a9-43ac-a924-334a21fcbfd6，hasAccessToAllBuilds = true）；测试员 Lixin Yin 524607986@qq.com 由 API 创建并加入
-- 状态查询：workflow_dispatch asc-testflight.yml
+- 状态查询：workflow_dispatch asc-testflight.yml（status 还会列出尚未成为 build 的 buildUploads）
 
 ## 已知问题 / 未验证
 - 未在真机/模拟器上看过运行效果：SceneKit 地球（贴图 V 方向/东西向、徽章投影对齐、帧率、大气着色器）、全息卡（光束终点、扫描显现、Metal 色差）、iOS 26 Liquid Glass 与 iOS 18 材质降级、iPad 布局、Dynamic Type、zh/en/ja 文案长度。
