@@ -119,7 +119,32 @@ targets:
         TARGETED_DEVICE_FAMILY: "1,2"
         CODE_SIGNING_ALLOWED: NO
 
+  # Promo-video UI flow (.github/workflows/promo-record.yml); not in the default test plan.
+  ConfMapUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - path: ConfMapUITests
+    dependencies:
+      - target: ConfMap
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.oioiacademy.confmap.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1,2"
+        TEST_TARGET_NAME: ConfMap
+
 schemes:
+  Promo:
+    build:
+      targets:
+        ConfMap: all
+        ConfMapUITests: [test]
+    test:
+      config: Debug
+      targets:
+        - ConfMapUITests
   ConfMap:
     build:
       targets:

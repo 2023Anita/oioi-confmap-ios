@@ -1,0 +1,58 @@
+name: Promo recording (manual)
+
+# Records the real app in the iPhone simulator while ConfMapUITests/PromoFlowUITests drives it.
+on:
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: unused (flow is zh-Hans)
+        default: zh-Hans
+
+jobs:
+  record:
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - run: brew install xcodegen && xcodegen generate && python3 tools/known_regions.py
+      - name: Boot simulator
+        run: |
+          DT=$(xcrun simctl list devicetypes -j | python3 -c "
+          import json,sys
+          names=['iPhone 17 Pro Max','iPhone 16 Pro Max']; d={x['name']:x['identifier'] for x in json.load(sys.stdin)['devicetypes']}
+          print(next(d[n] for n in names if n in d))")
+          RT=$(xcrun simctl list runtimes -j | python3 -c "import json,sys;r=[x for x in json.load(sys.stdin)['runtimes'] if x['isAvailable'] and x['platform']=='iOS'];r.sort(key=lambda x:[int(p) for p in x['version'].split('.')]);print(r[-1]['identifier'])")
+          UDID=$(xcrun simctl create Promo "$DT" "$RT")
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
+      - name: Build for testing
+        run: |
+          set -o pipefail
+          xcodebuild build-for-testing -project ConfMap.xcodeproj -scheme Promo -configuration Debug \
+            -destination "id=$UDID" -derivedDataPath build/DD CODE_SIGNING_ALLOWED=NO 2>&1 | grep -E "error:|warning: .*UITests|TEST BUILD|BUILD" || true
+          APP=$(find build/DD/Build/Products -name "ConfMap.app" -maxdepth 3 | head -1)
+          xcrun simctl install "$UDID" "$APP"
+          xcrun simctl privacy "$UDID" grant all com.oioiacademy.confmap || true
+      - name: Record
+        timeout-minutes: 25
+        run: |
+          mkdir -p promo
+          xcrun simctl io "$UDID" recordVideo --codec h264 --force promo/flow.mp4 &
+          REC=$!
+          sleep 2
+          date +%s.%N > promo/rec_start.txt
+          xcodebuild test-without-building -project ConfMap.xcodeproj -scheme Promo \
+            -destination "id=$UDID" -derivedDataPath build/DD -only-testing:ConfMapUITests/PromoFlowUITests/testPromoFlow \
+            2>&1 | tee promo/test.log | grep -E "PROMO|error|passed|failed" || true
+          date +%s.%N > promo/rec_end.txt
+          kill -INT $REC; wait $REC || true
+          ls -la promo
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: promo-recording
+          path: promo/
