@@ -1,6 +1,6 @@
 # OiOi ConfMap · 会议地图 iOS — 上线状态（v1.0.0 (5) · TestFlight 内部测试）
 
-更新：2026-12-03 12:25 CST。仅内部 TestFlight；**未提交 App Review、未开外部测试、未发布**。网页仓库 oioi-confmap 未推送（不归本仓库）。
+更新：2026-12-03 12:20 CST。仅内部 TestFlight；**未提交 App Review、未开外部测试、未发布**。网页仓库 oioi-confmap 未推送（不归本仓库）。
 
 ## 标识
 - ASC App「OiOi ConfMap」，Apple ID **6842254026**，SKU oioi-confmap，主语言 English (U.S.)，2026-12-03 浏览器创建；版本 1.0 处于 Prepare for Submission（未动，元数据/价格/隐私均未填）
@@ -45,6 +45,7 @@
 - 1ef9f8b：CI run 47026802722 绿（0 编译警告，47/47 单测，6 语言 lproj 检查通过）；TestFlight run 47027527973（CURRENT_PROJECT_VERSION=4）一次通过
 
 ## TestFlight（仅内部）
+- Build **1.0.0 (5)**（build id bec5a662-66e3-4079-9c58-36b513756c24，上传 2026-12-03 12:07 CST，12:14 成为 build）：processing **VALID**，internal **IN_BETA_TESTING**，已在内部组（hasAccessToAllBuilds 自动加入）；external READY_FOR_BETA_SUBMISSION，未提交。状态查询 run 47034252395（asc status 现在也列出最近 3 个 buildUploads）
 - Build **1.0.0 (4)**（build id 3d91890c-b235-43f6-a6d3-6e594f1691c3，上传 2026-12-03 11:31 CST）：processing **VALID**，internal **IN_BETA_TESTING**，已在内部组（组 hasAccessToAllBuilds，自动加入；脚本显式添加返回“Cannot add internal group to a build”属正常）；external READY_FOR_BETA_SUBMISSION，未提交。状态查询 run 47028652082
 - Build 1.0.0 (3)（build id 3d68db33-784b-4959-9009-958613385f00，上传 2026-12-03 10:46 CST）：processing **VALID**，internal **IN_BETA_TESTING**（Ready to Test），已在内部组；external 为默认 READY_FOR_BETA_SUBMISSION，未提交。状态查询 run 47023869995
 - 上传警告 90725：用 iOS 26.5 SDK 构建；2027 年 4 月起上传/提交需 Xcode 27 / iOS 27 SDK
