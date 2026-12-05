@@ -354,6 +354,15 @@ def step_release(aid):
     version(aid)
 
 
+def step_autorelease(aid):
+    """Set the current version to go live automatically once approved (owner OK required)."""
+    v = version(aid)
+    r = call("PATCH", f"/v1/appStoreVersions/{v['id']}", {"data": {"type": "appStoreVersions", "id": v["id"],
+             "attributes": {"releaseType": "AFTER_APPROVAL"}}})
+    print("AUTORELEASE:", bool(r))
+    version(aid)
+
+
 if __name__ == "__main__":
     steps = (sys.argv[1] if len(sys.argv) > 1 else "check").split(",")
     a = app()
