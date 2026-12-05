@@ -77,3 +77,7 @@
 - App Store 元数据、截图、隐私问卷（Data Not Collected 已发布）、隐私/支持页、价格（免费）与地区（仅美国，Mac/Vision Pro 关）、送审均已完成（见“送审进度”）。
 - App Compliance 中中国大陆的安全评估/AI 生成内容两项显示 Missing Info，只与中国大陆分发有关（未开）。
 - 内容权利声明为“拥有第三方内容所需权利”（App 用了 MIT/CC BY/公有领域数据，符合实际）。
+
+- watch（定时任务 5b9db346）：2026-12-05 19:19 CST run 47513791337 — 1.0.1 (10) WAITING_FOR_REVIEW；欧盟 27 国 AVAILABLE（已汇报用户）；1.0.2 未开始。
+- 2026-12-05 19:40 CST 用户同意撤回 1.0.1 (10)、改送 1.0.2 (11)：cancel 成功；同一 ASC 版本 53a9ce4f 改名 1.0.2、绑 build 11、七语 whatsNew（1.0.2 新功能+新图标），ReviewSubmission 24600e03 WAITING_FOR_REVIEW，AFTER_APPROVAL。commit 163de1a。
+- watch（定时任务 5b9db346）：2026-12-05 19:40 CST — 1.0.2 (11) WAITING_FOR_REVIEW（已告知用户送审）；欧盟 27 国 AVAILABLE（已汇报）。
