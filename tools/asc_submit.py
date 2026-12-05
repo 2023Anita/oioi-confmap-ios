@@ -117,7 +117,7 @@ def step_check(aid):
 def step_meta(aid):
     v = version(aid)
     st = v["attributes"].get("appVersionState") or v["attributes"].get("appStoreState")
-    if v["attributes"]["versionString"] != META["version"] and st != "PREPARE_FOR_SUBMISSION":
+    if v["attributes"]["versionString"] != META["version"] and st not in ("PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED"):
         sys.exit(f"Editable version is {v['attributes']['versionString']} ({st}), expected {META['version']}; run newversion first")
     vid = v["id"]  # an unsubmitted first version (e.g. the default "1.0") is renamed to META["version"] below
     b = build(aid)

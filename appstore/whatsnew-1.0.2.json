@@ -1,0 +1,9 @@
+{
+ "en-US": "Each conference card now shows when its details were last checked and links to the source. Spotted a mistake? Tap Report to tell us. You can also suggest a conference from Settings.",
+ "zh-Hans": "会议卡片现在显示数据核对日期和来源链接。发现错误可点「纠错」告诉我们；也可以在设置里推荐新会议。",
+ "ja": "会議カードに情報の確認日と出典リンクを表示するようになりました。誤りを見つけたら「修正を報告」から教えてください。設定から新しい会議を推薦することもできます。",
+ "ko": "학회 카드에 정보 확인 날짜와 출처 링크가 표시됩니다. 오류를 발견하면 '오류 신고'로 알려 주세요. 설정에서 새 학회를 추천할 수도 있습니다.",
+ "es-MX": "Cada tarjeta de congreso muestra cuándo se verificaron sus datos y un enlace a la fuente. ¿Viste un error? Toca Reportar. También puedes sugerir un congreso desde Ajustes.",
+ "es-ES": "Cada tarjeta de congreso muestra cuándo se verificaron sus datos y un enlace a la fuente. ¿Has visto un error? Toca Informar. También puedes sugerir un congreso desde Ajustes.",
+ "fr-FR": "Chaque fiche de congrès indique la date de vérification des données et un lien vers la source. Une erreur ? Touchez Signaler. Vous pouvez aussi proposer un congrès depuis Réglages."
+}
