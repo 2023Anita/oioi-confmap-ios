@@ -81,7 +81,9 @@ struct SettingsView: View {
                 }
 
                 Section {
-                    Button("报告数据错误") { openURL(reportURL()) }
+                    Button("推荐新会议") { openURL(IssueLinks.newConference()) }
+                    Button("报告数据错误") { openURL(IssueLinks.dataError(nil)) }
+                    Button("邮件联系开发者") { openURL(reportURL()) }
                     NavigationLink("隐私") { PrivacyView() }
                 } footer: {
                     VStack(alignment: .leading, spacing: 4) {

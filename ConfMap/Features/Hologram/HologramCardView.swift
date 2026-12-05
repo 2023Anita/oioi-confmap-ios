@@ -4,6 +4,7 @@
 // Liquid Glass on iOS 26 (glassCard), material fallback on iOS 18.
 
 import SwiftUI
+import StoreKit
 
 struct HologramOverlay: View {
     @Environment(AppModel.self) private var model
@@ -105,6 +106,7 @@ struct HologramOverlay: View {
 struct HologramCardContent: View {
     @Environment(AppModel.self) private var model
     @Environment(\.openURL) private var openURL
+    @Environment(\.requestReview) private var requestReview
     let conference: Conference
     var aberration: Double = 0
     var interactive: Bool = true
@@ -129,6 +131,7 @@ struct HologramCardContent: View {
             }
             if interactive { actions(c) }
             footer(c)
+            if interactive { provenance(c) }
         }
         .padding(22)
         .background {
@@ -268,6 +271,7 @@ struct HologramCardContent: View {
             HoloActionButton(title: fav ? "已收藏" : "收藏", icon: fav ? "star.fill" : "star", prominent: fav) {
                 model.toggleFavorite(c)
                 flash(fav ? "已取消收藏" : "已收藏，截稿前会提醒你")
+                if !fav { askForReviewIfDue() }
             }
             HoloActionButton(title: "加入日历", icon: "calendar.badge.plus") { calendarChoice = true }
             if let img = shareImage {
@@ -283,6 +287,36 @@ struct HologramCardContent: View {
             }
             .disabled(c.url == nil)
         }
+    }
+
+    /// Where the data comes from, when it was last checked, and a one-tap correction (GitHub issue form).
+    private func provenance(_ c: Conference) -> some View {
+        HStack(spacing: 12) {
+            if let d = c.checked, !d.isEmpty {
+                Label { Text("核对于 \(d)") } icon: { Image(systemName: "checkmark.seal") }
+            }
+            if let s = c.source, let u = URL(string: s) {
+                Button { openURL(u) } label: { Label { Text("来源") } icon: { Image(systemName: "link") } }
+                    .buttonStyle(.plain)
+            }
+            Spacer()
+            Button { openURL(IssueLinks.dataError(c)) } label: {
+                Label { Text("纠错") } icon: { Image(systemName: "exclamationmark.bubble") }
+            }
+            .buttonStyle(.plain)
+            .foregroundStyle(DesignTokens.Colors.cyan)
+        }
+        .font(.system(size: 12, weight: .semibold))
+        .foregroundStyle(DesignTokens.Colors.muted)
+        .lineLimit(1).minimumScaleFactor(0.8)
+    }
+
+    /// Asks once for a rating, after the third saved conference.
+    private func askForReviewIfDue() {
+        let key = "confmap.review.asked"
+        guard model.favoriteIds.count >= 3, !UserDefaults.standard.bool(forKey: key) else { return }
+        UserDefaults.standard.set(true, forKey: key)
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) { requestReview() }
     }
 
     private func footer(_ c: Conference) -> some View {

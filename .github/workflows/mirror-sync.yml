@@ -1,0 +1,26 @@
+name: Data mirror sync
+# 03:07 UTC daily (after the web repo's 02:23 sync). Copies public/api/v1 from 2023Anita/oioi-confmap
+# into data/api/v1 (the app's GitHub fallback source) and commits when it changed. Never goes backwards.
+on:
+  schedule:
+    - cron: "7 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: mirror, cancel-in-progress: false }
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone --depth 1 https://github.com/2023Anita/oioi-confmap.git /tmp/web
+      - run: WEB=/tmp/web tools/update_mirror.sh
+      - name: Commit if changed
+        run: |
+          git config user.name "oioi-confmap-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/api/v1
+          if git diff --cached --quiet; then echo "no change"; else
+            git commit -m "data: mirror sync from oioi-confmap"
+            git push
+          fi
