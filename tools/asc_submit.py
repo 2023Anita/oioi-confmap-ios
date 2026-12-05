@@ -363,6 +363,48 @@ def step_autorelease(aid):
     version(aid)
 
 
+EU_EEA = "AUT BEL BGR HRV CYP CZE DNK EST FIN FRA DEU GRC HUN IRL ITA LVA LTU LUX MLT NLD POL PRT ROU SVK SVN ESP SWE ISL LIE NOR".split()
+NEW_TERRITORIES = ["JPN", "KOR"] + EU_EEA + ["GBR", "CHE"]
+
+
+def _territories(aid):
+    av = call("GET", f"/v1/apps/{aid}/appAvailabilityV2")
+    if not av:
+        return None, []
+    out, url = [], f"/v2/appAvailabilities/{av['data']['id']}/territoryAvailabilities?limit=200&include=territory"
+    while url:
+        d = call("GET", url)
+        out += d["data"]
+        nxt = d.get("links", {}).get("next")
+        url = nxt.replace(API, "") if nxt else None
+    return av, out
+
+
+def _code(t):
+    return t["relationships"]["territory"]["data"]["id"]
+
+
+def step_territories(aid):
+    """List where the app is available, with any content status (e.g. TRADER_STATUS_NOT_PROVIDED)."""
+    av, ts = _territories(aid)
+    on = [t for t in ts if t["attributes"].get("available")]
+    print("AVAILABLE:", len(on), sorted(_code(t) for t in on))
+    for t in ts:
+        if _code(t) in NEW_TERRITORIES or t["attributes"].get("available"):
+            print(" ", _code(t), json.dumps(t["attributes"]))
+
+
+def step_addterr(aid):
+    """Make the app available in NEW_TERRITORIES (owner OK required: 2026-12-05 “一起”)."""
+    av, ts = _territories(aid)
+    for t in ts:
+        if _code(t) in NEW_TERRITORIES and not t["attributes"].get("available"):
+            r = call("PATCH", f"/v1/territoryAvailabilities/{t['id']}",
+                     {"data": {"type": "territoryAvailabilities", "id": t["id"], "attributes": {"available": True}}})
+            print("ENABLE", _code(t), bool(r))
+    step_territories(aid)
+
+
 if __name__ == "__main__":
     steps = (sys.argv[1] if len(sys.argv) > 1 else "check").split(",")
     a = app()
