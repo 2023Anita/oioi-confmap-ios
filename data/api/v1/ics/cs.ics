@@ -14388,8 +14388,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eacl27@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270315
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
 SUMMARY:EACL 2027
 LOCATION:Athens\, Greece
 URL:https://2027.eacl.org/
@@ -19721,6 +19721,32 @@ DESCRIPTION:SIGKDD Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:chase27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270806
+SUMMARY:CHASE 2027
+LOCATION:Chapel Hill\, United States
+URL:https://conferences.computer.org/chase2027/
+DESCRIPTION:IEEE/ACM Conference on Connected Health: Applications\, Systems
+  and Engineering Technologies\nhttps://conferences.computer.org/chase2027/
+ \nSource: https://conferences.computer.org/chase2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chase27-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270201T115900Z
+DTEND:20270201T115900Z
+SUMMARY:⏰ CHASE 2027 · Paper deadline
+DESCRIPTION:\nhttps://conferences.computer.org/chase2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CHASE Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:icml27@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270802
@@ -21174,12 +21200,27 @@ DESCRIPTION:European Conference on Artificial Intelligence\nhttps://ecai202
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ecai27-paper-0@confmap.oioi-academy.com
+UID:ecai27-abstract-0@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
-DTSTART:20270415T115900Z
-DTEND:20270415T115900Z
+DTSTART:20270427T115900Z
+DTEND:20270427T115900Z
+SUMMARY:⏰ ECAI 2027 · Abstract deadline
+DESCRIPTION:Main track\; phase 1 notification June 11\; author response Jun
+ e 26-30.\nhttps://ecai2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ECAI Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecai27-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270501T115900Z
+DTEND:20270501T115900Z
 SUMMARY:⏰ ECAI 2027 · Paper deadline
-DESCRIPTION:\nhttps://ecai2027.org/
+DESCRIPTION:Main track\; phase 1 notification June 11\; author response Jun
+ e 26-30.\nhttps://ecai2027.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
@@ -21919,19 +21960,6 @@ DESCRIPTION:ICMLA Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:chase27-paper-0@confmap.oioi-academy.com
-DTSTAMP:20260101T000000Z
-DTSTART:20270201T115900Z
-DTEND:20270201T115900Z
-SUMMARY:⏰ CHASE 2027 · Paper deadline
-DESCRIPTION:\nhttps://conferences.computer.org/chase2027/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:CHASE Paper deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:icwsm2027-paper-0@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART:20260516T115900Z
@@ -22021,6 +22049,34 @@ DESCRIPTION:USENIX Conference on File and Storage Technologies\nhttps://www
  .usenix.org/conference/fast28\nSource: https://www.usenix.org/conference/f
  ast28
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast28-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270317T115900Z
+DTEND:20270317T115900Z
+SUMMARY:⏰ FAST 2028 · Paper deadline
+DESCRIPTION:Spring deadline\; USENIX preliminary CFP\nhttps://www.usenix.or
+ g/conference/fast28
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:FAST Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fast28-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270908T115900Z
+DTEND:20270908T115900Z
+SUMMARY:⏰ FAST 2028 · Paper deadline
+DESCRIPTION:Fall deadline\; USENIX preliminary CFP\nhttps://www.usenix.org/
+ conference/fast28
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:FAST Paper deadline
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nsdi28@confmap.oioi-academy.com
