@@ -20785,6 +20785,76 @@ DESCRIPTION:EUSIPCO Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sstd27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270904
+SUMMARY:SSTD 2027
+LOCATION:Raleigh\, United States
+URL:https://sstdconf27.github.io/
+DESCRIPTION:International Symposium on Spatial and Temporal Data\nhttps://s
+ stdconf27.github.io/\nSource: https://sstdconf27.github.io/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sstd27-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261214T115900Z
+DTEND:20261214T115900Z
+SUMMARY:⏰ SSTD 2027 · Abstract deadline
+DESCRIPTION:Round 1\; Regular research papers\; extended from November 29 /
+  December 6\, 2026\; notification January 2027 (TBD)\nhttps://sstdconf27.g
+ ithub.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SSTD Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sstd27-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261220T115900Z
+DTEND:20261220T115900Z
+SUMMARY:⏰ SSTD 2027 · Paper deadline
+DESCRIPTION:Round 1\; Regular research papers\; extended from November 29 /
+  December 6\, 2026\; notification January 2027 (TBD)\nhttps://sstdconf27.g
+ ithub.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SSTD Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sstd27-abstract-2@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270405T115900Z
+DTEND:20270405T115900Z
+SUMMARY:⏰ SSTD 2027 · Abstract deadline
+DESCRIPTION:Round 2\; Regular research papers\; notification June 2027 (TBD
+ )\nhttps://sstdconf27.github.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SSTD Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sstd27-paper-3@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270412T115900Z
+DTEND:20270412T115900Z
+SUMMARY:⏰ SSTD 2027 · Paper deadline
+DESCRIPTION:Round 2\; Regular research papers\; notification June 2027 (TBD
+ )\nhttps://sstdconf27.github.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SSTD Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:intellisys27@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270902
@@ -21515,6 +21585,31 @@ DESCRIPTION:FTC Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:prcv27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:PRCV 2027
+LOCATION:Dunhuang\, China
+URL:https://www.prcv.cn/
+DESCRIPTION:Chinese Conference on Pattern Recognition and Computer Vision\n
+ https://www.prcv.cn/\nSource: https://www.prcv.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prcv27-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T155900Z
+DTEND:20270610T155900Z
+SUMMARY:⏰ PRCV 2027 · Paper deadline
+DESCRIPTION:\nhttps://www.prcv.cn/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:PRCV Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:securecomm27@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20271015
@@ -21746,6 +21841,44 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
 DESCRIPTION:UIST Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vis27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271113
+SUMMARY:IEEE VIS 2027
+LOCATION:Chicago\, United States
+URL:https://ieeevis.org/year/2027/welcome/
+DESCRIPTION:IEEE Visualization Conference\nhttps://ieeevis.org/year/2027/we
+ lcome/\nSource: https://ieeevis.org/year/2027/welcome/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vis27-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270322T115900Z
+DTEND:20270322T115900Z
+SUMMARY:⏰ IEEE VIS 2027 · Abstract deadline
+DESCRIPTION:\nhttps://ieeevis.org/year/2027/welcome/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IEEE VIS Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vis27-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270401T115900Z
+DTEND:20270401T115900Z
+SUMMARY:⏰ IEEE VIS 2027 · Paper deadline
+DESCRIPTION:\nhttps://ieeevis.org/year/2027/welcome/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IEEE VIS Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -22086,64 +22219,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
 DESCRIPTION:MoDELS Paper deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sstd27-abstract-0@confmap.oioi-academy.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T115900Z
-DTEND:20261214T115900Z
-SUMMARY:⏰ SSTD 2027 · Abstract deadline
-DESCRIPTION:Round 1\; Regular research papers\; extended from November 29 /
-  December 6\, 2026\; notification January 2027 (TBD)\nhttps://sstdconf27.g
- ithub.io/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:SSTD Abstract deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sstd27-paper-1@confmap.oioi-academy.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T115900Z
-DTEND:20261220T115900Z
-SUMMARY:⏰ SSTD 2027 · Paper deadline
-DESCRIPTION:Round 1\; Regular research papers\; extended from November 29 /
-  December 6\, 2026\; notification January 2027 (TBD)\nhttps://sstdconf27.g
- ithub.io/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:SSTD Paper deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sstd27-abstract-2@confmap.oioi-academy.com
-DTSTAMP:20260101T000000Z
-DTSTART:20270405T115900Z
-DTEND:20270405T115900Z
-SUMMARY:⏰ SSTD 2027 · Abstract deadline
-DESCRIPTION:Round 2\; Regular research papers\; notification June 2027 (TBD
- )\nhttps://sstdconf27.github.io/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:SSTD Abstract deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sstd27-paper-3@confmap.oioi-academy.com
-DTSTAMP:20260101T000000Z
-DTSTART:20270412T115900Z
-DTEND:20270412T115900Z
-SUMMARY:⏰ SSTD 2027 · Paper deadline
-DESCRIPTION:Round 2\; Regular research papers\; notification June 2027 (TBD
- )\nhttps://sstdconf27.github.io/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:SSTD Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
