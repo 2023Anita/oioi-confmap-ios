@@ -20398,8 +20398,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ets2027-abstract-0@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
-DTSTART:20261209T115900Z
-DTEND:20261209T115900Z
+DTSTART:20261216T115900Z
+DTEND:20261216T115900Z
 SUMMARY:⏰ ETS 2027 · Abstract deadline
 DESCRIPTION:Regular papers\; official CFP dates. Clock 23:59:59 and timezon
  e AoE are repository defaults\, not published cutoff precision.\nhttps://w
@@ -20413,8 +20413,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ets2027-paper-1@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
-DTSTART:20261216T115900Z
-DTEND:20261216T115900Z
+DTSTART:20261223T115900Z
+DTEND:20261223T115900Z
 SUMMARY:⏰ ETS 2027 · Paper deadline
 DESCRIPTION:Regular papers\; official CFP dates. Clock 23:59:59 and timezon
  e AoE are repository defaults\, not published cutoff precision.\nhttps://w
@@ -24605,6 +24605,31 @@ DESCRIPTION:ESEB Congress Abstract deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:uai27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270820
+SUMMARY:UAI 2027
+LOCATION:Toronto\, Canada
+URL:https://www.auai.org/uai2027/
+DESCRIPTION:Conference on Uncertainty in Artificial Intelligence\nhttps://w
+ ww.auai.org/uai2027/\nSource: https://www.auai.org/uai2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uai27-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270227T115900Z
+DTEND:20270227T115900Z
+SUMMARY:⏰ UAI 2027 · Paper deadline
+DESCRIPTION:\nhttps://www.auai.org/uai2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:UAI Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:icdar2027@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270818
@@ -24846,6 +24871,32 @@ URL:https://recsys.acm.org/recsys27/
 DESCRIPTION:ACM Conference on Recommender Systems\nhttps://recsys.acm.org/r
  ecsys27/\nSource: https://recsys.acm.org/recsys27/
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:recsys27-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270402T115900Z
+DTEND:20270402T115900Z
+SUMMARY:⏰ RecSys 2027 · Abstract deadline
+DESCRIPTION:\nhttps://recsys.acm.org/recsys27/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:RecSys Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recsys27-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270409T115900Z
+DTEND:20270409T115900Z
+SUMMARY:⏰ RecSys 2027 · Paper deadline
+DESCRIPTION:\nhttps://recsys.acm.org/recsys27/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:RecSys Paper deadline
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb27@confmap.oioi-academy.com
@@ -25184,6 +25235,19 @@ DESCRIPTION:International Conference on Artificial Neural Networks\nhttps:/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:icann2027-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270317T115900Z
+DTEND:20270317T115900Z
+SUMMARY:⏰ ICANN 2027 · Paper deadline
+DESCRIPTION:\nhttps://e-nns.org/icann2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ICANN Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ecaf27@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270825
@@ -25344,6 +25408,32 @@ DESCRIPTION:European Conference on Machine Learning and 25th Principles and
   Practice of Knowledge Discovery in Databases\nhttps://ecmlpkdd.org/2027/\
  nSource: https://ecmlpkdd.org/2027/
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecmlpkdd2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270306T115900Z
+DTEND:20270306T115900Z
+SUMMARY:⏰ ECML-PKDD 2027 · Abstract deadline
+DESCRIPTION:Research track\nhttps://ecmlpkdd.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ECML-PKDD Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecmlpkdd2027-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270313T115900Z
+DTEND:20270313T115900Z
+SUMMARY:⏰ ECML-PKDD 2027 · Paper deadline
+DESCRIPTION:Research track\nhttps://ecmlpkdd.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ECML-PKDD Paper deadline
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eusipco27@confmap.oioi-academy.com
