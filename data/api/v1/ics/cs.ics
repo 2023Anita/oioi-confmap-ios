@@ -19283,8 +19283,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fse27-paper-0@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
-DTSTART:20261003T115900Z
-DTEND:20261003T115900Z
+DTSTART:20261004T115900Z
+DTEND:20261004T115900Z
 SUMMARY:⏰ FSE 2027 · Paper deadline
 DESCRIPTION:\nhttps://conf.researchr.org/home/fse-2027
 BEGIN:VALARM
@@ -20005,6 +20005,76 @@ DESCRIPTION:Symposium On Usable Privacy and Security\nhttps://www.usenix.or
  g/conference/soups2027\nSource: https://www.usenix.org/conference/soups202
  7
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sstd27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270812
+SUMMARY:SSTD 2027
+LOCATION:Raleigh\, United States
+URL:https://sstdconf27.github.io/
+DESCRIPTION:International Symposium on Spatial and Temporal Data\nhttps://s
+ stdconf27.github.io/\nSource: https://sstdconf27.github.io/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sstd27-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261214T115900Z
+DTEND:20261214T115900Z
+SUMMARY:⏰ SSTD 2027 · Abstract deadline
+DESCRIPTION:Round 1\; Regular research papers\; extended from November 29 /
+  December 6\, 2026\; notification January 2027 (TBD)\nhttps://sstdconf27.g
+ ithub.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SSTD Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sstd27-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261220T115900Z
+DTEND:20261220T115900Z
+SUMMARY:⏰ SSTD 2027 · Paper deadline
+DESCRIPTION:Round 1\; Regular research papers\; extended from November 29 /
+  December 6\, 2026\; notification January 2027 (TBD)\nhttps://sstdconf27.g
+ ithub.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SSTD Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sstd27-abstract-2@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270405T115900Z
+DTEND:20270405T115900Z
+SUMMARY:⏰ SSTD 2027 · Abstract deadline
+DESCRIPTION:Round 2\; Regular research papers\; notification June 2027 (TBD
+ )\nhttps://sstdconf27.github.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SSTD Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sstd27-paper-3@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270412T115900Z
+DTEND:20270412T115900Z
+SUMMARY:⏰ SSTD 2027 · Paper deadline
+DESCRIPTION:Round 2\; Regular research papers\; notification June 2027 (TBD
+ )\nhttps://sstdconf27.github.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SSTD Paper deadline
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uss27@confmap.oioi-academy.com
@@ -20875,76 +20945,6 @@ DESCRIPTION:EUSIPCO Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sstd27@confmap.oioi-academy.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270901
-DTEND;VALUE=DATE:20270904
-SUMMARY:SSTD 2027
-LOCATION:Raleigh\, United States
-URL:https://sstdconf27.github.io/
-DESCRIPTION:International Symposium on Spatial and Temporal Data\nhttps://s
- stdconf27.github.io/\nSource: https://sstdconf27.github.io/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sstd27-abstract-0@confmap.oioi-academy.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T115900Z
-DTEND:20261214T115900Z
-SUMMARY:⏰ SSTD 2027 · Abstract deadline
-DESCRIPTION:Round 1\; Regular research papers\; extended from November 29 /
-  December 6\, 2026\; notification January 2027 (TBD)\nhttps://sstdconf27.g
- ithub.io/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:SSTD Abstract deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sstd27-paper-1@confmap.oioi-academy.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T115900Z
-DTEND:20261220T115900Z
-SUMMARY:⏰ SSTD 2027 · Paper deadline
-DESCRIPTION:Round 1\; Regular research papers\; extended from November 29 /
-  December 6\, 2026\; notification January 2027 (TBD)\nhttps://sstdconf27.g
- ithub.io/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:SSTD Paper deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sstd27-abstract-2@confmap.oioi-academy.com
-DTSTAMP:20260101T000000Z
-DTSTART:20270405T115900Z
-DTEND:20270405T115900Z
-SUMMARY:⏰ SSTD 2027 · Abstract deadline
-DESCRIPTION:Round 2\; Regular research papers\; notification June 2027 (TBD
- )\nhttps://sstdconf27.github.io/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:SSTD Abstract deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sstd27-paper-3@confmap.oioi-academy.com
-DTSTAMP:20260101T000000Z
-DTSTART:20270412T115900Z
-DTEND:20270412T115900Z
-SUMMARY:⏰ SSTD 2027 · Paper deadline
-DESCRIPTION:Round 2\; Regular research papers\; notification June 2027 (TBD
- )\nhttps://sstdconf27.github.io/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:SSTD Paper deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:intellisys27@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270902
@@ -21189,6 +21189,44 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
 DESCRIPTION:CSFW Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270916
+SUMMARY:ESORICS 2027
+LOCATION:Vienna\, Austria
+URL:https://www.esorics2027.org/
+DESCRIPTION:European Symposium on Research in Computer Security\nhttps://ww
+ w.esorics2027.org/\nSource: https://www.esorics2027.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics27-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270109T115900Z
+DTEND:20270109T115900Z
+SUMMARY:⏰ ESORICS 2027 · Paper deadline
+DESCRIPTION:Winter\nhttps://www.esorics2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESORICS Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics27-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270421T115900Z
+DTEND:20270421T115900Z
+SUMMARY:⏰ ESORICS 2027 · Paper deadline
+DESCRIPTION:Spring\nhttps://www.esorics2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ESORICS Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
