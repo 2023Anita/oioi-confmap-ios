@@ -22430,6 +22430,75 @@ DESCRIPTION:IEEE International Conference on Acoustics\, Speech\, and Signa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pods28@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280617
+DTEND;VALUE=DATE:20280624
+SUMMARY:PODS 2028
+LOCATION:Seoul\, South Korea
+URL:https://2028.sigmod.org/calls/pods-research/
+DESCRIPTION:ACM Symposium on Principles of Database Systems\nhttps://2028.s
+ igmod.org/calls/pods-research/\nSource: https://2028.sigmod.org/calls/pods
+ -research/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pods28-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270527T115900Z
+DTEND:20270527T115900Z
+SUMMARY:⏰ PODS 2028 · Abstract deadline
+DESCRIPTION:First Submission Cycle\nhttps://2028.sigmod.org/calls/pods-rese
+ arch/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:PODS Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pods28-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T115900Z
+DTEND:20270603T115900Z
+SUMMARY:⏰ PODS 2028 · Paper deadline
+DESCRIPTION:First Submission Cycle\nhttps://2028.sigmod.org/calls/pods-rese
+ arch/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:PODS Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pods28-abstract-2@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271202T115900Z
+DTEND:20271202T115900Z
+SUMMARY:⏰ PODS 2028 · Abstract deadline
+DESCRIPTION:Second Submission Cycle\nhttps://2028.sigmod.org/calls/pods-res
+ earch/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:PODS Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pods28-paper-3@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271209T115900Z
+DTEND:20271209T115900Z
+SUMMARY:⏰ PODS 2028 · Paper deadline
+DESCRIPTION:Second Submission Cycle\nhttps://2028.sigmod.org/calls/pods-res
+ earch/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:PODS Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sigmod28@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20280617
