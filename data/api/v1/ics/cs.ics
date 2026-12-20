@@ -16832,7 +16832,7 @@ BEGIN:VEVENT
 UID:ets2027@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270524
-DTEND;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270528
 SUMMARY:ETS 2027
 LOCATION:London\, United Kingdom
 URL:https://www.ets2027.co.uk/
@@ -21867,6 +21867,49 @@ DESCRIPTION:International Symposium on Software Reliability Engineering\nht
  tps://conf.researchr.org/home/issre-2027\nSource: https://conf.researchr.o
  rg/home/issre-2027
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ase27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271029
+SUMMARY:ASE 2027
+LOCATION:El Paso\, United States
+URL:https://conf.researchr.org/home/ase-2027
+DESCRIPTION:International Conference on Automated Software Engineering\nhtt
+ ps://conf.researchr.org/home/ase-2027\nSource: https://conf.researchr.org/
+ home/ase-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ase27-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270305T115900Z
+DTEND:20270305T115900Z
+SUMMARY:⏰ ASE 2027 · Abstract deadline
+DESCRIPTION:Early rejection May 19. Initial notification June 10. Major rev
+ ision due July 8 with final notification July 27.\nhttps://conf.researchr.
+ org/home/ase-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASE Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ase27-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270311T115900Z
+DTEND:20270311T115900Z
+SUMMARY:⏰ ASE 2027 · Paper deadline
+DESCRIPTION:Early rejection May 19. Initial notification June 10. Major rev
+ ision due July 8 with final notification July 27.\nhttps://conf.researchr.
+ org/home/ase-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ASE Paper deadline
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iswc27@confmap.oioi-academy.com
