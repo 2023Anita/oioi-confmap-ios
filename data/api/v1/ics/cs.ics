@@ -20020,6 +20020,34 @@ DESCRIPTION:Symposium On Usable Privacy and Security\nhttps://www.usenix.or
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:soups27-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270219T115900Z
+DTEND:20270219T115900Z
+SUMMARY:⏰ SOUPS 2027 · Abstract deadline
+DESCRIPTION:Mandatory paper registration requires title and abstract\, not 
+ a PDF.\nhttps://www.usenix.org/conference/soups2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SOUPS Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soups27-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270226T115900Z
+DTEND:20270226T115900Z
+SUMMARY:⏰ SOUPS 2027 · Paper deadline
+DESCRIPTION:Mandatory paper registration requires title and abstract\, not 
+ a PDF.\nhttps://www.usenix.org/conference/soups2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SOUPS Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sstd27@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270809
