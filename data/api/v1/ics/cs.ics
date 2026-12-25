@@ -15562,7 +15562,7 @@ BEGIN:VEVENT
 UID:eurosys2027@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270419
-DTEND;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270423
 SUMMARY:EuroSys 2027
 LOCATION:Rabat\, Morocco
 URL:https://2027.eurosys.org/
@@ -21101,6 +21101,31 @@ DESCRIPTION:International Conference on Concurrency Theory\nhttps://www.cs.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:clef27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270911
+SUMMARY:CLEF 2027
+LOCATION:Bucharest\, Romania
+URL:https://clef2027.clef-initiative.eu/
+DESCRIPTION:Conference and Labs of the Evaluation Forum\nhttps://clef2027.c
+ lef-initiative.eu/\nSource: https://clef2027.clef-initiative.eu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:clef27-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270519T115900Z
+DTEND:20270519T115900Z
+SUMMARY:⏰ CLEF 2027 · Paper deadline
+DESCRIPTION:\nhttps://clef2027.clef-initiative.eu/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CLEF Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:icsme27@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270907
@@ -21294,18 +21319,6 @@ ACTION:DISPLAY
 TRIGGER:-P3D
 DESCRIPTION:IJCB Paper deadline
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:clef27@confmap.oioi-academy.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270914
-DTEND;VALUE=DATE:20270918
-SUMMARY:CLEF 2027
-LOCATION:Bucharest\, Romania
-URL:https://clef2027.clef-initiative.eu/
-DESCRIPTION:Conference and Labs of the Evaluation Forum\nhttps://clef2027.c
- lef-initiative.eu/\nSource: https://clef2027.clef-initiative.eu/
-TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mobilehci27@confmap.oioi-academy.com
@@ -21910,6 +21923,18 @@ DESCRIPTION:MobiCom Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:er27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+SUMMARY:ER 2027
+LOCATION:Guimarães\, Portugal
+URL:https://er2027.dsi.uminho.pt/
+DESCRIPTION:International Conference on Conceptual Modeling\nhttps://er2027
+ .dsi.uminho.pt/\nSource: https://er2027.dsi.uminho.pt/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:issre27@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20271019
@@ -22080,6 +22105,31 @@ ACTION:DISPLAY
 TRIGGER:-P3D
 DESCRIPTION:UIST Paper deadline
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cikm27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271106
+SUMMARY:CIKM 2027
+LOCATION:International Convention Centre Sydney\, Sydney\, Australia
+URL:https://cikm2027.org/
+DESCRIPTION:ACM International Conference on Information and Knowledge Manag
+ ement\nhttps://cikm2027.org/\nSource: https://cikm2027.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wise27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271106
+SUMMARY:WISE 2027
+LOCATION:Hangzhou\, China
+URL:https://www.wise-conferences.org/2027/index.html
+DESCRIPTION:International Conference on Web Information Systems Engineering
+ \nhttps://www.wise-conferences.org/2027/index.html\nSource: https://www.wi
+ se-conferences.org/2027/index.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vis27@confmap.oioi-academy.com
