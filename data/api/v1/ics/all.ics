@@ -24191,6 +24191,32 @@ DESCRIPTION:SIGKDD Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sigkdd27-abstract-2@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T115900Z
+DTEND:20270119T115900Z
+SUMMARY:⏰ SIGKDD 2027 · Abstract deadline
+DESCRIPTION:2nd round of 2 total rounds\nhttps://kdd2027.kdd.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SIGKDD Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sigkdd27-paper-3@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270126T115900Z
+DTEND:20270126T115900Z
+SUMMARY:⏰ SIGKDD 2027 · Paper deadline
+DESCRIPTION:2nd round of 2 total rounds\nhttps://kdd2027.kdd.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SIGKDD Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:chase27@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270802
@@ -24738,6 +24764,31 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
 DESCRIPTION:UAI Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conll27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270820
+SUMMARY:CoNLL 2027
+LOCATION:Kyoto\, Japan
+URL:https://conll.org/
+DESCRIPTION:Conference on Computational Natural Language Learning\nhttps://
+ conll.org/\nSource: https://conll.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:conll27-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270319T115900Z
+DTEND:20270319T115900Z
+SUMMARY:⏰ CoNLL 2027 · Paper deadline
+DESCRIPTION:\nhttps://conll.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CoNLL Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -25740,19 +25791,6 @@ DESCRIPTION:CHES Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:concur27@confmap.oioi-academy.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270906
-DTEND;VALUE=DATE:20270911
-SUMMARY:CONCUR 2027
-LOCATION:Lucca\, Italy
-URL:https://www.cs.vu.nl/~wanf/profactivities.html
-DESCRIPTION:International Conference on Concurrency Theory\nhttps://www.cs.
- vu.nl/~wanf/profactivities.html\nSource: https://www.cs.vu.nl/~wanf/profac
- tivities.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:clef27@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270907
@@ -25776,6 +25814,19 @@ ACTION:DISPLAY
 TRIGGER:-P3D
 DESCRIPTION:CLEF Paper deadline
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:concur27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270911
+SUMMARY:CONCUR 2027
+LOCATION:Lucca\, Italy
+URL:https://www.cs.vu.nl/~wanf/profactivities.html
+DESCRIPTION:International Conference on Concurrency Theory\nhttps://www.cs.
+ vu.nl/~wanf/profactivities.html\nSource: https://www.cs.vu.nl/~wanf/profac
+ tivities.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icsme27@confmap.oioi-academy.com
@@ -25898,6 +25949,18 @@ ACTION:DISPLAY
 TRIGGER:-P3D
 DESCRIPTION:ERS Congress Abstract deadline
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bmvc27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270917
+SUMMARY:BMVC 2027
+LOCATION:Bath\, United Kingdom
+URL:https://bmvc2027.bmva.org/
+DESCRIPTION:British Machine Vision Conference\nhttps://bmvc2027.bmva.org/\n
+ Source: https://bmvc2027.bmva.org/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:csfw27@confmap.oioi-academy.com
@@ -26560,6 +26623,32 @@ DESCRIPTION:International Symposium on Mixed and Augmented Reality\nhttps:/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ismar2027-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270309T115900Z
+DTEND:20270309T115900Z
+SUMMARY:⏰ ISMAR 2027 · Abstract deadline
+DESCRIPTION:Tentative deadlines\nhttps://www.ieeeismar.net/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ISMAR Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ismar2027-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270316T115900Z
+DTEND:20270316T115900Z
+SUMMARY:⏰ ISMAR 2027 · Paper deadline
+DESCRIPTION:Tentative deadlines\nhttps://www.ieeeismar.net/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ISMAR Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:oopsla27@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20271013
@@ -27131,6 +27220,30 @@ DESCRIPTION:International Conference on Web Information Systems Engineering
  \nhttps://www.wise-conferences.org/2027/index.html\nSource: https://www.wi
  se-conferences.org/2027/index.html
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:emnlp27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271108
+SUMMARY:EMNLP 2027
+URL:https://2027.emnlp.org/
+DESCRIPTION:The annual Conference on Empirical Methods in Natural Language 
+ Processing\nhttps://2027.emnlp.org/\nSource: https://2027.emnlp.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:emnlp27-paper-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270406T115900Z
+DTEND:20270406T115900Z
+SUMMARY:⏰ EMNLP 2027 · Paper deadline
+DESCRIPTION:ARR Submission\nhttps://2027.emnlp.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EMNLP Paper deadline
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aha-2027@confmap.oioi-academy.com
@@ -28626,6 +28739,18 @@ LOCATION:BMO Centre\, Calgary\, Canada
 URL:https://www.igc2028canada.org/
 DESCRIPTION:International Geological Congress\n国际地质大会\nhttps://
  www.igc2028canada.org/\nSource: https://www.iugs.org/about-igc/next-igc/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icpr28@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280820
+DTEND;VALUE=DATE:20280825
+SUMMARY:ICPR 2028
+LOCATION:Sydney\, Australia
+URL:https://icpr2028.org/
+DESCRIPTION:International Conference on Pattern Recognition\nhttps://icpr20
+ 28.org/\nSource: https://icpr2028.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
