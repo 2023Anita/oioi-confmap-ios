@@ -5375,9 +5375,9 @@ DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260705
 SUMMARY:CoNLL 2026
 LOCATION:San Diego\, United States
-URL:https://www.conll.org/
+URL:https://www.conll.org/2026
 DESCRIPTION:Conference on Computational Natural Language Learning\nhttps://
- www.conll.org/\nSource: https://www.conll.org/
+ www.conll.org/2026\nSource: https://www.conll.org/2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5386,7 +5386,7 @@ DTSTAMP:20260101T000000Z
 DTSTART:20260220T115900Z
 DTEND:20260220T115900Z
 SUMMARY:⏰ CoNLL 2026 · Paper deadline
-DESCRIPTION:\nhttps://www.conll.org/
+DESCRIPTION:\nhttps://www.conll.org/2026
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
@@ -20243,9 +20243,9 @@ DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270820
 SUMMARY:CoNLL 2027
 LOCATION:Kyoto\, Japan
-URL:https://conll.org/
+URL:https://www.conll.org/2027
 DESCRIPTION:Conference on Computational Natural Language Learning\nhttps://
- conll.org/\nSource: https://conll.org/
+ www.conll.org/2027\nSource: https://www.conll.org/2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -20254,7 +20254,7 @@ DTSTAMP:20260101T000000Z
 DTSTART:20270319T115900Z
 DTEND:20270319T115900Z
 SUMMARY:⏰ CoNLL 2027 · Paper deadline
-DESCRIPTION:\nhttps://conll.org/
+DESCRIPTION:\nhttps://www.conll.org/2027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
@@ -22884,6 +22884,18 @@ LOCATION:Sydney\, Australia
 URL:https://icpr2028.org/
 DESCRIPTION:International Conference on Pattern Recognition\nhttps://icpr20
  28.org/\nSource: https://icpr2028.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb28@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280828
+DTEND;VALUE=DATE:20280902
+SUMMARY:VLDB 2028
+LOCATION:Marrakech\, Morocco
+URL:https://www.vldb.org/2028/
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2028/\nSource: https://www.vldb.org/2028/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
