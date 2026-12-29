@@ -26182,6 +26182,18 @@ DESCRIPTION:MobileHCI Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:cluster27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:CLUSTER 2027
+LOCATION:Rennes\, France
+URL:https://clustercomp.org/2027/
+DESCRIPTION:IEEE International Conference on Cluster Computing\nhttps://clu
+ stercomp.org/2027/\nSource: https://clustercomp.org/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:krd27@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270921
@@ -26547,6 +26559,45 @@ DESCRIPTION:IDWeek (IDSA\, SHEA\, HIVMA\, PIDS\, SIDP joint meeting)\n美
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:codesisss27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271016
+SUMMARY:CODES+ISSS 2027
+LOCATION:Long Beach\, United States
+URL:https://esweek.org/codes_isss_cfp/
+DESCRIPTION:International Conference on Hardware/Software Co-design and Sys
+ tem Synthesis\nhttps://esweek.org/codes_isss_cfp/\nSource: https://esweek.
+ org/codes_isss_cfp/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:codesisss27-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270323T115900Z
+DTEND:20270323T115900Z
+SUMMARY:⏰ CODES+ISSS 2027 · Abstract deadline
+DESCRIPTION:\nhttps://esweek.org/codes_isss_cfp/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CODES+ISSS Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:codesisss27-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270330T115900Z
+DTEND:20270330T115900Z
+SUMMARY:⏰ CODES+ISSS 2027 · Paper deadline
+DESCRIPTION:\nhttps://esweek.org/codes_isss_cfp/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CODES+ISSS Paper deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ecoc-2027@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20271010
@@ -26558,6 +26609,44 @@ DESCRIPTION:European Conference on Optical Communication\n欧洲光通信
  会议\nhttps://www.ecocexhibition.com/future-dates/\nSource: https://www.
  ecocexhibition.com/future-dates/
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:emsoft27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271016
+SUMMARY:EMSOFT 2027
+LOCATION:Long Beach\, United States
+URL:https://esweek.org/emsoft/
+DESCRIPTION:International Conference on Embedded Software\nhttps://esweek.o
+ rg/emsoft/\nSource: https://esweek.org/emsoft/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:emsoft27-abstract-0@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270323T115900Z
+DTEND:20270323T115900Z
+SUMMARY:⏰ EMSOFT 2027 · Abstract deadline
+DESCRIPTION:\nhttps://esweek.org/emsoft/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EMSOFT Abstract deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:emsoft27-paper-1@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270330T115900Z
+DTEND:20270330T115900Z
+SUMMARY:⏰ EMSOFT 2027 · Paper deadline
+DESCRIPTION:\nhttps://esweek.org/emsoft/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EMSOFT Paper deadline
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pg27@confmap.oioi-academy.com
