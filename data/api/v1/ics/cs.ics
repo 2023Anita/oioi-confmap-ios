@@ -20403,6 +20403,18 @@ DESCRIPTION:CADE Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:euro-par27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270828
+SUMMARY:Euro-Par 2027
+LOCATION:Groningen\, Netherlands
+URL:https://2027.euro-par.org/
+DESCRIPTION:European Conference on Parallel and Distributed Computing\nhttp
+ s://2027.euro-par.org/\nSource: https://2027.euro-par.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fscd27@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270823
