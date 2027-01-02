@@ -11598,6 +11598,18 @@ DESCRIPTION:ASE Paper deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:assets27@confmap.oioi-academy.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271028
+SUMMARY:ASSETS 2027
+LOCATION:Tokyo\, Japan
+URL:https://assets27.sigaccess.org/
+DESCRIPTION:ACM SIGACCESS Conference on Computers and Accessibility\nhttps:
+ //assets27.sigaccess.org/\nSource: https://assets27.sigaccess.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:chest-annual-2027@confmap.oioi-academy.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20271024
